@@ -1,37 +1,11 @@
-# Python
-__pycache__/
-*.py[cod]
-*.egg-info/
-.venv/
-venv/
-.pytest_cache/
-.ipynb_checkpoints/
-
-# Gizli bilgiler
-.env
-*.key
-
-# Veri, modeller, önbellek dosyaları
-data/raw/*
-data/processed/*
-!data/**/.gitkeep
-models/
-checkpoints/
-*.faiss
-*.index
-*.pt
-*.bin
-*.safetensors
-
-# Deney çıktıları
-runs/
-wandb/
-mlruns/
-
-# OS / IDE
-.DS_Store
-.vscode/
-.idea/
-
-# Makale PDF'leri (boyut ve telif nedeniyle repoda tutulmaz; scripts/download_papers.py ile indirilir)
-docs/literatur/makaleler/**/*.pdf
+# Repoda yalnızca danışman ve ekip için okunacak dosyalar görünür.
+# Geri kalan her şey yerelde durur, git'e girmez (bkz. yereldeki CALISMA_NOTLARI.md).
+/*
+!/.gitignore
+!/README.md
+!/docs/
+/docs/*
+!/docs/literatur/
+/docs/literatur/*
+!/docs/literatur/1_cekirdek_makaleler.md
+!/docs/literatur/2_literatur_boslugu.md
