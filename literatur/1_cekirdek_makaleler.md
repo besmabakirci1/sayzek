@@ -5,7 +5,7 @@
 
 ## Bu dosya nedir?
 
-153 makalelik geniş taramanın hepsi tezin özgünlüğüne katkı sağlamaz. Bu dosyada **nokta atışı** seçilmiş 35 çalışma var, üç grup halinde:
+153 makalelik geniş taramanın ([`3_tum_makaleler.md`](3_tum_makaleler.md)) hepsi tezin özgünlüğüne katkı sağlamaz. Bu dosyada **nokta atışı** seçilmiş 35 çalışma var, üç grup halinde:
 
 | Grup | İçerik | Adet | Ne için okunmalı |
 |---|---|---|---|
@@ -23,7 +23,7 @@
 
 **Kaynaklar:**
 
-- A ve B gruplarındaki makaleler tam metin okunarak özetlendi. Sayfa numaraları yaklaşıktır.
+- A ve B gruplarındaki makaleler tam metin okunarak özetlendi. PDF'leri [`makaleler_cekirdek/`](makaleler_cekirdek/) klasöründe. Sayfa numaraları yaklaşıktır.
 - C grubundaki çalışmalar yalnızca özet (abstract) düzeyinde doğrulandı. Atıf öncesi tam metinden kontrol edilmeli.
 
 **Okuma sırası önerisi:** A1 → A2 → A3 → A5 → A6 → A7 → B9 → B10 → B16 → C1 → C2 → ardından [`2_literatur_boslugu.md`](2_literatur_boslugu.md).
@@ -33,7 +33,7 @@
 ## A. Temel Taşlar (10)
 
 ### A1. FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance
-*Chen, Zaharia, Zou, 2023 (TMLR 2024)* · 1.730 atıf · [Makale](https://arxiv.org/abs/2305.05176)
+*Chen, Zaharia, Zou, 2023 (TMLR 2024)* · 1.730 atıf · [PDF](makaleler_cekirdek/A1_FrugalGPT.pdf) · [çevrimiçi](https://arxiv.org/abs/2305.05176)
 
 - **Ne yapıyor?** LLM basamaklı çağrısını (cascade) popülerleştiren makale.
   - Sorgu sırayla ucuzdan pahalıya LLM API'lerine gönderiliyor.
@@ -56,7 +56,7 @@
   - Tırmanmada istem yeniden ödeniyor, ama ön ek önbelleği kaybı ve P95 gecikme yok. Bizim farkımız bunlar.
 
 ### A2. Hybrid LLM: Cost-Efficient and Quality-Aware Query Routing
-*Ding vd., ICLR 2024* · 724 atıf · [Makale](https://arxiv.org/abs/2404.14618)
+*Ding vd., ICLR 2024* · 724 atıf · [PDF](makaleler_cekirdek/A2_Hybrid_LLM.pdf) · [çevrimiçi](https://arxiv.org/abs/2404.14618)
 
 - **Ne yapıyor?** "Zorluk tahminli yönlendirme"nin temel makalesi.
   - Bir DeBERTa yönlendirici, küçük modelin cevabının büyük modelinkine yeterince yakın olup olmayacağını tahmin ediyor (t marjı içinde).
@@ -81,7 +81,7 @@
   - Gerçek fiyat, çoklu model, ajan adımı ve Türkçe eksik.
 
 ### A3. RouteLLM: Learning to Route LLMs with Preference Data
-*Ong vd., ICLR 2025* · 986 atıf · [Makale](https://arxiv.org/abs/2406.18665)
+*Ong vd., ICLR 2025* · 986 atıf · [PDF](makaleler_cekirdek/A3_RouteLLM.pdf) · [çevrimiçi](https://arxiv.org/abs/2406.18665)
 
 - **Ne yapıyor?** Güçlü ve zayıf model arasında seçim yapan dört tür yönlendirici eğitiyor:
   - Benzerlik ağırlıklı sıralama
@@ -106,7 +106,7 @@
   - Eşik tarama metodolojisini buradan alacağız.
 
 ### A4. RouterBench: A Benchmark for Multi-LLM Routing System
-*Hu vd., 2024* · 451 atıf · [Makale](https://arxiv.org/abs/2403.12031)
+*Hu vd., 2024* · 451 atıf · [PDF](makaleler_cekirdek/A4_RouterBench.pdf) · [çevrimiçi](https://arxiv.org/abs/2403.12031)
 
 - **Ne yapıyor?**
   - 11 LLM'in 8 veri setinde önceden üretilmiş ≈405 bin çıktısı.
@@ -123,7 +123,7 @@
   - Biz gecikmeyi (P95) ve Türkçeyi ekliyoruz.
 
 ### A5. AutoMix: Automatically Mixing Language Models
-*Aggarwal vd., NeurIPS 2024* · 330 atıf · [Makale](https://arxiv.org/abs/2310.12963)
+*Aggarwal vd., NeurIPS 2024* · 330 atıf · [PDF](makaleler_cekirdek/A5_AutoMix.pdf) · [çevrimiçi](https://arxiv.org/abs/2310.12963)
 
 - **Ne yapıyor?**
   - Küçük model kendi cevabını birkaç örnekli istemle doğruluyor ("bu cevap bağlamla destekleniyor mu?").
@@ -144,7 +144,7 @@
   - Belgeye dayalı soru-cevap (TR-Mevzuat-SC) senaryomuza çok uygun.
 
 ### A6. A Unified Approach to Routing and Cascading for LLMs
-*Dekoninck vd., ICML 2025* · 148 atıf · [Makale](https://arxiv.org/abs/2410.10347)
+*Dekoninck vd., ICML 2025* · 148 atıf · [PDF](makaleler_cekirdek/A6_Unified_Routing_and_Cascading.pdf) · [çevrimiçi](https://arxiv.org/abs/2410.10347)
 
 - **Ne yapıyor?**
   - Yönlendirme, basamaklı çağrı ve ikisinin birleşimi olan "cascade routing", tek bir optimizasyon problemi olarak formüle ediliyor: beklenen maliyet ≤ B iken beklenen kaliteyi en üst düzeye çıkar.
@@ -161,7 +161,7 @@
   - "Kalite tahmini kilit" bulgusu, zorluk sınıflayıcısına yatırım yapmamızı destekliyor.
 
 ### A7. GPTCache: An Open-Source Semantic Cache for LLM Applications
-*Bang, NLP-OSS @ EMNLP 2023* · 267 atıf · [Makale](https://doi.org/10.18653/v1/2023.nlposs-1.24)
+*Bang, NLP-OSS @ EMNLP 2023* · 267 atıf · [PDF](makaleler_cekirdek/A7_GPTCache.pdf) · [çevrimiçi](https://doi.org/10.18653/v1/2023.nlposs-1.24)
 
 - **Ne yapıyor?** Anlamsal önbelleğin referans mimarisi.
   - Gömme: paraphrase-albert-small-v2.
@@ -184,7 +184,7 @@
   - "Zıt anlam benzer görünüyor" sorunu, Türkçe olumsuzluk ekiyle (-me/-ma) daha da keskinleşecek. Bu, normalleştirme deneyimizin motivasyonu.
 
 ### A8. On Calibration of Modern Neural Networks
-*Guo vd., ICML 2017* · 15.634 atıf · [Makale](https://arxiv.org/abs/1706.04599)
+*Guo vd., ICML 2017* · 15.634 atıf · [PDF](makaleler_cekirdek/A8_Calibration_of_Modern_Neural_Networks.pdf) · [çevrimiçi](https://arxiv.org/abs/1706.04599)
 
 - **Ne yapıyor?** Modern derin ağların aşırı güvenli olduğunu gösteriyor. Beklenen Kalibrasyon Hatası (ECE) ölçütünü ve sıcaklık ölçekleme (temperature scaling) düzeltmesini yaygınlaştırıyor.
 - **Bizim için anlamı:**
@@ -192,7 +192,7 @@
   - Küçük modelin güven skorlarının ECE'si raporlanacak.
 
 ### A9. Language Models (Mostly) Know What They Know
-*Kadavath vd., 2022* · 3.575 atıf · [Makale](https://arxiv.org/abs/2207.05221)
+*Kadavath vd., 2022* · 3.575 atıf · [PDF](makaleler_cekirdek/A9_LMs_Mostly_Know_What_They_Know.pdf) · [çevrimiçi](https://arxiv.org/abs/2207.05221)
 
 - **Ne yapıyor?**
   - Büyük dil modellerinin çoktan seçmeli sorularda iyi kalibre olduğunu gösteriyor.
@@ -202,7 +202,7 @@
   - Pilot verimiz (TurkishMMLU, çoktan seçmeli) bu ayara uygun.
 
 ### A10. Surveyler: Doing More with Less (Varangot-Reille vd., JAIR 2026) ve A Systematic Survey of LLM Routing (Chang vd., EMNLP Findings 2026)
-[Makale 1](https://arxiv.org/abs/2502.00409) · [Makale 2](https://doi.org/10.18653/2026.findings-emnlp.2072)
+[PDF 1](makaleler_cekirdek/A10_Varangot_Reille_Survey.pdf) · [çevrimiçi](https://arxiv.org/abs/2502.00409) · [PDF 2](makaleler_cekirdek/A10_Chang_Survey.pdf) · [çevrimiçi](https://doi.org/10.18653/2026.findings-emnlp.2072)
 
 - **Neden önemli?** "İlgili çalışmalar" bölümünün iskeleti ve alanın kendi kabul ettiği açık problemler.
 - **Varangot-Reille vd. (s.20–22) açık problemler:**
@@ -224,7 +224,7 @@
 ### B-1. Yönlendirme ve basamaklı çağrı
 
 #### B1. IRT-Router: Effective and Interpretable Multi-LLM Routing via Item Response Theory
-*Song vd., ACL 2025* · 97 atıf · [Makale](https://arxiv.org/abs/2506.01048)
+*Song vd., ACL 2025* · 97 atıf · [PDF](makaleler_cekirdek/B1_IRT_Router.pdf) · [çevrimiçi](https://arxiv.org/abs/2506.01048)
 
 - **Ne yapıyor?**
   - Madde Tepki Kuramı (IRT) ile LLM yeteneğini ve sorgu zorluğunu/ayırt ediciliğini birlikte modelliyor.
@@ -240,7 +240,7 @@
   - TurkishMMLU'daki insan zorluk oranı (correctness ratio) ile IRT zorluk parametresini karşılaştırmak ilginç bir analiz olur.
 
 #### B2. BEST-Route: Adaptive LLM Routing with Test-Time Optimal Compute
-*Ding vd., ICML 2025* · 111 atıf · [Makale](https://arxiv.org/abs/2506.22716)
+*Ding vd., ICML 2025* · 111 atıf · [PDF](makaleler_cekirdek/B2_BEST_Route.pdf) · [çevrimiçi](https://arxiv.org/abs/2506.22716)
 
 - **Ne yapıyor?**
   - Hem modeli hem de best-of-n örnek sayısını (n) seçiyor.
@@ -253,7 +253,7 @@
   - Yönlendirmeyi **model × test zamanı hesaplama** uzayında yapmak için örnek çalışma. EVREN'deki `reasoning_effort` ayarı buna denk geliyor.
 
 #### B3. MixLLM: Dynamic Routing in Mixed Large Language Models
-*Wang vd., NAACL 2025* · 137 atıf · [Makale](https://arxiv.org/abs/2502.18482)
+*Wang vd., NAACL 2025* · 137 atıf · [PDF](makaleler_cekirdek/B3_MixLLM.pdf) · [çevrimiçi](https://arxiv.org/abs/2502.18482)
 
 - **Ne yapıyor?**
   - Bağlamsal bandit yönlendirici. Model başına kalite ve maliyet tahmincisi var.
@@ -267,7 +267,7 @@
   - Biz yükü gerçek EVREN ölçümleriyle (ve yoğun saat fiyatıyla) ele alıyoruz. Pilotta en ucuz modelin P95 gecikmesinin 27,7 sn olması bu farkın neden önemli olduğunu gösteriyor.
 
 #### B4. C3PO: Optimized LLM Cascades with Probabilistic Cost Constraints for Reasoning
-*Valkanas vd., NeurIPS 2025* · 17 atıf · [Makale](https://arxiv.org/abs/2511.07396)
+*Valkanas vd., NeurIPS 2025* · 17 atıf · [PDF](makaleler_cekirdek/B4_C3PO.pdf) · [çevrimiçi](https://arxiv.org/abs/2511.07396)
 
 - **Ne yapıyor?**
   - Etiket gerektirmeyen çok aşamalı basamak.
@@ -281,7 +281,7 @@
   - Biz sabit fiyat yerine yoğun saat ×2 ve gecikme bütçesini ekliyoruz.
 
 #### B5. When Does Confidence-Based Cascade Deferral Suffice?
-*Jitkrittum vd., NeurIPS 2023* · 120 atıf · [Makale](https://arxiv.org/abs/2307.02764)
+*Jitkrittum vd., NeurIPS 2023* · 120 atıf · [PDF](makaleler_cekirdek/B5_Confidence_Based_Cascade_Deferral.pdf) · [çevrimiçi](https://arxiv.org/abs/2307.02764)
 
 - **Ne yapıyor?**
   - Optimal erteleme kuralını kuramsal olarak türetiyor: büyük modelin doğru olma olasılığı küçük modelinkini c'den fazla aşıyorsa ertele.
@@ -291,7 +291,7 @@
   - Doğruluk kaybını ayrıştırırken "küçük yanlış ve büyük doğru" ile "ikisi de yanlış" ayrımının kuramsal temeli (C5).
 
 #### B6. Language Model Cascades: Token-level Uncertainty and Beyond
-*Gupta vd., ICLR 2024* · 183 atıf · [Makale](https://arxiv.org/abs/2404.10136)
+*Gupta vd., ICLR 2024* · 183 atıf · [PDF](makaleler_cekirdek/B6_Language_Model_Cascades.pdf) · [çevrimiçi](https://arxiv.org/abs/2404.10136)
 
 - **Ne yapıyor?** Token düzeyindeki olasılıkların özetlerinden erteleme sinyali çıkarıyor (Chow-Sum, Chow-Avg, kantiller, MLP).
 - **Deney ortamı:**
@@ -303,7 +303,7 @@
   - Türkçede token olasılığına dayalı güvenin nasıl davrandığı açık bir soru.
 
 #### B7. Cost-Saving LLM Cascades with Early Abstention
-*Zellinger ve Thomson, 2025* · 21 atıf · [Makale](https://arxiv.org/abs/2502.09054)
+*Zellinger ve Thomson, 2025* · 21 atıf · [PDF](makaleler_cekirdek/B7_Cascades_with_Early_Abstention.pdf) · [çevrimiçi](https://arxiv.org/abs/2502.09054)
 
 - **Ne yapıyor?**
   - Her modele bir erteleme eşiği ve bir **çekimser kalma** eşiği veriyor.
@@ -311,7 +311,7 @@
 - **Bizim için anlamı:** Hata ayrıştırması (C5) için raporlama biçimine örnek.
 
 #### B8. Gatekeeper: Improving Model Cascades Through Confidence Tuning
-*Rabanser vd., NeurIPS 2025* · 27 atıf · [Makale](https://arxiv.org/abs/2502.19335)
+*Rabanser vd., NeurIPS 2025* · 27 atıf · [PDF](makaleler_cekirdek/B8_Gatekeeper.pdf) · [çevrimiçi](https://arxiv.org/abs/2502.19335)
 
 - **Ne yapıyor?** Küçük modeli ince ayarlıyor: doğru tahminlerde güvenli, yanlış tahminlerde düzgün dağılıma yakın olacak şekilde. Böylece güven sinyali basamak için daha ayırt edici oluyor.
 - **Bizim için anlamı:**
@@ -321,7 +321,7 @@
 ### B-2. Anlamsal önbellek
 
 #### B9. MeanCache: User-Centric Semantic Caching for LLM Web Services
-*Gill vd., IPDPS 2025* · 74 atıf · [Makale](https://arxiv.org/abs/2403.02694)
+*Gill vd., IPDPS 2025* · 74 atıf · [PDF](makaleler_cekirdek/B9_MeanCache.pdf) · [çevrimiçi](https://arxiv.org/abs/2403.02694)
 
 - **Ne yapıyor?**
   - Kullanıcı cihazında önbellek.
@@ -341,7 +341,7 @@
   - %31 tekrar oranı, D3 iş yükü varsayımımız için referans.
 
 #### B10. Efficient Prompt Caching via Embedding Similarity
-*Zhu vd., 2024* · 23 atıf · [Makale](https://arxiv.org/abs/2402.01173)
+*Zhu vd., 2024* · 23 atıf · [PDF](makaleler_cekirdek/B10_Prompt_Caching_via_Embedding_Similarity.pdf) · [çevrimiçi](https://arxiv.org/abs/2402.01173)
 
 - **Ne yapıyor?**
   - e5-large-v2 gömmesini, iki istemin **aynı cevabı paylaşıp paylaşamayacağını** tahmin edecek şekilde ince ayarlıyor. Sadece "benzer mi?" diye bakmıyor.
@@ -358,7 +358,7 @@
   - Eşiğin gömme modeline göre değişmesi, Türkçe için ayrıca kalibrasyon gerektiğini gösteriyor.
 
 #### B11. Advancing Semantic Caching for LLMs with Domain-Specific Embeddings and Synthetic Data
-*Gill vd., 2025* · 12 atıf · [Makale](https://arxiv.org/abs/2504.02268)
+*Gill vd., 2025* · 12 atıf · [PDF](makaleler_cekirdek/B11_Domain_Specific_Semantic_Caching.pdf) · [çevrimiçi](https://arxiv.org/abs/2504.02268)
 
 - **Ne yapıyor?**
   - ModernBERT'i karşıtlık kaybıyla (contrastive loss) bir epoch ince ayarlıyor.
@@ -371,7 +371,7 @@
   - Bu sonuç, D2'yi kısmen sentetik üretmemizi meşrulaştırıyor.
 
 #### B12. SCALM: Towards Semantic Caching for Automated Chat Services
-*Li vd., IWQoS 2024* · 59 atıf · [Makale](https://arxiv.org/abs/2406.00025)
+*Li vd., IWQoS 2024* · 59 atıf · [PDF](makaleler_cekirdek/B12_SCALM.pdf) · [çevrimiçi](https://arxiv.org/abs/2406.00025)
 
 - **Ne yapıyor?** GPTCache üzerine anlamsal örüntü kümelemesiyle saklama ve önbellekten çıkarma (eviction) politikası.
 - **Deney ortamı:** **Gerçek loglar** (LMSYS-Chat, MOSS).
@@ -385,7 +385,7 @@
   - Maliyeti isabet oranıyla değil, gerçek token maliyetiyle raporlamalıyız.
 
 #### B13. Category-Aware Semantic Caching for Heterogeneous LLM Workloads
-*Wang/Chen vd. (IBM/Red Hat), 2025* · 10 atıf · [Makale](https://arxiv.org/abs/2510.26835)
+*Wang/Chen vd. (IBM/Red Hat), 2025* · 10 atıf · [PDF](makaleler_cekirdek/B13_Category_Aware_Semantic_Caching.pdf) · [çevrimiçi](https://arxiv.org/abs/2510.26835)
 
 - **Ne yapıyor?**
   - Kategori başına eşik, TTL ve kota.
@@ -398,7 +398,7 @@
   - Biz bunu gerçek ölçümle yapıyoruz ve hata ayrıştırmasını ekliyoruz.
 
 #### B14. Krites: Asynchronous Verified Semantic Caching for Tiered LLM Architectures
-*Singh vd. (Apple), 2026* · 11 atıf · [Makale](https://arxiv.org/abs/2602.13165)
+*Singh vd. (Apple), 2026* · 11 atıf · [PDF](makaleler_cekirdek/B14_Krites.pdf) · [çevrimiçi](https://arxiv.org/abs/2602.13165)
 
 - **Ne yapıyor?**
   - Statik (küratörlü) ve dinamik iki katmanlı önbellek.
@@ -411,7 +411,7 @@
 - **Bizim için anlamı:** Doğrulamalı önbellek tasarımımız için örnek. EVREN'de doğrulayıcı olarak `qwen3-reranker-8b` ya da `laya` kullanılabilir.
 
 #### B15. GenCache: Generative Caching for Structurally Similar Prompts and Responses
-*Chakraborty vd., NeurIPS 2025* · 12 atıf · [Makale](https://arxiv.org/abs/2511.17565)
+*Chakraborty vd., NeurIPS 2025* · 12 atıf · [PDF](makaleler_cekirdek/B15_GenCache.pdf) · [çevrimiçi](https://arxiv.org/abs/2511.17565)
 
 - **Ne yapıyor?**
   - Yapısal olarak benzer istemleri kümeliyor.
@@ -427,7 +427,7 @@
   - TR-CBS-Komut verisi (aynı komut, farklı parametre) için doğrudan ilgili.
 
 #### B16. From Similarity to Vulnerability: Key Collision Attack on LLM Semantic Caching
-*Zhang vd., ICML 2026* · 12 atıf · [Makale](https://arxiv.org/abs/2601.23088)
+*Zhang vd., ICML 2026* · 12 atıf · [PDF](makaleler_cekirdek/B16_From_Similarity_to_Vulnerability.pdf) · [çevrimiçi](https://arxiv.org/abs/2601.23088)
 
 - **Ne yapıyor?**
   - Saldırgan sonekler ekleyerek kötü niyetli istemin önbellek anahtarını kurbanınkiyle çakıştırıyor.
@@ -445,7 +445,7 @@
 
 #### B17. Türkçe kaynaklar (4 çalışma)
 
-**(a) Information Retrieval on Turkish Texts.** *Can vd., JASIST 2008* · 133 atıf · [Makale](https://doi.org/10.1002/asi.20750)
+**(a) Information Retrieval on Turkish Texts.** *Can vd., JASIST 2008* · 133 atıf · [PDF](makaleler_cekirdek/B17a_Turkish_Information_Retrieval.pdf) · [çevrimiçi](https://doi.org/10.1002/asi.20750)
 
 - **Ne yapıyor?** 408.305 belge ve 72 sorguluk büyük bir Türkçe test derleminde farklı kök bulma seçeneklerinin erişim başarısına etkisini ölçüyor.
 - **Ana bulgu:** Üç yöntem benzer başarı veriyor:
@@ -459,7 +459,7 @@
   - Önbellek normalleştirmesinde F5 kırpmayı da bir koşul olarak denemeliyiz.
   - Ama bu bulgu erişim (recall) için. Önbellekte false hit riski (olumsuzluk ekinin kesilmesi) ayrıca ölçülmeli. **Bizim katkımız tam bu nokta.**
 
-**(b) Impact of Tokenization on Language Models: An Analysis for Turkish.** *Toraman vd., ACM TALLIP 2023* · 214 atıf · [Makale](https://arxiv.org/abs/2204.08832)
+**(b) Impact of Tokenization on Language Models: An Analysis for Turkish.** *Toraman vd., ACM TALLIP 2023* · 214 atıf · [PDF](makaleler_cekirdek/B17b_Turkish_Tokenization.pdf) · [çevrimiçi](https://arxiv.org/abs/2204.08832)
 
 - **Ne yapıyor?** Türkçe RoBERTa modellerini beş farklı tokenizer ile eğitip karşılaştırıyor: BPE, WordPiece, morfolojik düzey, karakter, kelime.
 - **Ana bulgu:**
@@ -469,7 +469,7 @@
   - Morfolojik bilginin Türkçe temsillere değer kattığının kanıtı.
   - Gömme öncesi morfolojik normalleştirme hipotezimizi destekliyor.
 
-**(c) TurkishMMLU.** *Yüksel vd., EMNLP Findings 2024* · 74 atıf · [Makale](https://arxiv.org/abs/2407.12402)
+**(c) TurkishMMLU.** *Yüksel vd., EMNLP Findings 2024* · 74 atıf · [PDF](makaleler_cekirdek/B17c_TurkishMMLU.pdf) · [çevrimiçi](https://arxiv.org/abs/2407.12402)
 
 - **Ne yapıyor?**
   - Müfredat uzmanlarınca yazılmış, 9 lise dersinden 10 binden fazla çoktan seçmeli soru.
@@ -479,7 +479,7 @@
   - Pilot deneyimizin verisi.
   - İnsan zorluğu ile model temelli zorluk farklı çıktı. Bu bulgu tezde raporlanacak.
 
-**(d) Semantic Similarity Based Evaluation for Abstractive News Summarization (STSb-TR).** *Beken Fikri, Oflazer, Yanıkoğlu, GEM 2021* · 33 atıf · [Makale](https://doi.org/10.18653/v1/2021.gem-1.3)
+**(d) Semantic Similarity Based Evaluation for Abstractive News Summarization (STSb-TR).** *Beken Fikri, Oflazer, Yanıkoğlu, GEM 2021* · 33 atıf · [PDF](makaleler_cekirdek/B17d_STSb_TR.pdf) · [çevrimiçi](https://doi.org/10.18653/v1/2021.gem-1.3)
 
 - **Ne yapıyor?**
   - İngilizce STSb'yi Türkçeye çevirerek **ilk Türkçe anlamsal metin benzerliği veri setini (STSb-TR)** oluşturuyor.

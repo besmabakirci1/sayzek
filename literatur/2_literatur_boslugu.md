@@ -7,7 +7,7 @@
 
 İki aşamada yapıldı:
 
-1. **Makale okuma.** 153 makalelik taramadan 37 temel makale tam metin okundu:
+1. **Makale okuma.** 153 makalelik taramadan ([`3_tum_makaleler.md`](3_tum_makaleler.md)) 37 temel makale tam metin okundu:
    - Yönlendirme: 13 makale (2 survey dahil)
    - Basamaklı çağrı: 11 makale
    - Anlamsal önbellek: 13 makale
@@ -83,7 +83,7 @@ Bu tablodaki değerler, okunan makalelerin kendilerinde yazanlara dayanır. "Yok
 5. **(C4) Gerçek bir ulusal altyapıda bütçe duyarlı seçim.** Yoğun saatte fiyat ×2, canlı yük ve önbellek indirimi birlikte ele alınacak. Karşılaştırma noktaları: EVREN `auto` (yük temelli), BEAR / RouteBalance tarzı yük farkındalıklı yönlendirme, C3PO / FrugalGPT tarzı bütçe yöntemleri.
 6. **(C1) Önbellek yakınlığı maliyeti.** Bu artık yeni bir *içgörü* değil (ShadowPrefill, "Whose turn is it?", MultiTurnRoute, TurnCost). Tezde yönlendirme kararının bir *bileşeni* olarak kullanılacak ve bu çalışmalara atıf yapılacak. Katkı, bu maliyetin gerçek ağ geçidi fiyatlarıyla ve anlamsal önbellekle birlikte değerlendirilmesi olur.
 
-**Pilot deneyden destekleyici gözlemler** (EVREN üzerinde 5 model × 200 TurkishMMLU sorusu, 15 Aralık 2026):
+**Pilot deneyden destekleyici gözlemler** ([`raporlar/pilot_01_notlar.md`](../raporlar/pilot_01_notlar.md)):
 
 - EVREN `auto` sorgu zorluğuna bakmıyor: 200 isteğin 200'ünü aynı modele gönderdi.
 - Kahin yönlendirme, amiral modelin maliyetinin %11'iyle %94 doğruluğa ulaşıyor. Amiral model tek başına %78'de kalıyor.

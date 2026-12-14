@@ -1,11 +1,11 @@
-# Repoda yalnızca danışman ve ekip için okunacak dosyalar görünür.
-# Geri kalan her şey yerelde durur, git'e girmez (bkz. yereldeki CALISMA_NOTLARI.md).
+# Repoda görünenler: README, literatur/, veri/, raporlar/.
+# Kod, betikler ve deney dosyaları yerelde durur (bkz. yereldeki CALISMA_NOTLARI.md).
 /*
 !/.gitignore
 !/README.md
-!/docs/
-/docs/*
-!/docs/literatur/
-/docs/literatur/*
-!/docs/literatur/1_cekirdek_makaleler.md
-!/docs/literatur/2_literatur_boslugu.md
+!/literatur/
+!/veri/
+!/raporlar/
+/literatur/papers.json
+/literatur/makaleler_tumu/indirme_raporu.tsv
+.DS_Store

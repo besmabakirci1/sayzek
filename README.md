@@ -17,11 +17,30 @@ SAYZEK tez projesi.
 
 ## Durum
 
-**Aşama 1: Literatür taraması tamamlandı** (153 makale tarandı, 37'si tam metin okundu, 2025–2026 ön baskıları kontrol edildi).
+- **Literatür taraması tamamlandı:** 153 makale tarandı, 37'si tam metin okundu, 2025–2026 ön baskıları kontrol edildi.
+- **Pilot deney yapıldı:** EVREN üzerinde 5 model × 200 Türkçe soru.
 
-## Okunacaklar
+## Nereden başlamalı?
 
-| Sıra | Doküman | İçerik |
-|---|---|---|
-| 1 | [Çekirdek makaleler](docs/literatur/1_cekirdek_makaleler.md) | Nokta atışı seçilmiş 35 çalışmanın ayrıntılı özetleri: temel taşlar, yöntemimize en yakın olanlar, 2026 rakipleri |
-| 2 | [Literatür boşluğu](docs/literatur/2_literatur_boslugu.md) | Literatürde ne eksik, tezin özgün katkıları neler, hangi iddia ne kadar açık |
+1. [Çekirdek makaleler](literatur/1_cekirdek_makaleler.md): seçilmiş 35 önemli çalışmanın ayrıntılı özetleri
+2. [Literatür boşluğu](literatur/2_literatur_boslugu.md): literatürde ne eksik, tezin özgün katkıları
+3. [Pilot deney gözlemleri](raporlar/pilot_01_notlar.md)
+
+## Klasörler
+
+| Klasör | İçerik |
+|---|---|
+| [`literatur/`](literatur/) | Literatür dokümanları ve makaleler |
+| ├ [`1_cekirdek_makaleler.md`](literatur/1_cekirdek_makaleler.md) | Seçilmiş 35 çalışmanın özetleri |
+| ├ [`2_literatur_boslugu.md`](literatur/2_literatur_boslugu.md) | Literatür boşluğu analizi |
+| ├ [`3_tum_makaleler.md`](literatur/3_tum_makaleler.md) | 153 makalenin tamamı, 8 kategoride tablo |
+| ├ [`terimler_sozlugu.md`](literatur/terimler_sozlugu.md) | Türkçe → İngilizce literatür terimleri |
+| ├ [`makaleler_cekirdek/`](literatur/makaleler_cekirdek/) | **Önemli makalelerin PDF'leri (31)**; dosya adları özet dokümanındaki numaralarla aynı (A1, B10 …) |
+| └ [`makaleler_tumu/`](literatur/makaleler_tumu/) | 153 makaleden indirilebilen 140 PDF, kategori klasörlerinde |
+| [`veri/`](veri/) | Veri setleri |
+| ├ [`veri_seti_plani.md`](veri/veri_seti_plani.md) | Toplanacak veri setlerinin planı ve takvimi |
+| └ [`evren_veri_setleri.md`](veri/evren_veri_setleri.md) | EVREN platformunda kullanılabilecek Türkçe veri setleri |
+| [`raporlar/`](raporlar/) | Raporlar |
+| ├ [`pilot_01_sonuclar.md`](raporlar/pilot_01_sonuclar.md) | Pilot deneyin sayısal sonuçları |
+| ├ [`pilot_01_notlar.md`](raporlar/pilot_01_notlar.md) | Pilot deneyin yorumu ve sonraki adımlar |
+| └ [`evren_platformu_ve_ozgunluk.md`](raporlar/evren_platformu_ve_ozgunluk.md) | EVREN platformu incelemesi ve özgünlük tartışması |
