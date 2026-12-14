@@ -1,5 +1,9 @@
 # Çok Modelli Ajan Hatlarında Zorluk Temelli Yönlendirme (Routing) ve Anlamsal Önbellekleme ile Gecikme-Maliyet Optimizasyonu
 
+<p align="center">
+  <img src="gorseller/yonlendirici.svg" alt="Sorular yönlendiriciye gelir: kolaylar küçük modele, zorlar büyük modele gider, tekrar eden soru önbellekten döner" width="760">
+</p>
+
 SAYZEK tez projesi.
 
 ## Amaç

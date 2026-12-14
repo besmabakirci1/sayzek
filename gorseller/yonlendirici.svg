@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" width="760" height="260" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Zorluk temelli yönlendirme ve anlamsal önbellek</title>
+  <rect x="1" y="1" width="758" height="258" rx="18" fill="#f7f8fc" stroke="#e3e6f0"/>
+
+  <!-- Yollar (soluk, kesikli) -->
+  <g fill="none" stroke="#d5d9e6" stroke-width="2" stroke-dasharray="5 6">
+    <path id="giris" d="M120 130 L300 130"/>
+    <path id="kolay" d="M380 130 C460 130 480 65 590 65"/>
+    <path id="zor" d="M380 130 C460 130 480 195 590 195"/>
+    <path id="onbellek" d="M120 130 C170 40 250 40 300 110"/>
+  </g>
+
+  <!-- Soru kaynağı -->
+  <g transform="translate(70 130)">
+    <rect x="-46" y="-28" width="92" height="50" rx="14" fill="#ffffff" stroke="#c9cfe0" stroke-width="2"/>
+    <path d="M-14 22 L-22 36 L0 22 Z" fill="#ffffff" stroke="#c9cfe0" stroke-width="2" stroke-linejoin="round"/>
+    <rect x="-13" y="20" width="14" height="4" fill="#ffffff"/>
+    <text y="2" text-anchor="middle" font-size="22" font-weight="700" fill="#5b6478">?</text>
+    <text y="58" text-anchor="middle" font-size="13" fill="#5b6478">Türkçe soru</text>
+  </g>
+
+  <!-- Önbellek kutusu -->
+  <g transform="translate(210 46)">
+    <rect x="-44" y="-18" width="88" height="32" rx="10" fill="#fff4e0" stroke="#f0b252" stroke-width="2"/>
+    <text y="3" text-anchor="middle" font-size="13" font-weight="600" fill="#a86a12">Önbellek</text>
+  </g>
+
+  <!-- Yönlendirici robot -->
+  <g transform="translate(340 130)">
+    <animateTransform attributeName="transform" type="translate" values="340 130; 340 125; 340 130" dur="2.4s" repeatCount="indefinite"/>
+    <line x1="0" y1="-46" x2="0" y2="-34" stroke="#7a84a8" stroke-width="3"/>
+    <circle cx="0" cy="-50" r="5" fill="#ff7a90">
+      <animate attributeName="fill" values="#ff7a90;#ffd36b;#7fd6a4;#ff7a90" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="-38" y="-34" width="76" height="62" rx="20" fill="#8a7cf0"/>
+    <rect x="-28" y="-24" width="56" height="34" rx="12" fill="#ffffff"/>
+    <g fill="#3b3560">
+      <ellipse cx="-11" cy="-8" rx="4.5" ry="5.5">
+        <animate attributeName="ry" values="5.5;5.5;0.6;5.5;5.5" keyTimes="0;0.45;0.5;0.55;1" dur="3.2s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="11" cy="-8" rx="4.5" ry="5.5">
+        <animate attributeName="ry" values="5.5;5.5;0.6;5.5;5.5" keyTimes="0;0.45;0.5;0.55;1" dur="3.2s" repeatCount="indefinite"/>
+      </ellipse>
+    </g>
+    <circle cx="-19" cy="2" r="3.5" fill="#ffb3c1"/>
+    <circle cx="19" cy="2" r="3.5" fill="#ffb3c1"/>
+    <path d="M-6 3 Q0 8 6 3" fill="none" stroke="#3b3560" stroke-width="2" stroke-linecap="round"/>
+    <text y="48" text-anchor="middle" font-size="13" font-weight="600" fill="#5b4fc4">Yönlendirici</text>
+  </g>
+
+  <!-- Küçük model -->
+  <g transform="translate(650 65)">
+    <rect x="-62" y="-24" width="124" height="48" rx="14" fill="#e3f7ec" stroke="#5cc08a" stroke-width="2"/>
+    <text y="-3" text-anchor="middle" font-size="14" font-weight="700" fill="#2a7a50">Küçük model</text>
+    <text y="14" text-anchor="middle" font-size="11" fill="#3f8f64">kolay · hızlı · ucuz</text>
+  </g>
+
+  <!-- Büyük model -->
+  <g transform="translate(650 195)">
+    <rect x="-62" y="-24" width="124" height="48" rx="14" fill="#f0e9ff" stroke="#9a7ae8" stroke-width="2"/>
+    <text y="-3" text-anchor="middle" font-size="14" font-weight="700" fill="#5f3fb8">Büyük model</text>
+    <text y="14" text-anchor="middle" font-size="11" fill="#7356c8">zor · güçlü</text>
+  </g>
+
+  <!-- Hareket eden sorular: 6 sn'lik döngü -->
+  <!-- 1) kolay soru: giriş → küçük model -->
+  <circle r="8" fill="#5cc08a" opacity="0">
+    <set attributeName="opacity" to="1" begin="0s;d1.end" dur="2.4s"/>
+    <animateMotion id="a1" dur="1.2s" begin="0s;d1.end" fill="freeze"><mpath href="#giris"/></animateMotion>
+    <animateMotion id="b1" dur="1.2s" begin="a1.end" fill="freeze"><mpath href="#kolay"/></animateMotion>
+    <animate id="d1" attributeName="r" values="8" dur="3.6s" begin="b1.end"/>
+  </circle>
+
+  <!-- 2) zor soru: giriş → büyük model -->
+  <circle r="10" fill="#9a7ae8" opacity="0">
+    <set attributeName="opacity" to="1" begin="2.4s;d2.end" dur="2.6s"/>
+    <animateMotion id="a2" dur="1.2s" begin="2.4s;d2.end" fill="freeze"><mpath href="#giris"/></animateMotion>
+    <animateMotion id="b2" dur="1.4s" begin="a2.end" fill="freeze"><mpath href="#zor"/></animateMotion>
+    <animate id="d2" attributeName="r" values="10" dur="3.4s" begin="b2.end"/>
+  </circle>
+
+  <!-- 3) tekrar eden soru: önbellekten anında döner -->
+  <circle r="8" fill="#f0b252" opacity="0">
+    <set attributeName="opacity" to="1" begin="4.6s;d3.end" dur="0.9s"/>
+    <animateMotion id="a3" dur="0.9s" begin="4.6s;d3.end" fill="freeze" keyPoints="0;0.42" keyTimes="0;1" calcMode="linear"><mpath href="#onbellek"/></animateMotion>
+    <animate id="d3" attributeName="r" values="8" dur="5.1s" begin="a3.end"/>
+  </circle>
+  <g opacity="0" transform="translate(210 46)">
+    <set attributeName="opacity" to="1" begin="5.5s;d3.end+0.9s" dur="1.1s"/>
+    <text x="52" y="5" font-size="13" font-weight="700" fill="#a86a12">✓ isabet!</text>
+  </g>
+</svg>
