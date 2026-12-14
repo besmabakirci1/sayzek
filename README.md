@@ -1,14 +1,31 @@
-# Çok Modelli Ajan Hatlarında Zorluk Temelli Yönlendirme (Routing) ve Anlamsal Önbellekleme ile Gecikme-Maliyet Optimizasyonu
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="gorseller/ust_bant_koyu.svg">
+  <img src="gorseller/ust_bant_acik.svg" alt="Çok Modelli Ajan Hatlarında Zorluk Temelli Yönlendirme (Routing) ve Anlamsal Önbellekleme ile Gecikme-Maliyet Optimizasyonu" width="100%">
+</picture>
+</p>
 
 <p align="center">
   <img src="gorseller/yonlendirici.svg" alt="Sorular yönlendirici robota gelir: kolaylar civcive (küçük model), zorlar ayıcığa (büyük model) gider, tekrar eden soru önbellek kavanozundan döner" width="760">
 </p>
 
-SAYZEK tez projesi.
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="gorseller/ayrac_koyu.svg">
+  <img src="gorseller/ayrac_acik.svg" alt="" width="100%">
+</picture>
+</p>
 
 ## Amaç
 
 Çok adımlı LLM ajan hatlarında her adımın zorluğunu tahmin edip kolay adımları küçük açık kaynak modele, zor adımları büyük modele yönlendirmek; tekrar eden Türkçe sorguları anlamsal önbellekle karşılamak. Hedef, doğruluğu koruyarak gecikmeyi (ortalama ve P95) ve token maliyetini düşürmek.
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="gorseller/ayrac_koyu.svg">
+  <img src="gorseller/ayrac_acik.svg" alt="" width="100%">
+</picture>
+</p>
 
 ## Kapsam
 
@@ -19,10 +36,24 @@ SAYZEK tez projesi.
 - Doğruluk kaybının önbellek yanlış isabeti ve yönlendirme hatası olarak ayrıştırılması
 - Bütçe duyarlı mod; maliyet–doğruluk Pareto analizi ve yapılandırma önerisi
 
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="gorseller/ayrac_koyu.svg">
+  <img src="gorseller/ayrac_acik.svg" alt="" width="100%">
+</picture>
+</p>
+
 ## Durum
 
 - **Literatür taraması tamamlandı:** 153 makale tarandı, 37'si tam metin okundu, 2025–2026 ön baskıları kontrol edildi.
 - **Pilot deney yapıldı:** EVREN üzerinde 5 model × 200 Türkçe soru.
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="gorseller/ayrac_koyu.svg">
+  <img src="gorseller/ayrac_acik.svg" alt="" width="100%">
+</picture>
+</p>
 
 ## Nereden başlamalı?
 
@@ -30,6 +61,13 @@ SAYZEK tez projesi.
 2. [Literatür boşluğu](literatur/2_literatur_boslugu.md): literatürde ne eksik, tezin özgün katkıları
 3. [Tüm makalelerin karşılaştırma tablosu](literatur/4_karsilastirma_tablosu.md)
 4. [Pilot deney gözlemleri](raporlar/pilot_01_notlar.md)
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="gorseller/ayrac_koyu.svg">
+  <img src="gorseller/ayrac_acik.svg" alt="" width="100%">
+</picture>
+</p>
 
 ## Klasörler
 
@@ -51,3 +89,10 @@ SAYZEK tez projesi.
 | ├ [`pilot_01_sonuclar.md`](raporlar/pilot_01_sonuclar.md) | Pilot deneyin sayısal sonuçları |
 | ├ [`pilot_01_notlar.md`](raporlar/pilot_01_notlar.md) | Pilot deneyin yorumu ve sonraki adımlar |
 | └ [`evren_platformu_ve_ozgunluk.md`](raporlar/evren_platformu_ve_ozgunluk.md) | EVREN platformu incelemesi ve özgünlük tartışması |
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="gorseller/alt_bant_koyu.svg">
+  <img src="gorseller/alt_bant_acik.svg" alt="Civciv ve ayıcık el sallıyor: okuduğunuz için teşekkürler" width="100%">
+</picture>
+</p>
