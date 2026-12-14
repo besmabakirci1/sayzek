@@ -28,7 +28,8 @@ SAYZEK tez projesi.
 
 1. [Çekirdek makaleler](literatur/1_cekirdek_makaleler.md): seçilmiş 35 önemli çalışmanın ayrıntılı özetleri
 2. [Literatür boşluğu](literatur/2_literatur_boslugu.md): literatürde ne eksik, tezin özgün katkıları
-3. [Pilot deney gözlemleri](raporlar/pilot_01_notlar.md)
+3. [Tüm makalelerin karşılaştırma tablosu](literatur/4_karsilastirma_tablosu.md)
+4. [Pilot deney gözlemleri](raporlar/pilot_01_notlar.md)
 
 ## Klasörler
 
@@ -38,6 +39,7 @@ SAYZEK tez projesi.
 | ├ [`1_cekirdek_makaleler.md`](literatur/1_cekirdek_makaleler.md) | Seçilmiş 35 çalışmanın özetleri |
 | ├ [`2_literatur_boslugu.md`](literatur/2_literatur_boslugu.md) | Literatür boşluğu analizi |
 | ├ [`3_tum_makaleler.md`](literatur/3_tum_makaleler.md) | 153 makalenin tamamı, 8 kategoride tablo |
+| ├ [`4_karsilastirma_tablosu.md`](literatur/4_karsilastirma_tablosu.md) | **153 makalenin karşılaştırma tablosu**: ne yapıyor, yöntem, veri/dil ve 8 ölçütte ✅ işaretleri |
 | ├ [`terimler_sozlugu.md`](literatur/terimler_sozlugu.md) | Türkçe → İngilizce literatür terimleri |
 | ├ [`makaleler_cekirdek/`](literatur/makaleler_cekirdek/) | **Önemli makalelerin PDF'leri (31)**; dosya adları özet dokümanındaki numaralarla aynı (A1, B10 …) |
 | └ [`makaleler_tumu/`](literatur/makaleler_tumu/) | 153 makaleden indirilebilen 140 PDF, kategori klasörlerinde |

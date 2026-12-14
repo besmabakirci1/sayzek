@@ -2,7 +2,7 @@
 
 **Tez:** Çok Modelli Ajan Hatlarında Zorluk Temelli Yönlendirme (Routing) ve Anlamsal Önbellekleme ile Gecikme-Maliyet Optimizasyonu
 
-> Bu dosya geniş taramadır. **Önce [`1_cekirdek_makaleler.md`](1_cekirdek_makaleler.md) dosyasını okuyun**; oradaki ~30 makale tezle doğrudan ilgilidir ve ayrıntılı özetlenmiştir. Boşluk analizi: [`2_literatur_boslugu.md`](2_literatur_boslugu.md).
+> Bu dosya geniş taramadır. **Önce [`1_cekirdek_makaleler.md`](1_cekirdek_makaleler.md) dosyasını okuyun**; oradaki ~30 makale tezle doğrudan ilgilidir ve ayrıntılı özetlenmiştir. Boşluk analizi: [`2_literatur_boslugu.md`](2_literatur_boslugu.md). Tüm makalelerin ölçüt ölçüt karşılaştırması: [`4_karsilastirma_tablosu.md`](4_karsilastirma_tablosu.md).
 
 PDF'ler [`makaleler/`](makaleler_tumu/) klasöründedir; yeniden indirmek için `python scripts/download_papers.py`.
 
