@@ -34,6 +34,7 @@ yoluyla doğruluk kaybını en aza indirirken gecikme ve token maliyetini düş�
 
 - [Literatür taraması, terimler sözlüğü ve veri seti planı](docs/literatur/literatur_taramasi.md)
 - [EVREN platformu incelemesi ve özgünlük stratejisi](docs/evren_platformu_ve_ozgunluk.md)
+- [EVREN Keşif Merkezi'ndeki uygun veri setleri](docs/evren_veri_setleri.md)
 
 Makale PDF'lerini indirmek için: `python scripts/download_papers.py` (PDF'ler `docs/literatur/makaleler/` altına iner, git'e eklenmez).
 
