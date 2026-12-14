@@ -1,0 +1,3732 @@
+[
+ {
+  "id": "W4387163503",
+  "cat": "routing",
+  "title": "Large Language Model Routing with Benchmark Datasets",
+  "year": 2023,
+  "cites": 254,
+  "doi": "https://doi.org/10.48550/arxiv.2309.15789",
+  "venue": "arXiv",
+  "authors": [
+   "Tal Shnitzer",
+   "Anthony Ou",
+   "Mírian Silva",
+   "Kate Soule",
+   "Yuekai Sun",
+   "Justin Solomon",
+   "Neil Thompson",
+   "Mikhail Yurochkin"
+  ],
+  "arxiv": "http://arxiv.org/abs/2309.15789",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2309.15789"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4395443209",
+  "cat": "routing",
+  "title": "Hybrid LLM: Cost-Efficient and Quality-Aware Query Routing",
+  "year": 2024,
+  "cites": 724,
+  "doi": "https://doi.org/10.48550/arxiv.2404.14618",
+  "venue": "International Conference on Learning Representations",
+  "authors": [
+   "Dujian Ding",
+   "Ankur Mallick",
+   "Chi Wang",
+   "Sim, Robert",
+   "Subhabrata Mukherjee",
+   "Victor Rühle",
+   "Laks V. S. Lakshmanan",
+   "Ahmed Hassan Awadallah"
+  ],
+  "arxiv": "http://arxiv.org/abs/2404.14618",
+  "acl": null,
+  "pdfs": [
+   "https://proceedings.iclr.cc/paper_files/paper/2024/file/b47d93c99fa22ac0b377578af0a1f63a-Paper-Conference.pdf",
+   "https://arxiv.org/pdf/2404.14618"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4400141368",
+  "cat": "routing",
+  "title": "RouteLLM: Learning to Route LLMs with Preference Data",
+  "year": 2025,
+  "cites": 986,
+  "doi": "https://doi.org/10.48550/arxiv.2406.18665",
+  "venue": "International Conference on Learning Representations",
+  "authors": [
+   "Isaac Ong",
+   "Amjad Almahairi",
+   "Wu, Vincent",
+   "Wei-Lin Chiang",
+   "Tianhao Wu",
+   "Joseph E. Gonzalez",
+   "M Waleed Kadous",
+   "Ion Gabriel Stoica"
+  ],
+  "arxiv": "http://arxiv.org/abs/2406.18665",
+  "acl": null,
+  "pdfs": [
+   "https://proceedings.iclr.cc/paper_files/paper/2025/file/5503a7c69d48a2f86fc00b3dc09de686-Paper-Conference.pdf",
+   "https://arxiv.org/pdf/2406.18665"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4392971790",
+  "cat": "routing",
+  "title": "RouterBench: A Benchmark for Multi-LLM Routing System",
+  "year": 2024,
+  "cites": 451,
+  "doi": "https://doi.org/10.48550/arxiv.2403.12031",
+  "venue": "arXiv",
+  "authors": [
+   "Qitian Jason Hu",
+   "Jacob Bieker",
+   "Xiuyu Li",
+   "Nan Jiang",
+   "Benjamin Keigwin",
+   "Gaurav Ranganath",
+   "Kurt Keutzer",
+   "Shriyash Upadhyay"
+  ],
+  "arxiv": "http://arxiv.org/abs/2403.12031",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2403.12031"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4404783163",
+  "cat": "routing",
+  "title": "TensorOpera Router: A Multi-Model Router for Efficient LLM Inference",
+  "year": 2024,
+  "cites": 107,
+  "doi": "https://doi.org/10.18653/v1/2024.emnlp-industry.34",
+  "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "authors": [
+   "Dimitris Stripelis",
+   "Zhaozhuo Xu",
+   "Zijian Hu",
+   "Alay Dilipbhai Shah",
+   "Jin Han",
+   "Yuhang Yao",
+   "Jipeng Zhang",
+   "Tong Zhang",
+   "Salman Avestimehr",
+   "Chaoyang He"
+  ],
+  "arxiv": "http://arxiv.org/abs/2408.12320",
+  "acl": null,
+  "pdfs": [
+   "https://aclanthology.org/2024.emnlp-industry.34.pdf",
+   "https://arxiv.org/pdf/2408.12320"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4407570965",
+  "cat": "routing",
+  "title": "Universal Model Routing for Efficient LLM Inference",
+  "year": 2026,
+  "cites": 150,
+  "doi": "https://doi.org/10.48550/arxiv.2502.08773",
+  "venue": "International Conference on Learning Representations",
+  "authors": [
+   "Wittawat Jitkrittum",
+   "Harikrishna Narasimhan",
+   "Ankit Singh Rawat",
+   "Jeevesh Juneja",
+   "Wang, Congchao",
+   "Zifeng Wang",
+   "Go, Alec",
+   "Chen‐Yu Lee",
+   "Pradeep Shenoy",
+   "Rina Panigrahy",
+   "Aditya Krishna Menon",
+   "Sanjiv Kumar"
+  ],
+  "arxiv": "http://arxiv.org/abs/2502.08773",
+  "acl": null,
+  "pdfs": [
+   "https://proceedings.iclr.cc/paper_files/paper/2026/file/113ae3a9762ca2168f860a8501d6ae25-Paper-Conference.pdf",
+   "https://arxiv.org/pdf/2502.08773"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4416506165",
+  "cat": "routing",
+  "title": "BEST-Route: Adaptive LLM Routing with Test-Time Optimal Compute",
+  "year": 2025,
+  "cites": 111,
+  "doi": "https://doi.org/10.48550/arxiv.2506.22716",
+  "venue": "International Conference on Machine Learning",
+  "authors": [
+   "Dujian Ding",
+   "Ankur Mallick",
+   "Shaokun Zhang",
+   "Chi Wang",
+   "Daniel Madrigal",
+   "Garcia, Mirian Del Carmen Hipolito",
+   "Menglin Xia",
+   "Laks V. S. Lakshmanan",
+   "Wu, Qingyun",
+   "Victor Rühle"
+  ],
+  "arxiv": "http://arxiv.org/abs/2506.22716",
+  "acl": null,
+  "pdfs": [
+   "https://raw.githubusercontent.com/mlresearch/v267/main/assets/ding25d/ding25d.pdf",
+   "https://arxiv.org/pdf/2506.22716"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4403322249",
+  "cat": "routing",
+  "title": "GraphRouter: A Graph-based Router for LLM Selections",
+  "year": 2025,
+  "cites": 218,
+  "doi": "https://doi.org/10.48550/arxiv.2410.03834",
+  "venue": "International Conference on Learning Representations",
+  "authors": [
+   "Feng, Tao",
+   "Yanzhen Shen",
+   "Jiaxuan You"
+  ],
+  "arxiv": "http://arxiv.org/abs/2410.03834",
+  "acl": null,
+  "pdfs": [
+   "https://proceedings.iclr.cc/paper_files/paper/2025/file/41b6674c28a9b93ec8d22a53ca25bc3b-Paper-Conference.pdf",
+   "https://arxiv.org/pdf/2410.03834"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4412945202",
+  "cat": "routing",
+  "title": "IRT-Router: Effective and Interpretable Multi-LLM Routing via Item Response Theory",
+  "year": 2025,
+  "cites": 97,
+  "doi": "https://doi.org/10.18653/v1/2025.acl-long.761",
+  "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+  "authors": [
+   "Wei Song",
+   "Zhenya Huang",
+   "Cheng Cheng",
+   "Weibo Gao",
+   "Bihan Xu",
+   "Guanhao Zhao",
+   "Fei Wang",
+   "Runze Wu"
+  ],
+  "arxiv": "http://arxiv.org/abs/2506.01048",
+  "acl": null,
+  "pdfs": [
+   "https://aclanthology.org/2025.acl-long.761.pdf",
+   "https://arxiv.org/pdf/2506.01048"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4401043635",
+  "cat": "routing",
+  "title": "Routing to the Expert: Efficient Reward-guided Ensemble of Large Language Models",
+  "year": 2024,
+  "cites": 309,
+  "doi": "https://doi.org/10.18653/v1/2024.naacl-long.109",
+  "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+  "authors": [
+   "Keming Lu",
+   "Hongyi Yuan",
+   "Runji Lin",
+   "Junyang Lin",
+   "Zheng Yuan",
+   "Chang Zhou",
+   "Jingren Zhou"
+  ],
+  "arxiv": "http://arxiv.org/abs/2311.08692",
+  "acl": null,
+  "pdfs": [
+   "https://aclanthology.org/2024.naacl-long.109.pdf",
+   "https://arxiv.org/pdf/2311.08692"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4386150385",
+  "cat": "routing",
+  "title": "Tryage: Real-time, intelligent Routing of User Prompts to Large Language Models",
+  "year": 2023,
+  "cites": 59,
+  "doi": "https://doi.org/10.48550/arxiv.2308.11601",
+  "venue": "arXiv",
+  "authors": [
+   "Surya N. Hari",
+   "Matt W. Thomson"
+  ],
+  "arxiv": "http://arxiv.org/abs/2308.11601",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2308.11601"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4400719267",
+  "cat": "routing",
+  "title": "MetaLLM: A High-performant and Cost-efficient Dynamic Framework for Wrapping LLMs",
+  "year": 2024,
+  "cites": 63,
+  "doi": "https://doi.org/10.48550/arxiv.2407.10834",
+  "venue": "arXiv",
+  "authors": [
+   "Quang H. Nguyen",
+   "Thinh Dao",
+   "Duy Cao Hoang",
+   "Juliette Decugis",
+   "Saurav Manchanda",
+   "Nitesh V. Chawla",
+   "Khoa D. Doan"
+  ],
+  "arxiv": "http://arxiv.org/abs/2407.10834",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2407.10834"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4417299034",
+  "cat": "routing",
+  "title": "RouterEval: A Comprehensive Benchmark for Routing LLMs to Explore Model-level Scaling Up in LLMs",
+  "year": 2025,
+  "cites": 61,
+  "doi": "https://doi.org/10.48550/arxiv.2503.10657",
+  "venue": "arXiv",
+  "authors": [
+   "Zhongzhan Huang",
+   "Guoming Ling",
+   "Yupei Lin",
+   "Yandong Chen",
+   "Shanshan Zhong",
+   "Hefeng Wu",
+   "Liang Lin"
+  ],
+  "arxiv": "http://arxiv.org/abs/2503.10657",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2503.10657"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4407231303",
+  "cat": "routing",
+  "title": "CARROT: A Cost Aware Rate Optimal Router",
+  "year": 2025,
+  "cites": 70,
+  "doi": "https://doi.org/10.48550/arxiv.2502.03261",
+  "venue": "arXiv",
+  "authors": [
+   "Seamus Somerstep",
+   "Felipe Maia Polo",
+   "Allysson Flavio Melo de Oliveira",
+   "Prattyush Mangal",
+   "Mírian Silva",
+   "Onkar Bhardwaj",
+   "Mikhail Yurochkin",
+   "Subha Maity"
+  ],
+  "arxiv": "http://arxiv.org/abs/2502.03261",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2502.03261"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4411120282",
+  "cat": "routing",
+  "title": "MixLLM: Dynamic Routing in Mixed Large Language Models",
+  "year": 2025,
+  "cites": 137,
+  "doi": "https://doi.org/10.18653/v1/2025.naacl-long.545",
+  "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+  "authors": [
+   "Xinyuan Wang",
+   "Yanchi Liu",
+   "Wei Cheng",
+   "Xujiang Zhao",
+   "Zhengzhang Chen",
+   "Wenchao Yu",
+   "Yanjie Fu",
+   "Haifeng Chen"
+  ],
+  "arxiv": "http://arxiv.org/abs/2502.18482",
+  "acl": null,
+  "pdfs": [
+   "https://aclanthology.org/2025.naacl-long.545.pdf",
+   "https://www.qeios.com/read/NS4GU3/pdf",
+   "https://arxiv.org/pdf/2502.18482"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4414487500",
+  "cat": "routing",
+  "title": "Cost-Aware Contrastive Routing for LLMs",
+  "year": 2025,
+  "cites": 34,
+  "doi": "https://doi.org/10.52202/085713-5202",
+  "venue": "neural information processing systems",
+  "authors": [
+   "Reza Shirkavand",
+   "Shangqian Gao",
+   "Peiran Yu",
+   "Heng Huang"
+  ],
+  "arxiv": "http://arxiv.org/abs/2508.12491",
+  "acl": null,
+  "pdfs": [
+   "https://proceedings.neurips.cc/paper_files/paper/2025/file/e46eb6403af68506331f941282d838aa-Paper-Conference.pdf",
+   "https://arxiv.org/pdf/2508.12491"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4407208970",
+  "cat": "routing",
+  "title": "LLM Bandit: Cost-Efficient LLM Generation via Preference-Conditioned Dynamic Routing",
+  "year": 2025,
+  "cites": 48,
+  "doi": "https://doi.org/10.48550/arxiv.2502.02743",
+  "venue": "arXiv",
+  "authors": [
+   "Yang Li"
+  ],
+  "arxiv": "http://arxiv.org/abs/2502.02743",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2502.02743"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4414004064",
+  "cat": "routing",
+  "title": "ThriftLLM: On Cost-Effective Selection of Large Language Models for Classification Queries",
+  "year": 2025,
+  "cites": 45,
+  "doi": "https://doi.org/10.14778/3749646.3749702",
+  "venue": "Proceedings of the VLDB Endowment",
+  "authors": [
+   "Keke Huang",
+   "Yimin Shi",
+   "Dujian Ding",
+   "Yifei Li",
+   "Fei Yang",
+   "Laks V. S. Lakshmanan",
+   "Xiaokui Xiao"
+  ],
+  "arxiv": "http://arxiv.org/abs/2501.04901",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2501.04901"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4407123540",
+  "cat": "routing",
+  "title": "Doing More with Less: A Survey on Routing Strategies for Resource Optimisation in Large Language Model-Based Systems",
+  "year": 2026,
+  "cites": 61,
+  "doi": "https://doi.org/10.1613/jair.1.19801",
+  "venue": "Journal of Artificial Intelligence Research",
+  "authors": [
+   "Clovis Varangot‐Reille",
+   "Christophe Bouvard",
+   "Mathieu Ciancone",
+   "Antoine Gourru",
+   "Marion Schaeffer",
+   "François Jacquenet"
+  ],
+  "arxiv": "https://arxiv.org/abs/2502.00409",
+  "acl": null,
+  "pdfs": [
+   "https://www.jair.org/index.php/jair/article/download/19801/27318",
+   "https://arxiv.org/pdf/2502.00409"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4415201218",
+  "cat": "routing",
+  "title": "Harnessing Multiple Large Language Models: A Survey on LLM Ensemble",
+  "year": 2026,
+  "cites": 169,
+  "doi": "https://doi.org/10.24963/ijcai.2026/867",
+  "venue": "International Joint Conference on Artificial Intelligence",
+  "authors": [
+   "Zhijun Chen",
+   "Xiaodong Lu",
+   "J. Jenny Li",
+   "Pengpeng Chen",
+   "Zhuoran Li",
+   "Kai Sun",
+   "Yuankai Luo",
+   "Qianren Mao",
+   "Ming Li",
+   "Likang Xiao",
+   "Dingqi Yang",
+   "Yikun Ban",
+   "Hailong Sun"
+  ],
+  "arxiv": "https://arxiv.org/abs/2502.18036",
+  "acl": null,
+  "pdfs": [
+   "https://www.ijcai.org/proceedings/2026/0867.pdf",
+   "https://arxiv.org/pdf/2502.18036"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4400488119",
+  "cat": "routing",
+  "title": "Merge, Ensemble, and Cooperate! A Survey on Collaborative Strategies in the Era of Large Language Models",
+  "year": 2024,
+  "cites": 137,
+  "doi": "https://doi.org/10.48550/arxiv.2407.06089",
+  "venue": "arXiv",
+  "authors": [
+   "Jinliang Lu",
+   "Ziliang Pang",
+   "Min Xiao",
+   "Yaochen Zhu",
+   "Rui Xia",
+   "Jiajun Zhang"
+  ],
+  "arxiv": "http://arxiv.org/abs/2407.06089",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2407.06089"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4401042311",
+  "cat": "routing",
+  "title": "OrchestraLLM: Efficient Orchestration of Language Models for Dialogue State Tracking",
+  "year": 2024,
+  "cites": 46,
+  "doi": "https://doi.org/10.18653/v1/2024.naacl-long.79",
+  "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+  "authors": [
+   "Chia-Hsuan Lee",
+   "Hao Cheng",
+   "Mari Ostendorf"
+  ],
+  "arxiv": "http://arxiv.org/abs/2311.09758",
+  "acl": null,
+  "pdfs": [
+   "https://aclanthology.org/2024.naacl-long.79.pdf",
+   "https://arxiv.org/pdf/2311.09758"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W7224214934",
+  "cat": "routing",
+  "title": "A Systematic Survey of Large Language Model Routing",
+  "year": 2026,
+  "cites": 4,
+  "doi": "https://doi.org/10.18653/2026.findings-emnlp.2072",
+  "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+  "authors": [
+   "Chang Jiangeng",
+   "Xingyu Wu",
+   "KC Tan",
+   "Mengling Feng"
+  ],
+  "arxiv": null,
+  "acl": null,
+  "pdfs": [
+   "https://aclanthology.org/2026.findings-emnlp.2072.pdf"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4396782896",
+  "cat": "routing",
+  "title": "Optimising Calls to Large Language Models with Uncertainty-Based Two-Tier Selection",
+  "year": 2024,
+  "cites": 41,
+  "doi": "https://doi.org/10.48550/arxiv.2405.02134",
+  "venue": "Edinburgh Research Explorer (University of Edinburgh)",
+  "authors": [
+   "Guillem Ramírez",
+   "Alexandra Birch",
+   "Ivan Titov"
+  ],
+  "arxiv": "http://arxiv.org/abs/2405.02134",
+  "acl": null,
+  "pdfs": [
+   "https://www.pure.ed.ac.uk/ws/files/691628097/RamirezEtalCOLM2024OptimisingCallsTo.pdf",
+   "https://arxiv.org/pdf/2405.02134"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4415795852",
+  "cat": "routing",
+  "title": "Cost-efficient Knowledge-based Question Answering with Large Language Models",
+  "year": 2024,
+  "cites": 26,
+  "doi": "https://doi.org/10.52202/079017-3660",
+  "venue": "neural information processing systems",
+  "authors": [
+   "Junnan Dong",
+   "Qinggang Zhang",
+   "Chuang Zhou",
+   "Hao Chen",
+   "Daochen Zha",
+   "Xiao Xia Huang"
+  ],
+  "arxiv": "http://arxiv.org/abs/2405.17337",
+  "acl": null,
+  "pdfs": [
+   "https://proceedings.neurips.cc/paper_files/paper/2024/file/d0aafec03d59db29a92fa683bd783374-Paper-Conference.pdf",
+   "https://arxiv.org/pdf/2405.17337"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4376122773",
+  "cat": "cascade",
+  "title": "FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance",
+  "year": 2024,
+  "cites": 1730,
+  "doi": "https://doi.org/10.48550/arxiv.2305.05176",
+  "venue": "Transactions on machine learning research",
+  "authors": [
+   "Lingjiao Chen",
+   "Matei Zaharia",
+   "James Zou"
+  ],
+  "arxiv": "http://arxiv.org/abs/2305.05176",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2305.05176"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4320858367",
+  "cat": "cascade",
+  "title": "Language Model Cascades",
+  "year": 2022,
+  "cites": 181,
+  "doi": "https://doi.org/10.48550/arxiv.2207.10342",
+  "venue": "arXiv",
+  "authors": [
+   "David Dohan",
+   "Winnie Xu",
+   "Aitor Lewkowycz",
+   "Jacob Austin",
+   "David Bieber",
+   "Raphael Gontijo Lopes",
+   "Yuhuai Wu",
+   "Henryk Michalewski",
+   "Rif A. Saurous",
+   "Jascha Sohl‐Dickstein",
+   "Kevin Murphy",
+   "Charles A. Sutton"
+  ],
+  "arxiv": "http://arxiv.org/abs/2207.10342",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2207.10342"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4394907048",
+  "cat": "cascade",
+  "title": "Language Model Cascades: Token-level uncertainty and beyond",
+  "year": 2024,
+  "cites": 183,
+  "doi": "https://doi.org/10.48550/arxiv.2404.10136",
+  "venue": "International Conference on Learning Representations",
+  "authors": [
+   "Gupta, Neha",
+   "Harikrishna Narasimhan",
+   "Wittawat Jitkrittum",
+   "Ankit Singh Rawat",
+   "Aditya Krishna Menon",
+   "Sanjiv Kumar"
+  ],
+  "arxiv": "http://arxiv.org/abs/2404.10136",
+  "acl": null,
+  "pdfs": [
+   "https://proceedings.iclr.cc/paper_files/paper/2024/file/11f5520daf9132775e8604e89f53925a-Paper-Conference.pdf",
+   "https://arxiv.org/pdf/2404.10136"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4387427491",
+  "cat": "cascade",
+  "title": "Large Language Model Cascades with Mixture of Thoughts Representations for Cost-efficient Reasoning",
+  "year": 2024,
+  "cites": 158,
+  "doi": "https://doi.org/10.48550/arxiv.2310.03094",
+  "venue": "International Conference on Learning Representations",
+  "authors": [
+   "Murong Yue",
+   "Jie Zhao",
+   "Min Zhang",
+   "Du, Liang",
+   "Ziyu Yao"
+  ],
+  "arxiv": "http://arxiv.org/abs/2310.03094",
+  "acl": null,
+  "pdfs": [
+   "https://proceedings.iclr.cc/paper_files/paper/2024/file/5de11e930c1bbfda5d4fc9d2b0924032-Paper-Conference.pdf",
+   "https://arxiv.org/pdf/2310.03094"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4415800788",
+  "cat": "cascade",
+  "title": "AutoMix: Automatically Mixing Language Models",
+  "year": 2024,
+  "cites": 330,
+  "doi": "https://doi.org/10.52202/079017-4164",
+  "venue": "neural information processing systems",
+  "authors": [
+   "Pranjal Aggarwal",
+   "Aman Madaan",
+   "Ankit Anand",
+   "Srividya Pranavi Potharaju",
+   "Swaroop Ranjan Mishra",
+   "Pei Zhou",
+   "Aditya Gupta",
+   "Dheeraj Rajagopal",
+   "Karthik Kappaganthu",
+   "Yiming Yang",
+   "Shyam Upadhyay",
+   "Manaal Faruqui",
+   "Mausam Mausam"
+  ],
+  "arxiv": "http://arxiv.org/abs/2310.12963",
+  "acl": null,
+  "pdfs": [
+   "https://proceedings.neurips.cc/paper_files/paper/2024/file/ecda225cb187b40ea8edc1f46b03ffda-Paper-Conference.pdf",
+   "https://arxiv.org/pdf/2310.12963"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4403570545",
+  "cat": "cascade",
+  "title": "A Unified Approach to Routing and Cascading for LLMs",
+  "year": 2025,
+  "cites": 148,
+  "doi": "https://doi.org/10.48550/arxiv.2410.10347",
+  "venue": "International Conference on Machine Learning",
+  "authors": [
+   "Jasper Dekoninck",
+   "Maximilian Baader",
+   "Martin Vechev"
+  ],
+  "arxiv": "https://arxiv.org/abs/2410.10347",
+  "acl": null,
+  "pdfs": [
+   "https://raw.githubusercontent.com/mlresearch/v267/main/assets/dekoninck25a/dekoninck25a.pdf",
+   "https://arxiv.org/pdf/2410.10347"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W7133233212",
+  "cat": "cascade",
+  "title": "When Does Confidence-Based Cascade Deferral Suffice?",
+  "year": 2023,
+  "cites": 120,
+  "doi": "https://doi.org/10.52202/075280-0431",
+  "venue": "neural information processing systems",
+  "authors": [
+   "Wittawat Jitkrittum",
+   "Neha Gupta",
+   "Aditya Krishna Menon",
+   "Harikrishna Narasimhan",
+   "Ankit Singh Rawat",
+   "Sanjiv Kumar"
+  ],
+  "arxiv": "http://arxiv.org/abs/2307.02764",
+  "acl": null,
+  "pdfs": [
+   "https://proceedings.neurips.cc/paper_files/paper/2023/file/1f09e1ee5035a4c3fe38a5681cae5815-Paper-Conference.pdf",
+   "https://arxiv.org/pdf/2307.02764"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4415109958",
+  "cat": "cascade",
+  "title": "Gatekeeper: Improving Model Cascades Through Confidence Tuning",
+  "year": 2025,
+  "cites": 27,
+  "doi": "https://doi.org/10.52202/085713-0656",
+  "venue": "neural information processing systems",
+  "authors": [
+   "Stephan Rabanser",
+   "Nathalie Rauschmayr",
+   "Achin Kulshrestha",
+   "Petra Poklukar",
+   "Wittawat Jitkrittum",
+   "Sean Augenstein",
+   "Congchao Wang",
+   "Federico Tombari"
+  ],
+  "arxiv": "http://arxiv.org/abs/2502.19335",
+  "acl": null,
+  "pdfs": [
+   "https://www.proceedings.com/content/085/085713-0656open.pdf",
+   "https://proceedings.neurips.cc/paper_files/paper/2025/file/1c23f6ce43a7db43dfe31f26ceabfbfe-Paper-Conference.pdf",
+   "https://arxiv.org/pdf/2502.19335"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4407571717",
+  "cat": "cascade",
+  "title": "Cost-Saving LLM Cascades with Early Abstention",
+  "year": 2025,
+  "cites": 21,
+  "doi": "https://doi.org/10.48550/arxiv.2502.09054",
+  "venue": "arXiv",
+  "authors": [
+   "Michael J. Zellinger",
+   "Rex Liu",
+   "Matt Thomson"
+  ],
+  "arxiv": "http://arxiv.org/abs/2502.09054",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2502.09054"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4416159353",
+  "cat": "cascade",
+  "title": "C3PO: Optimized Large Language Model Cascades with Probabilistic Cost Constraints for Reasoning",
+  "year": 2025,
+  "cites": 17,
+  "doi": "https://doi.org/10.52202/085713-2832",
+  "venue": "neural information processing systems",
+  "authors": [
+   "Antonios Valkanas",
+   "Soumyasundar Pal",
+   "Pavel Rumiantsev",
+   "Yingxue Zhang",
+   "Mark Coates"
+  ],
+  "arxiv": "http://arxiv.org/abs/2511.07396",
+  "acl": null,
+  "pdfs": [
+   "https://proceedings.neurips.cc/paper_files/paper/2025/file/79f03e5d0a6a4e34b38ddcc7dd204897-Paper-Conference.pdf",
+   "https://arxiv.org/pdf/2511.07396"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4391671103",
+  "cat": "cascade",
+  "title": "Online Cascade Learning for Efficient Inference over Streams",
+  "year": 2024,
+  "cites": 38,
+  "doi": "https://doi.org/10.48550/arxiv.2402.04513",
+  "venue": "International Conference on Machine Learning",
+  "authors": [
+   "Lunyiu Nie",
+   "Zhimin Ding",
+   "Erdong Hu",
+   "Christopher Jermaine",
+   "Swarat Chaudhuri"
+  ],
+  "arxiv": "http://arxiv.org/abs/2402.04513",
+  "acl": null,
+  "pdfs": [
+   "https://raw.githubusercontent.com/mlresearch/v235/main/assets/nie24a/nie24a.pdf",
+   "https://arxiv.org/pdf/2402.04513"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W3175772341",
+  "cat": "cascade",
+  "title": "Learning to Cascade: Confidence Calibration for Improving the Accuracy and Computational Cost of Cascade Inference Systems",
+  "year": 2021,
+  "cites": 33,
+  "doi": "https://doi.org/10.1609/aaai.v35i8.16900",
+  "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+  "authors": [
+   "Shohei Enomoro",
+   "Takeharu Eda"
+  ],
+  "arxiv": "http://arxiv.org/abs/2104.09286",
+  "acl": null,
+  "pdfs": [
+   "https://ojs.aaai.org/index.php/AAAI/article/download/16900/16707",
+   "https://arxiv.org/pdf/2104.09286"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4224075666",
+  "cat": "cascade",
+  "title": "TangoBERT: Reducing Inference Cost by using Cascaded Architecture",
+  "year": 2022,
+  "cites": 16,
+  "doi": "https://doi.org/10.48550/arxiv.2204.06271",
+  "venue": "arXiv",
+  "authors": [
+   "Mamou, Jonathan",
+   "Oren Pereg",
+   "Moshe Wasserblat",
+   "Roy Schwartz"
+  ],
+  "arxiv": "http://arxiv.org/abs/2204.06271",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2204.06271"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4399198692",
+  "cat": "cascade",
+  "title": "Faster Cascades via Speculative Decoding",
+  "year": 2025,
+  "cites": 66,
+  "doi": "https://doi.org/10.48550/arxiv.2405.19261",
+  "venue": "International Conference on Learning Representations",
+  "authors": [
+   "Harikrishna Narasimhan",
+   "Wittawat Jitkrittum",
+   "Ankit Singh Rawat",
+   "Seung‐Yeon Kim",
+   "Neha Gupta",
+   "Aditya Krishna Menon",
+   "Sanjiv Kumar"
+  ],
+  "arxiv": "http://arxiv.org/abs/2405.19261",
+  "acl": null,
+  "pdfs": [
+   "https://proceedings.iclr.cc/paper_files/paper/2025/file/6f43166f50f26e8d8f3edc5545b0749f-Paper-Conference.pdf",
+   "https://arxiv.org/pdf/2405.19261"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4416037319",
+  "cat": "cascade",
+  "title": "Semantic Agreement Enables Efficient Open-Ended LLM Cascades",
+  "year": 2025,
+  "cites": 12,
+  "doi": "https://doi.org/10.18653/v1/2025.emnlp-industry.171",
+  "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "authors": [
+   "Duncan Soiffer",
+   "Steven Kolawole",
+   "Virginia Smith"
+  ],
+  "arxiv": null,
+  "acl": null,
+  "pdfs": [
+   "https://aclanthology.org/2025.emnlp-industry.171.pdf"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W3033575144",
+  "cat": "cascade",
+  "title": "Consistent Estimators for Learning to Defer to an Expert",
+  "year": 2020,
+  "cites": 580,
+  "doi": "https://doi.org/10.48550/arxiv.2006.01862",
+  "venue": "International Conference on Machine Learning",
+  "authors": [
+   "Hussein Mozannar",
+   "David Alexander Sontag"
+  ],
+  "arxiv": "http://arxiv.org/abs/2006.01862",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2006.01862",
+   "https://dspace.mit.edu/bitstream/1721.1/151827/1/mozannar-mozannar-sm-idss-2023-thesis.pdf"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W2891947597",
+  "cat": "cascade",
+  "title": "Predict Responsibly: Improving Fairness and Accuracy by Learning to Defer",
+  "year": 2018,
+  "cites": 446,
+  "doi": "https://doi.org/10.48550/arxiv.1711.06664",
+  "venue": "neural information processing systems",
+  "authors": [
+   "David Madras",
+   "Toniann Pitassi",
+   "Richard S. Zemel"
+  ],
+  "arxiv": "http://arxiv.org/abs/1711.06664",
+  "acl": null,
+  "pdfs": [
+   "https://proceedings.neurips.cc/paper_files/paper/2018/file/09d37c08f7b129e96277388757530c72-Paper.pdf",
+   "https://arxiv.org/pdf/1711.06664"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4221142770",
+  "cat": "cascade",
+  "title": "Calibrated Learning to Defer with One-vs-All Classifiers",
+  "year": 2022,
+  "cites": 112,
+  "doi": "https://doi.org/10.48550/arxiv.2202.03673",
+  "venue": "International Conference on Machine Learning",
+  "authors": [
+   "Rajeev Verma",
+   "Eric Nalisnick"
+  ],
+  "arxiv": "http://arxiv.org/abs/2202.03673",
+  "acl": null,
+  "pdfs": [
+   "https://proceedings.mlr.press/v162/verma22c/verma22c.pdf",
+   "https://arxiv.org/pdf/2202.03673"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W7133202358",
+  "cat": "cascade",
+  "title": "Two-Stage Learning to Defer with Multiple Experts",
+  "year": 2023,
+  "cites": 113,
+  "doi": "https://doi.org/10.52202/075280-0159",
+  "venue": "neural information processing systems",
+  "authors": [
+   "Anqi Mao",
+   "Christopher Mohri",
+   "Mehryar Mohri",
+   "Yutao Zhong"
+  ],
+  "arxiv": null,
+  "acl": null,
+  "pdfs": [
+   "https://proceedings.neurips.cc/paper_files/paper/2023/file/0b17d256cf1fe1cc084922a8c6b565b7-Paper-Conference.pdf"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W2164598857",
+  "cat": "cascade",
+  "title": "Rapid object detection using a boosted cascade of simple features",
+  "year": 2005,
+  "cites": 16426,
+  "doi": "https://doi.org/10.1109/cvpr.2001.990517",
+  "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+  "authors": [
+   "Paul A. Viola",
+   "Michael Jones"
+  ],
+  "arxiv": null,
+  "acl": null,
+  "pdfs": [],
+  "oa": false
+ },
+ {
+  "id": "W3035038672",
+  "cat": "cascade",
+  "title": "DeeBERT: Dynamic Early Exiting for Accelerating BERT Inference",
+  "year": 2020,
+  "cites": 745,
+  "doi": "https://doi.org/10.18653/v1/2020.acl-main.204",
+  "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+  "authors": [
+   "Ji Xin",
+   "Raphael Tang",
+   "Jaejun Lee",
+   "Yaoliang Yu",
+   "Jimmy Lin"
+  ],
+  "arxiv": "http://arxiv.org/abs/2004.12993",
+  "acl": null,
+  "pdfs": [
+   "https://www.aclweb.org/anthology/2020.acl-main.204.pdf",
+   "https://arxiv.org/pdf/2004.12993"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W3033737024",
+  "cat": "cascade",
+  "title": "BERT Loses Patience: Fast and Robust Inference with Early Exit",
+  "year": 2020,
+  "cites": 484,
+  "doi": "https://doi.org/10.48550/arxiv.2006.04152",
+  "venue": "neural information processing systems",
+  "authors": [
+   "Wangchunshu Zhou",
+   "Canwen Xu",
+   "Tao Ge",
+   "Julian McAuley",
+   "Ke Xu",
+   "Furu Wei"
+  ],
+  "arxiv": "http://arxiv.org/abs/2006.04152",
+  "acl": null,
+  "pdfs": [
+   "https://proceedings.neurips.cc/paper_files/paper/2020/file/d4dd111a4fd973394238aca5c05bebe3-Paper.pdf",
+   "https://arxiv.org/pdf/2006.04152"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4402671987",
+  "cat": "cascade",
+  "title": "LayerSkip: Enabling Early Exit Inference and Self-Speculative Decoding",
+  "year": 2024,
+  "cites": 529,
+  "doi": "https://doi.org/10.18653/v1/2024.acl-long.681",
+  "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+  "authors": [
+   "Mostafa Elhoushi",
+   "Akshat Shrivastava",
+   "Diana Liskovich",
+   "Basil Hosmer",
+   "Bram Wasti",
+   "Liangzhen Lai",
+   "Anas Mahmoud",
+   "Bilge Acun",
+   "Saurabh Agarwal",
+   "Ahmed Roman",
+   "Ahmed A Aly",
+   "Beidi Chen",
+   "Carole-Jean Wu"
+  ],
+  "arxiv": "http://arxiv.org/abs/2404.16710",
+  "acl": null,
+  "pdfs": [
+   "https://aclanthology.org/2024.acl-long.681.pdf",
+   "https://arxiv.org/pdf/2404.16710"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4310561894",
+  "cat": "cascade",
+  "title": "Fast Inference from Transformers via Speculative Decoding",
+  "year": 2023,
+  "cites": 2470,
+  "doi": "https://doi.org/10.48550/arxiv.2211.17192",
+  "venue": "International Conference on Machine Learning",
+  "authors": [
+   "Yaniv Leviathan",
+   "Matan Kalman",
+   "Yossi Matias"
+  ],
+  "arxiv": "http://arxiv.org/abs/2211.17192",
+  "acl": null,
+  "pdfs": [
+   "https://proceedings.mlr.press/v202/leviathan23a/leviathan23a.pdf",
+   "https://arxiv.org/pdf/2211.17192"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W7133236027",
+  "cat": "cascade",
+  "title": "Speculative Decoding with Big Little Decoder",
+  "year": 2023,
+  "cites": 254,
+  "doi": "https://doi.org/10.52202/075280-1705",
+  "venue": "neural information processing systems",
+  "authors": [
+   "Sehoon Kim",
+   "Karttikeya Mangalam",
+   "Suhong Moon",
+   "Jitendra Malik",
+   "Michael W. Mahoney",
+   "Amir Gholami",
+   "Kurt Keutzer"
+  ],
+  "arxiv": "http://arxiv.org/abs/2302.07863",
+  "acl": null,
+  "pdfs": [
+   "https://proceedings.neurips.cc/paper_files/paper/2023/file/7b97adeafa1c51cf65263459ca9d0d7c-Paper-Conference.pdf",
+   "https://arxiv.org/pdf/2302.07863"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4415796693",
+  "cat": "cascade",
+  "title": "Cascade Speculative Drafting for Even Faster LLM Inference",
+  "year": 2024,
+  "cites": 122,
+  "doi": "https://doi.org/10.52202/079017-2738",
+  "venue": "neural information processing systems",
+  "authors": [
+   "Ziyi Chen",
+   "Xiaocong Yang",
+   "Jiacheng Lin",
+   "Chenkai Sun",
+   "Kevin Chen–Chuan Chang",
+   "Jie Huang"
+  ],
+  "arxiv": "http://arxiv.org/abs/2312.11462",
+  "acl": null,
+  "pdfs": [
+   "https://proceedings.neurips.cc/paper_files/paper/2024/file/9cb5b083ba4f5ca6bd05dd307a2fb354-Paper-Conference.pdf",
+   "https://arxiv.org/pdf/2312.11462"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W2626967530",
+  "cat": "uncertainty",
+  "title": "On Calibration of Modern Neural Networks",
+  "year": 2017,
+  "cites": 15634,
+  "doi": "https://doi.org/10.48550/arxiv.1706.04599",
+  "venue": "International Conference on Machine Learning",
+  "authors": [
+   "Chuan Guo",
+   "Geoff Pleiss",
+   "Yu Sun",
+   "Kilian Q. Weinberger"
+  ],
+  "arxiv": "http://arxiv.org/abs/1706.04599",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/1706.04599"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4285429195",
+  "cat": "uncertainty",
+  "title": "Language Models (Mostly) Know What They Know",
+  "year": 2022,
+  "cites": 3575,
+  "doi": "https://doi.org/10.48550/arxiv.2207.05221",
+  "venue": "arXiv",
+  "authors": [
+   "Saurav Kadavath",
+   "Tom Conerly",
+   "Amanda Askell",
+   "Tom Henighan",
+   "Dawn Drain",
+   "Ethan Perez",
+   "Nicholas Schiefer",
+   "Zac Hatfield-Dodds",
+   "Nova DasSarma",
+   "Eli Tran-Johnson",
+   "Scott R. Johnston",
+   "Sheer El-Showk",
+   "Andy Jones",
+   "Nelson Elhage",
+   "Tristan Hume",
+   "Chen, Anna",
+   "Yuntao Bai",
+   "Sam Bowman",
+   "Stanislav Fort",
+   "Deep Ganguli",
+   "Danny Hernandez",
+   "Josh Jacobson",
+   "Jackson Kernion",
+   "Shauna Kravec",
+   "Liane Lovitt",
+   "Kamal Ndousse",
+   "Catherine Olsson",
+   "Sam Ringer",
+   "Dario Amodei",
+   "Tom P Brown",
+   "Jack Clark",
+   "Nicholas C. Joseph",
+   "Ben Mann",
+   "Sam McCandlish",
+   "Chris Olah",
+   "Jared Kaplan"
+  ],
+  "arxiv": "http://arxiv.org/abs/2207.05221",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2207.05221"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4385571050",
+  "cat": "uncertainty",
+  "title": "Do Large Language Models Know What They Don’t Know?",
+  "year": 2023,
+  "cites": 554,
+  "doi": "https://doi.org/10.18653/v1/2023.findings-acl.551",
+  "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+  "authors": [
+   "Zhangyue Yin",
+   "Qiushi Sun",
+   "Qipeng Guo",
+   "Jiawen Wu",
+   "Xipeng Qiu",
+   "Xuanjing Huang"
+  ],
+  "arxiv": "http://arxiv.org/abs/2305.18153",
+  "acl": null,
+  "pdfs": [
+   "https://aclanthology.org/2023.findings-acl.551.pdf",
+   "https://arxiv.org/pdf/2305.18153"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4321594373",
+  "cat": "uncertainty",
+  "title": "Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generation",
+  "year": 2023,
+  "cites": 1941,
+  "doi": "https://doi.org/10.48550/arxiv.2302.09664",
+  "venue": "International Conference on Learning Representations",
+  "authors": [
+   "Lorenz Kuhn",
+   "Yarin Gal",
+   "Sebastian Farquhar"
+  ],
+  "arxiv": "http://arxiv.org/abs/2302.09664",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2302.09664"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4399803256",
+  "cat": "uncertainty",
+  "title": "Detecting hallucinations in large language models using semantic entropy",
+  "year": 2024,
+  "cites": 2849,
+  "doi": "https://doi.org/10.1038/s41586-024-07421-0",
+  "venue": "Nature",
+  "authors": [
+   "Sebastian Farquhar",
+   "Jannik Kossen",
+   "Lorenz Kuhn",
+   "Yarin Gal"
+  ],
+  "arxiv": null,
+  "acl": null,
+  "pdfs": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11186750/pdf/41586_2024_Article_7421.pdf",
+   "https://ora.ox.ac.uk/objects/uuid:0653d09e-9368-4eb1-98bb-50d9dda7d3e5/files/rth83m040d"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4389518686",
+  "cat": "uncertainty",
+  "title": "Just Ask for Calibration: Strategies for Eliciting Calibrated Confidence Scores from Language Models Fine-Tuned with Human Feedback",
+  "year": 2023,
+  "cites": 1394,
+  "doi": "https://doi.org/10.18653/v1/2023.emnlp-main.330",
+  "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "authors": [
+   "Katherine Tian",
+   "Eric Mitchell",
+   "Allan Zhou",
+   "Archit Sharma",
+   "Rafael Rafailov",
+   "Huaxiu Yao",
+   "Chelsea Finn",
+   "Christopher D. Manning"
+  ],
+  "arxiv": "http://arxiv.org/abs/2305.14975",
+  "acl": null,
+  "pdfs": [
+   "https://aclanthology.org/2023.emnlp-main.330.pdf",
+   "https://arxiv.org/pdf/2305.14975"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4221161695",
+  "cat": "uncertainty",
+  "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+  "year": 2023,
+  "cites": 10500,
+  "doi": "https://doi.org/10.48550/arxiv.2203.11171",
+  "venue": "International Conference on Learning Representations",
+  "authors": [
+   "Xuezhi Wang",
+   "Wei, Jason",
+   "Dale Schuurmans",
+   "Quoc Viet Le",
+   "Ed H.",
+   "Sharan Narang",
+   "Aakanksha Chowdhery",
+   "Denny Zhou"
+  ],
+  "arxiv": "http://arxiv.org/abs/2203.11171",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2203.11171"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4411934268",
+  "cat": "uncertainty",
+  "title": "Know Your Limits: A Survey of Abstention in Large Language Models",
+  "year": 2025,
+  "cites": 391,
+  "doi": "https://doi.org/10.1162/tacl_a_00754",
+  "venue": "Transactions of the Association for Computational Linguistics",
+  "authors": [
+   "Bingbing Wen",
+   "Jihan Yao",
+   "Shangbin Feng",
+   "Chenjun Xu",
+   "Yulia Tsvetkov",
+   "Bill Howe",
+   "Lucy Lu Wang"
+  ],
+  "arxiv": "http://arxiv.org/abs/2407.18418",
+  "acl": null,
+  "pdfs": [
+   "https://direct.mit.edu/tacl/article-pdf/doi/10.1162/tacl_a_00754/2534960/tacl_a_00754.pdf",
+   "https://arxiv.org/pdf/2407.18418"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W3173618889",
+  "cat": "uncertainty",
+  "title": "The Art of Abstention: Selective Prediction and Error Regularization for Natural Language Processing",
+  "year": 2021,
+  "cites": 138,
+  "doi": "https://doi.org/10.18653/v1/2021.acl-long.84",
+  "venue": null,
+  "authors": [
+   "Ji Xin",
+   "Raphael Tang",
+   "Yaoliang Yu",
+   "Jimmy Lin"
+  ],
+  "arxiv": null,
+  "acl": null,
+  "pdfs": [
+   "https://aclanthology.org/2021.acl-long.84.pdf"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4412887878",
+  "cat": "uncertainty",
+  "title": "A Survey of Uncertainty Estimation Methods on Large Language Models",
+  "year": 2025,
+  "cites": 132,
+  "doi": "https://doi.org/10.18653/v1/2025.findings-acl.1101",
+  "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+  "authors": [
+   "Zhiqiu Xia",
+   "Jinxuan Xu",
+   "Yuqian Zhang",
+   "Hang Liu"
+  ],
+  "arxiv": "http://arxiv.org/abs/2503.00172",
+  "acl": null,
+  "pdfs": [
+   "https://aclanthology.org/2025.findings-acl.1101.pdf",
+   "https://arxiv.org/pdf/2503.00172"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4400023100",
+  "cat": "uncertainty",
+  "title": "Semantic Entropy Probes: Robust and Cheap Hallucination Detection in LLMs",
+  "year": 2024,
+  "cites": 394,
+  "doi": "https://doi.org/10.48550/arxiv.2406.15927",
+  "venue": "arXiv",
+  "authors": [
+   "Jannik Kossen",
+   "Jiatong Han",
+   "Muhammed Razzak",
+   "Lisa Schut",
+   "Shreshth A. Malik",
+   "Yarin Gal"
+  ],
+  "arxiv": "http://arxiv.org/abs/2406.15927",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2406.15927"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4292595846",
+  "cat": "uncertainty",
+  "title": "A Survey on Recent Approaches to Question Difficulty Estimation from Text",
+  "year": 2023,
+  "cites": 90,
+  "doi": "https://doi.org/10.1145/3556538",
+  "venue": "ACM Computing Surveys",
+  "authors": [
+   "Luca Benedetto",
+   "Paolo Cremonesi",
+   "Andrew Caines",
+   "Paula J. Buttery",
+   "Andrea Cappelli",
+   "Andrea Giussani",
+   "Roberto Turrin"
+  ],
+  "arxiv": null,
+  "acl": null,
+  "pdfs": [
+   "https://dl.acm.org/doi/pdf/10.1145/3556538",
+   "https://re.public.polimi.it/bitstream/11311/1220276/2/11311-1220276_Benedetto.pdf"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4404781606",
+  "cat": "uncertainty",
+  "title": "Large Language Models are Students at Various Levels: Zero-shot Question Difficulty Estimation",
+  "year": 2024,
+  "cites": 41,
+  "doi": "https://doi.org/10.18653/v1/2024.findings-emnlp.477",
+  "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+  "authors": [
+   "Jae-Woo Park",
+   "Seongjin Park",
+   "Hyun-Sik Won",
+   "Kang-Min Kim"
+  ],
+  "arxiv": null,
+  "acl": null,
+  "pdfs": [
+   "https://aclanthology.org/2024.findings-emnlp.477.pdf"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4309674289",
+  "cat": "uncertainty",
+  "title": "Survey of Hallucination in Natural Language Generation",
+  "year": 2023,
+  "cites": 12464,
+  "doi": "https://doi.org/10.1145/3571730",
+  "venue": "ACM Computing Surveys",
+  "authors": [
+   "Ziwei Ji",
+   "Nayeon Lee",
+   "Rita Frieske",
+   "Tiezheng Yu",
+   "Dan Su",
+   "Yan Xu",
+   "Etsuko Ishii",
+   "Ye Jin Bang",
+   "Andrea Madotto",
+   "Pascale Fung"
+  ],
+  "arxiv": "http://arxiv.org/abs/2202.03629",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2202.03629"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4389523830",
+  "cat": "cache",
+  "title": "GPTCache: An Open-Source Semantic Cache for LLM Applications Enabling Faster Answers and Cost Savings",
+  "year": 2023,
+  "cites": 267,
+  "doi": "https://doi.org/10.18653/v1/2023.nlposs-1.24",
+  "venue": "Workshop for NLP Open Source Software (NLP-OSS)",
+  "authors": [
+   "Fu Bang"
+  ],
+  "arxiv": null,
+  "acl": null,
+  "pdfs": [
+   "https://aclanthology.org/2023.nlposs-1.24.pdf"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4412610379",
+  "cat": "cache",
+  "title": "MeanCache: User-Centric Semantic Caching for LLM Web Services",
+  "year": 2025,
+  "cites": 74,
+  "doi": "https://doi.org/10.1109/ipdps64566.2025.00117",
+  "venue": "IEEE International Parallel and Distributed Processing Symposium (IPDPS)",
+  "authors": [
+   "Waris Gill",
+   "Mohamed Elidrisi",
+   "Pallavi Kalapatapu",
+   "Ammar Ahmed",
+   "Ali Anwar",
+   "Muhammad Ali Gulzar"
+  ],
+  "arxiv": "http://arxiv.org/abs/2403.02694",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2403.02694"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4402897391",
+  "cat": "cache",
+  "title": "SCALM: Towards Semantic Caching for Automated Chat Services with Large Language Models",
+  "year": 2024,
+  "cites": 59,
+  "doi": "https://doi.org/10.1109/iwqos61813.2024.10682957",
+  "venue": "International Workshop on Quality of Service",
+  "authors": [
+   "Jiaxing Li",
+   "Chi Xu",
+   "Feng Wang",
+   "Isaac M von Riedemann",
+   "Cong Zhang",
+   "Jiangchuan Liu"
+  ],
+  "arxiv": "http://arxiv.org/abs/2406.00025",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2406.00025"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4404389412",
+  "cat": "cache",
+  "title": "GPT Semantic Cache: Reducing LLM Costs and Latency via Semantic Embedding Caching",
+  "year": 2024,
+  "cites": 53,
+  "doi": "https://doi.org/10.48550/arxiv.2411.05276",
+  "venue": "arXiv",
+  "authors": [
+   "Sajal Regmi",
+   "Chetan Phakami Pun"
+  ],
+  "arxiv": "http://arxiv.org/abs/2411.05276",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2411.05276"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4391555811",
+  "cat": "cache",
+  "title": "Efficient Prompt Caching via Embedding Similarity",
+  "year": 2024,
+  "cites": 23,
+  "doi": "https://doi.org/10.48550/arxiv.2402.01173",
+  "venue": "arXiv",
+  "authors": [
+   "Hanlin Zhu",
+   "Banghua Zhu",
+   "Jiantao Jiao"
+  ],
+  "arxiv": "http://arxiv.org/abs/2402.01173",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2402.01173"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4414243320",
+  "cat": "cache",
+  "title": "ContextCache: Context-Aware Semantic Cache for Multi-Turn Queries in Large Language Models",
+  "year": 2025,
+  "cites": 31,
+  "doi": "https://doi.org/10.14778/3750601.3750679",
+  "venue": "Proceedings of the VLDB Endowment",
+  "authors": [
+   "Jianxin Yan",
+   "Wangze Ni",
+   "Lei Chen",
+   "Xuemin Lin",
+   "Peng Cheng",
+   "Zhan Qin",
+   "Kui Ren"
+  ],
+  "arxiv": "http://arxiv.org/abs/2506.22791",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2506.22791"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4401113864",
+  "cat": "cache",
+  "title": "Context-based Semantic Caching for LLM Applications",
+  "year": 2024,
+  "cites": 23,
+  "doi": "https://doi.org/10.1109/cai59869.2024.00075",
+  "venue": "IEEE Conference on Artificial Intelligence (CAI)",
+  "authors": [
+   "Ramaswami Mohandoss"
+  ],
+  "arxiv": null,
+  "acl": null,
+  "pdfs": [],
+  "oa": false
+ },
+ {
+  "id": "W4409738288",
+  "cat": "cache",
+  "title": "Advancing Semantic Caching for LLMs with Domain-Specific Embeddings and Synthetic Data",
+  "year": 2025,
+  "cites": 12,
+  "doi": "https://doi.org/10.48550/arxiv.2504.02268",
+  "venue": "arXiv",
+  "authors": [
+   "Waris Gill",
+   "Justin Cechmanek",
+   "Tyler Hutcherson",
+   "Srijith Rajamohan",
+   "Jen Agarwal",
+   "Muhammad Ali Gulzar",
+   "Manvinder Singh",
+   "Benoit Dion"
+  ],
+  "arxiv": "http://arxiv.org/abs/2504.02268",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2504.02268"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4415910146",
+  "cat": "cache",
+  "title": "Category-Aware Semantic Caching for Heterogeneous LLM Workloads",
+  "year": 2025,
+  "cites": 10,
+  "doi": "https://doi.org/10.48550/arxiv.2510.26835",
+  "venue": "arXiv",
+  "authors": [
+   "Wang, Chen",
+   "X Liu",
+   "Yue Fei Zhu",
+   "Alaa Youssef",
+   "Priya Nagpurkar",
+   "H Chen"
+  ],
+  "arxiv": "http://arxiv.org/abs/2510.26835",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2510.26835"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W7158098060",
+  "cat": "cache",
+  "title": "Asynchronous Verified Semantic Caching for Tiered LLM Architectures",
+  "year": 2026,
+  "cites": 11,
+  "doi": "https://doi.org/10.1145/3805621.3807627",
+  "venue": "Workshop on Machine Learning and Systems (EuroMLSys)",
+  "authors": [
+   "Asmit Kumar Singh",
+   "Haozhe Wang",
+   "Laxmi Naga Santosh Attaluri",
+   "Tak Chiam",
+   "Weihua Zhu"
+  ],
+  "arxiv": "http://arxiv.org/abs/2602.13165",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2602.13165"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W7127161056",
+  "cat": "cache",
+  "title": "From Similarity to Vulnerability: Key Collision Attack on LLM Semantic Caching",
+  "year": 2026,
+  "cites": 12,
+  "doi": "https://doi.org/10.48550/arxiv.2601.23088",
+  "venue": "International Conference on Machine Learning",
+  "authors": [
+   "Zhixiang Zhang",
+   "Zesen Liu",
+   "Yuchong Xie",
+   "Quanfeng Huang",
+   "Dongdong She"
+  ],
+  "arxiv": "https://arxiv.org/abs/2601.23088",
+  "acl": null,
+  "pdfs": [
+   "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26dt/zhang26dt.pdf",
+   "https://arxiv.org/pdf/2601.23088"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4408912849",
+  "cat": "cache",
+  "title": "MinCache: A hybrid cache system for efficient chatbots with hierarchical embedding matching and LLM",
+  "year": 2025,
+  "cites": 16,
+  "doi": "https://doi.org/10.1016/j.future.2025.107822",
+  "venue": "Future Generation Computer Systems",
+  "authors": [
+   "Keihan Haqiq",
+   "Majid Vafaei Jahan",
+   "Saeede Anbaee Farimani",
+   "Seyed Mahmood Fattahi Masoom"
+  ],
+  "arxiv": null,
+  "acl": null,
+  "pdfs": [],
+  "oa": false
+ },
+ {
+  "id": "W7196989620",
+  "cat": "cache",
+  "title": "Generative Caching for Structurally Similar Prompts and Responses",
+  "year": 2025,
+  "cites": 12,
+  "doi": "https://doi.org/10.52202/085713-0162",
+  "venue": "neural information processing systems",
+  "authors": [
+   "Sarthak Chakraborty",
+   "Suman Nath",
+   "Xuchao Zhang",
+   "Chetan Bansal",
+   "Indranil Gupta"
+  ],
+  "arxiv": "http://arxiv.org/abs/2511.17565",
+  "acl": null,
+  "pdfs": [
+   "https://proceedings.neurips.cc/paper_files/paper/2025/file/07024f0479ae2f4981ed6cb3ebd81620-Paper-Conference.pdf",
+   "https://arxiv.org/pdf/2511.17565"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4388584589",
+  "cat": "cache",
+  "title": "Prompt Cache: Modular Attention Reuse for Low-Latency Inference",
+  "year": 2023,
+  "cites": 474,
+  "doi": "https://doi.org/10.48550/arxiv.2311.04934",
+  "venue": "arXiv",
+  "authors": [
+   "In Gim",
+   "Guojun Chen",
+   "Seung-seob Lee",
+   "Nikhil Sarda",
+   "Anurag Khandelwal",
+   "Lin Zhong"
+  ],
+  "arxiv": "http://arxiv.org/abs/2311.04934",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2311.04934"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4387321091",
+  "cat": "cache",
+  "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+  "year": 2023,
+  "cites": 12182,
+  "doi": "https://doi.org/10.1145/3600006.3613165",
+  "venue": "ACM SIGOPS Symposium on Operating Systems Principles (SOSP)",
+  "authors": [
+   "Woosuk Kwon",
+   "Zhuohan Li",
+   "Siyuan Zhuang",
+   "Ying Sheng",
+   "L Zheng",
+   "Cody Hao Yu",
+   "Joseph E. Gonzalez",
+   "Hao Zhang",
+   "Ion Gabriel Stoica"
+  ],
+  "arxiv": "http://arxiv.org/abs/2309.06180",
+  "acl": null,
+  "pdfs": [
+   "https://dl.acm.org/doi/pdf/10.1145/3600006.3613165",
+   "https://arxiv.org/pdf/2309.06180"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4408848702",
+  "cat": "cache",
+  "title": "CacheBlend: Fast Large Language Model Serving for RAG with Cached Knowledge Fusion",
+  "year": 2025,
+  "cites": 508,
+  "doi": "https://doi.org/10.1145/3689031.3696098",
+  "venue": "European Conference on Computer Systems",
+  "authors": [
+   "Jiayi Yao",
+   "Hanchen Li",
+   "Yuhan Liu",
+   "Siddhant Ray",
+   "Yihua Cheng",
+   "Qizheng Zhang",
+   "Kuntai Du",
+   "Shan Lu",
+   "Junchen Jiang"
+  ],
+  "arxiv": "http://arxiv.org/abs/2405.16444",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2405.16444"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4393853379",
+  "cat": "cache",
+  "title": "Cost-Efficient Large Language Model Serving for Multi-turn Conversations with CachedAttention",
+  "year": 2024,
+  "cites": 370,
+  "doi": "https://doi.org/10.48550/arxiv.2403.19708",
+  "venue": "arXiv",
+  "authors": [
+   "Bin Gao",
+   "Zhuomin He",
+   "Puru Sharma",
+   "Qingxuan Kang",
+   "Djordje Jevdjic",
+   "Junbo Deng",
+   "Xingkun Yang",
+   "Zhou Yu",
+   "P. B. Zuo"
+  ],
+  "arxiv": "http://arxiv.org/abs/2403.19708",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2403.19708"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4407425893",
+  "cat": "cache",
+  "title": "Auditing Prompt Caching in Language Model APIs",
+  "year": 2025,
+  "cites": 44,
+  "doi": "https://doi.org/10.48550/arxiv.2502.07776",
+  "venue": "International Conference on Machine Learning",
+  "authors": [
+   "Gu, Chenchen",
+   "Xiang Lisa Li",
+   "Rohith Kuditipudi",
+   "Percy Liang",
+   "Tatsunori Hashimoto"
+  ],
+  "arxiv": "http://arxiv.org/abs/2502.07776",
+  "acl": null,
+  "pdfs": [
+   "https://raw.githubusercontent.com/mlresearch/v267/main/assets/gu25b/gu25b.pdf",
+   "https://arxiv.org/pdf/2502.07776"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W2593864460",
+  "cat": "cache",
+  "title": "Billion-Scale Similarity Search with GPUs",
+  "year": 2019,
+  "cites": 8126,
+  "doi": "https://doi.org/10.1109/tbdata.2019.2921572",
+  "venue": "IEEE Transactions on Big Data",
+  "authors": [
+   "Jeff Johnson",
+   "Matthijs Douze",
+   "Hervé Jeǵou"
+  ],
+  "arxiv": "http://arxiv.org/abs/1702.08734",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/1702.08734"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W2963469388",
+  "cat": "cache",
+  "title": "Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs",
+  "year": 2018,
+  "cites": 4082,
+  "doi": "https://doi.org/10.1109/tpami.2018.2889473",
+  "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+  "authors": [
+   "Yu. A. Malkov",
+   "Dmitry A. Yashunin"
+  ],
+  "arxiv": "http://arxiv.org/abs/1603.09320",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/1603.09320"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W2124509324",
+  "cat": "cache",
+  "title": "Product Quantization for Nearest Neighbor Search",
+  "year": 2010,
+  "cites": 4318,
+  "doi": "https://doi.org/10.1109/tpami.2010.57",
+  "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+  "authors": [
+   "H. Jegou",
+   "Matthijs Douze",
+   "Cordelia Schmid"
+  ],
+  "arxiv": null,
+  "acl": null,
+  "pdfs": [
+   "https://hal.inria.fr/inria-00514462v2/document"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W2971193649",
+  "cat": "embedding",
+  "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+  "year": 2019,
+  "cites": 6515,
+  "doi": "https://doi.org/10.48550/arxiv.1908.10084",
+  "venue": "TUbilio (Technical University of Darmstadt)",
+  "authors": [
+   "Nils Reimers",
+   "Iryna Gurevych"
+  ],
+  "arxiv": "http://arxiv.org/abs/1908.10084",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/1908.10084"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W3156636935",
+  "cat": "embedding",
+  "title": "SimCSE: Simple Contrastive Learning of Sentence Embeddings",
+  "year": 2021,
+  "cites": 5786,
+  "doi": "https://doi.org/10.18653/v1/2021.emnlp-main.552",
+  "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "authors": [
+   "Tianyu Gao",
+   "Xingcheng Yao",
+   "Danqi Chen"
+  ],
+  "arxiv": "http://arxiv.org/abs/2104.08821",
+  "acl": null,
+  "pdfs": [
+   "https://aclanthology.org/2021.emnlp-main.552.pdf",
+   "https://arxiv.org/pdf/2104.08821"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4386576685",
+  "cat": "embedding",
+  "title": "MTEB: Massive Text Embedding Benchmark",
+  "year": 2023,
+  "cites": 2580,
+  "doi": "https://doi.org/10.18653/v1/2023.eacl-main.148",
+  "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+  "authors": [
+   "Niklas Muennighoff",
+   "Nouamane Tazi",
+   "Loïc Magne",
+   "Nils Reimers"
+  ],
+  "arxiv": "http://arxiv.org/abs/2210.07316",
+  "acl": null,
+  "pdfs": [
+   "https://aclanthology.org/2023.eacl-main.148.pdf",
+   "https://arxiv.org/pdf/2210.07316"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4310923309",
+  "cat": "embedding",
+  "title": "Text Embeddings by Weakly-Supervised Contrastive Pre-training",
+  "year": 2022,
+  "cites": 2485,
+  "doi": "https://doi.org/10.48550/arxiv.2212.03533",
+  "venue": "arXiv",
+  "authors": [
+   "Liang Wang",
+   "Nan Yang",
+   "Xiaolong Huang",
+   "Binxing Jiao",
+   "Linjun Yang",
+   "Daxin Jiang",
+   "Rangan Majumder",
+   "Furu Wei"
+  ],
+  "arxiv": "http://arxiv.org/abs/2212.03533",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2212.03533"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4391709827",
+  "cat": "embedding",
+  "title": "Multilingual E5 Text Embeddings: A Technical Report",
+  "year": 2024,
+  "cites": 1411,
+  "doi": "https://doi.org/10.48550/arxiv.2402.05672",
+  "venue": "arXiv",
+  "authors": [
+   "Liang Wang",
+   "Nan Yang",
+   "Xiaolong Huang",
+   "Linjun Yang",
+   "Rangan Majumder",
+   "Furu Wei"
+  ],
+  "arxiv": "http://arxiv.org/abs/2402.05672",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2402.05672"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4402670856",
+  "cat": "embedding",
+  "title": "M3-Embedding: Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation",
+  "year": 2024,
+  "cites": 3574,
+  "doi": "https://doi.org/10.18653/v1/2024.findings-acl.137",
+  "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+  "authors": [
+   "Jianlyu Chen",
+   "Shitao Xiao",
+   "Peitian Zhang",
+   "Kun Luo",
+   "Defu Lian",
+   "Zheng Liu"
+  ],
+  "arxiv": "http://arxiv.org/abs/2402.03216",
+  "acl": null,
+  "pdfs": [
+   "https://aclanthology.org/2024.findings-acl.137.pdf",
+   "https://arxiv.org/pdf/2402.03216"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4417252869",
+  "cat": "embedding",
+  "title": "Qwen3 Embedding: Advancing Text Embedding and Reranking Through Foundation Models",
+  "year": 2025,
+  "cites": 2708,
+  "doi": "https://doi.org/10.48550/arxiv.2506.05176",
+  "venue": "arXiv",
+  "authors": [
+   "Zhang, Yanzhao",
+   "Mingxin Li",
+   "Dingkun Long",
+   "Xin Zhang",
+   "Huan Lin",
+   "Baosong Yang",
+   "Pengjun Xie",
+   "An Yang",
+   "Dayiheng Liu",
+   "Junyang Lin",
+   "Fei Huang",
+   "Jingren Zhou"
+  ],
+  "arxiv": "http://arxiv.org/abs/2506.05176",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2506.05176"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W3039695075",
+  "cat": "embedding",
+  "title": "Language-agnostic BERT Sentence Embedding",
+  "year": 2022,
+  "cites": 2031,
+  "doi": "https://doi.org/10.18653/v1/2022.acl-long.62",
+  "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+  "authors": [
+   "Fangxiaoyu Feng",
+   "Yinfei Yang",
+   "Daniel M. Cer",
+   "Naveen Arivazhagan",
+   "Wei Wang"
+  ],
+  "arxiv": "http://arxiv.org/abs/2007.01852",
+  "acl": null,
+  "pdfs": [
+   "https://aclanthology.org/2022.acl-long.62.pdf",
+   "https://arxiv.org/pdf/2007.01852"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W3017604292",
+  "cat": "embedding",
+  "title": "Making Monolingual Sentence Embeddings Multilingual using Knowledge Distillation",
+  "year": 2020,
+  "cites": 1964,
+  "doi": "https://doi.org/10.18653/v1/2020.emnlp-main.365",
+  "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "authors": [
+   "Nils Reimers",
+   "Iryna Gurevych"
+  ],
+  "arxiv": "http://arxiv.org/abs/2004.09813",
+  "acl": null,
+  "pdfs": [
+   "https://www.aclweb.org/anthology/2020.emnlp-main.365.pdf",
+   "https://arxiv.org/pdf/2004.09813"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W3015883388",
+  "cat": "embedding",
+  "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+  "year": 2020,
+  "cites": 9772,
+  "doi": "https://doi.org/10.18653/v1/2020.emnlp-main.550",
+  "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "authors": [
+   "Vladimir Karpukhin",
+   "Barlas Oğuz",
+   "Sewon Min",
+   "Patrick Lewis",
+   "Ledell Wu",
+   "Sergey Edunov",
+   "Danqi Chen",
+   "Wen-tau Yih"
+  ],
+  "arxiv": "http://arxiv.org/abs/2004.04906",
+  "acl": null,
+  "pdfs": [
+   "https://www.aclweb.org/anthology/2020.emnlp-main.550.pdf",
+   "https://arxiv.org/pdf/2004.04906"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W2970752815",
+  "cat": "embedding",
+  "title": "PAWS-X: A Cross-lingual Adversarial Dataset for Paraphrase Identification",
+  "year": 2019,
+  "cites": 511,
+  "doi": "https://doi.org/10.18653/v1/d19-1382",
+  "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "authors": [
+   "Yinfei Yang",
+   "Yuan E. Zhang",
+   "Chris Tar",
+   "Jason Baldridge"
+  ],
+  "arxiv": "http://arxiv.org/abs/1908.11828",
+  "acl": null,
+  "pdfs": [
+   "https://www.aclweb.org/anthology/D19-1382.pdf",
+   "https://arxiv.org/pdf/1908.11828"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W2739351760",
+  "cat": "embedding",
+  "title": "SemEval-2017 Task 1: Semantic Textual Similarity Multilingual and Crosslingual Focused Evaluation",
+  "year": 2017,
+  "cites": 2813,
+  "doi": "https://doi.org/10.18653/v1/s17-2001",
+  "venue": "International Workshop on Semantic Evaluation (SemEval)",
+  "authors": [
+   "Daniel M. Cer",
+   "Mona Diab",
+   "Eneko Agirre",
+   "Iñigo López-Gazpio",
+   "Lucia Specia"
+  ],
+  "arxiv": "http://arxiv.org/abs/1708.00055",
+  "acl": null,
+  "pdfs": [
+   "https://www.aclweb.org/anthology/S17-2001.pdf",
+   "https://arxiv.org/pdf/1708.00055",
+   "https://hal.science/hal-01560674v1/file/SemEval001.pdf"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4403746919",
+  "cat": "embedding",
+  "title": "jina-embeddings-v3: Multilingual Embeddings With Task LoRA",
+  "year": 2024,
+  "cites": 379,
+  "doi": "https://doi.org/10.48550/arxiv.2409.10173",
+  "venue": "arXiv",
+  "authors": [
+   "Saba Sturua",
+   "Isabelle Mohr",
+   "Mohammad Kalim Akram",
+   "Michael Günther",
+   "Bo Wang",
+   "Markus Krimmel",
+   "Feng Wang",
+   "Georgios Mastrapas",
+   "Andreas Koukounas",
+   "Nan Wang",
+   "Han Xiao"
+  ],
+  "arxiv": "http://arxiv.org/abs/2409.10173",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2409.10173"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W107550075",
+  "cat": "turkish",
+  "title": "A Freely Available Morphological Analyzer for Turkish",
+  "year": 2010,
+  "cites": 147,
+  "doi": "https://doi.org/10.63317/3sqjjmc7u7w5",
+  "venue": "Language Resources and Evaluation Conference (LREC)",
+  "authors": [
+   "Çağrı Çöltekin"
+  ],
+  "arxiv": null,
+  "acl": null,
+  "pdfs": [
+   "http://www.lrec-conf.org/proceedings/lrec2010/pdf/109_Paper.pdf"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4285193872",
+  "cat": "turkish",
+  "title": "Mukayese: Turkish NLP Strikes Back",
+  "year": 2022,
+  "cites": 59,
+  "doi": "https://doi.org/10.18653/v1/2022.findings-acl.69",
+  "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+  "authors": [
+   "Ali Safaya",
+   "Emirhan Kurtuluş",
+   "Arda Goktogan",
+   "Deniz Yüret"
+  ],
+  "arxiv": "http://arxiv.org/abs/2203.01215",
+  "acl": null,
+  "pdfs": [
+   "https://aclanthology.org/2022.findings-acl.69.pdf",
+   "https://arxiv.org/pdf/2203.01215"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4404781619",
+  "cat": "turkish",
+  "title": "TurkishMMLU: Measuring Massive Multitask Language Understanding in Turkish",
+  "year": 2024,
+  "cites": 74,
+  "doi": "https://doi.org/10.18653/v1/2024.findings-emnlp.413",
+  "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+  "authors": [
+   "Arda Yüksel",
+   "Abdullatif Köksal",
+   "Lütfi Kerem Şenel",
+   "Anna Korhonen",
+   "Hinrich Schuetze"
+  ],
+  "arxiv": "http://arxiv.org/abs/2407.12402",
+  "acl": null,
+  "pdfs": [
+   "https://aclanthology.org/2024.findings-emnlp.413.pdf",
+   "https://arxiv.org/pdf/2407.12402",
+   "https://www.repository.cam.ac.uk/bitstreams/7a31cfd9-8d5e-407d-9dcd-84872e2b01e5/download"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4406031769",
+  "cat": "turkish",
+  "title": "Setting Standards in Turkish NLP: TR-MMLU for Large Language Model Evaluation",
+  "year": 2025,
+  "cites": 32,
+  "doi": "https://doi.org/10.48550/arxiv.2501.00593",
+  "venue": "arXiv",
+  "authors": [
+   "Mehmet Ali Bayram",
+   "Ali Arda Fincan",
+   "Ahmet Semih Gümüş",
+   "Banu Diri",
+   "Savaş Yıldırım",
+   "Öner Aytaş"
+  ],
+  "arxiv": "http://arxiv.org/abs/2501.00593",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2501.00593"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W7140088165",
+  "cat": "turkish",
+  "title": "Cetvel: A Unified Benchmark for Evaluating Language Understanding, Generation and Cultural Capacity of LLMs for Turkish",
+  "year": 2026,
+  "cites": 18,
+  "doi": "https://doi.org/10.18653/v1/2026.eacl-long.46",
+  "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+  "authors": [
+   "Yakup Er",
+   "İlker Kesen",
+   "Gözde Gül Sahin",
+   "Aykut Erdem"
+  ],
+  "arxiv": "http://arxiv.org/abs/2508.16431",
+  "acl": null,
+  "pdfs": [
+   "https://aclanthology.org/2026.eacl-long.46.pdf",
+   "https://arxiv.org/pdf/2508.16431"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W3206294784",
+  "cat": "turkish",
+  "title": "THQuAD: Turkish Historic Question Answering Dataset for Reading Comprehension",
+  "year": 2021,
+  "cites": 43,
+  "doi": "https://doi.org/10.1109/ubmk52708.2021.9559013",
+  "venue": "International Conference on Computer Science and Engineering (UBMK)",
+  "authors": [
+   "Fatih Soygazi",
+   "Okan Çiftçi",
+   "Ugurcan Kok",
+   "Soner Cengiz"
+  ],
+  "arxiv": null,
+  "acl": null,
+  "pdfs": [],
+  "oa": false
+ },
+ {
+  "id": "W3093949908",
+  "cat": "turkish",
+  "title": "Data and Representation for Turkish Natural Language Inference",
+  "year": 2020,
+  "cites": 63,
+  "doi": "https://doi.org/10.18653/v1/2020.emnlp-main.662",
+  "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "authors": [
+   "Emrah Budur",
+   "Rıza Özçelik",
+   "Tunga Güngör",
+   "Christopher E. Potts"
+  ],
+  "arxiv": "http://arxiv.org/abs/2004.14963",
+  "acl": null,
+  "pdfs": [
+   "https://www.aclweb.org/anthology/2020.emnlp-main.662.pdf",
+   "https://arxiv.org/pdf/2004.14963"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W3185274669",
+  "cat": "turkish",
+  "title": "Semantic Similarity Based Evaluation for Abstractive News Summarization",
+  "year": 2021,
+  "cites": 33,
+  "doi": "https://doi.org/10.18653/v1/2021.gem-1.3",
+  "venue": "Workshop on Generation, Evaluation and Metrics (GEM)",
+  "authors": [
+   "Figen Beken Fikri",
+   "Kemal Oflazer",
+   "Berrin A. Yanikoglu"
+  ],
+  "arxiv": null,
+  "acl": null,
+  "pdfs": [
+   "https://aclanthology.org/2021.gem-1.3.pdf"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W3183575093",
+  "cat": "turkish",
+  "title": "Turkish Dataset for Semantic Textual Similarity",
+  "year": 2021,
+  "cites": 8,
+  "doi": "https://doi.org/10.1109/siu53274.2021.9477982",
+  "venue": "Signal Processing and Communications Applications Conference (SIU)",
+  "authors": [
+   "Figen Beken Fikri",
+   "Kemal Oflazer",
+   "Berrin A. Yanikoglu"
+  ],
+  "arxiv": null,
+  "acl": null,
+  "pdfs": [],
+  "oa": false
+ },
+ {
+  "id": "W4410955559",
+  "cat": "turkish",
+  "title": "A Turkish Dataset and BERTurk-Contrastive Model for Semantic Textual Similarity",
+  "year": 2025,
+  "cites": 8,
+  "doi": "https://doi.org/10.61186/jist.48127.13.49.24",
+  "venue": "Journal of Information Systems and Telecommunication (JIST)",
+  "authors": [
+   "Somaiyeh Dehghan",
+   "Mehmet Fatih Amasyalı"
+  ],
+  "arxiv": null,
+  "acl": null,
+  "pdfs": [
+   "https://jist.ir/Journal/DownloadFile/48127"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4360951492",
+  "cat": "turkish",
+  "title": "Impact of Tokenization on Language Models: An Analysis for Turkish",
+  "year": 2023,
+  "cites": 214,
+  "doi": "https://doi.org/10.1145/3578707",
+  "venue": "ACM Transactions on Asian and Low-Resource Language Information Processing",
+  "authors": [
+   "Çağrı Toraman",
+   "Eyüp Halit Yılmaz",
+   "Furkan Şahinuç",
+   "Oguzhan Ozcelik"
+  ],
+  "arxiv": "http://arxiv.org/abs/2204.08832",
+  "acl": null,
+  "pdfs": [
+   "https://dl.acm.org/doi/pdf/10.1145/3578707",
+   "https://arxiv.org/pdf/2204.08832"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4294581889",
+  "cat": "turkish",
+  "title": "Resources for Turkish natural language processing: A critical survey",
+  "year": 2022,
+  "cites": 57,
+  "doi": "https://doi.org/10.1007/s10579-022-09605-4",
+  "venue": "Language Resources and Evaluation",
+  "authors": [
+   "Çağrı Çöltekin",
+   "A. Seza Doğruöz",
+   "Özlem Çetinoğlu"
+  ],
+  "arxiv": "http://arxiv.org/abs/2204.05042",
+  "acl": null,
+  "pdfs": [
+   "https://link.springer.com/content/pdf/10.1007/s10579-022-09605-4.pdf",
+   "https://biblio.ugent.be/publication/8765352/file/01GW25XCEZ3EV4W400DB3KY6CT.pdf",
+   "https://arxiv.org/pdf/2204.05042"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4234752074",
+  "cat": "turkish",
+  "title": "Information retrieval on Turkish texts",
+  "year": 2007,
+  "cites": 133,
+  "doi": "https://doi.org/10.1002/asi.20750",
+  "venue": "Journal of the American Society for Information Science and Technology",
+  "authors": [
+   "Fazlı Can",
+   "Seyit Koçberber",
+   "Erman Balçık",
+   "Cihan Kaynak",
+   "Huseyin Cagdas Ocalan",
+   "Onur M. Vursavas"
+  ],
+  "arxiv": null,
+  "acl": null,
+  "pdfs": [
+   "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/asi.20750",
+   "https://repository.bilkent.edu.tr/bitstreams/6405c512-f071-42d4-bdac-f5ae7d16202e/download"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W1538602818",
+  "cat": "turkish",
+  "title": "Stemming in Agglutinative Languages: A Probabilistic Stemmer for Turkish",
+  "year": 2003,
+  "cites": 17,
+  "doi": "https://doi.org/10.1007/978-3-540-39737-3_31",
+  "venue": "Lecture notes in computer science",
+  "authors": [
+   "Bekir Taner Dinçer",
+   "Bahar Karaoğlan"
+  ],
+  "arxiv": null,
+  "acl": null,
+  "pdfs": [],
+  "oa": false
+ },
+ {
+  "id": "W2218943781",
+  "cat": "turkish",
+  "title": "DeASCIIfication approach to handle diacritics in Turkish information retrieval",
+  "year": 2015,
+  "cites": 20,
+  "doi": "https://doi.org/10.1016/j.ipm.2015.08.004",
+  "venue": "Information Processing & Management",
+  "authors": [
+   "Ahmet Arslan"
+  ],
+  "arxiv": null,
+  "acl": null,
+  "pdfs": [],
+  "oa": false
+ },
+ {
+  "id": "W1915022094",
+  "cat": "turkish",
+  "title": "Morphological Disambiguation of Turkish Text with Perceptron Algorithm",
+  "year": 2007,
+  "cites": 132,
+  "doi": "https://doi.org/10.1007/978-3-540-70939-8_10",
+  "venue": "Lecture notes in computer science",
+  "authors": [
+   "Haşim Sak",
+   "Tunga Güngör",
+   "Murat Saraçlar"
+  ],
+  "arxiv": null,
+  "acl": null,
+  "pdfs": [],
+  "oa": false
+ },
+ {
+  "id": "W2049018290",
+  "cat": "turkish",
+  "title": "Tagging and morphological disambiguation of Turkish text",
+  "year": 1994,
+  "cites": 126,
+  "doi": "https://doi.org/10.3115/974358.974391",
+  "venue": "Conference on Applied Natural Language Processing",
+  "authors": [
+   "Kemal Oflazer",
+   "Ìlker Kuruöz"
+  ],
+  "arxiv": "http://arxiv.org/abs/cmp-lg/9407026",
+  "acl": null,
+  "pdfs": [
+   "https://dl.acm.org/doi/pdf/10.3115/974358.974391",
+   "https://arxiv.org/pdf/cmp-lg/9407026"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4404780810",
+  "cat": "turkish",
+  "title": "Bridging the Bosphorus: Advancing Turkish Large Language Models through Strategies for Low-Resource Language Adaptation and Benchmarking",
+  "year": 2024,
+  "cites": 33,
+  "doi": "https://doi.org/10.18653/v1/2024.mrl-1.21",
+  "venue": "Workshop on Multilingual Representation Learning (MRL)",
+  "authors": [
+   "Emre Can Acikgoz",
+   "Mete Erdogan",
+   "Deniz Yüret"
+  ],
+  "arxiv": "http://arxiv.org/abs/2405.04685",
+  "acl": null,
+  "pdfs": [
+   "https://aclanthology.org/2024.mrl-1.21.pdf",
+   "https://arxiv.org/pdf/2405.04685"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4391426158",
+  "cat": "turkish",
+  "title": "Effect of tokenization granularity for Turkish large language models",
+  "year": 2024,
+  "cites": 39,
+  "doi": "https://doi.org/10.1016/j.iswa.2024.200335",
+  "venue": "Intelligent Systems with Applications",
+  "authors": [
+   "Yiğit Bekir Kaya",
+   "Ahmet Cuneyd Tantug"
+  ],
+  "arxiv": null,
+  "acl": null,
+  "pdfs": [],
+  "oa": true
+ },
+ {
+  "id": "W4385328016",
+  "cat": "turkish",
+  "title": "Developing and Evaluating Tiny to Medium-Sized Turkish BERT Models",
+  "year": 2023,
+  "cites": 29,
+  "doi": "https://doi.org/10.48550/arxiv.2307.14134",
+  "venue": "arXiv",
+  "authors": [
+   "H. Toprak Kesgin",
+   "Muzaffer Kaan Yuce",
+   "Mehmet Fatih Amasyalı"
+  ],
+  "arxiv": "http://arxiv.org/abs/2307.14134",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2307.14134"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4283331272",
+  "cat": "turkish",
+  "title": "Graph-based Turkish text normalization and its impact on noisy text processing",
+  "year": 2022,
+  "cites": 26,
+  "doi": "https://doi.org/10.1016/j.jestch.2022.101192",
+  "venue": "Engineering Science and Technology an International Journal",
+  "authors": [
+   "Şeniz Demir",
+   "Berkay Topçu"
+  ],
+  "arxiv": null,
+  "acl": null,
+  "pdfs": [],
+  "oa": true
+ },
+ {
+  "id": "W4415709139",
+  "cat": "turkish",
+  "title": "TurkEmbed: Turkish Embedding Model on Natural Language Inference & Sentence Text Similarity Tasks",
+  "year": 2025,
+  "cites": 5,
+  "doi": "https://doi.org/10.1109/asyu67174.2025.11208511",
+  "venue": "Innovations in Intelligent Systems and Applications Conference (ASYU)",
+  "authors": [
+   "Özay Ezerceli",
+   "Gizem Gümüşçekiçci",
+   "Tuğba Erkoç",
+   "Berke Özenç"
+  ],
+  "arxiv": "http://arxiv.org/abs/2511.07595",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2511.07595",
+   "https://arxiv.org/pdf/2511.08376"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4287887888",
+  "cat": "turkish",
+  "title": "TurkishDelightNLP: A Neural Turkish NLP Toolkit",
+  "year": 2022,
+  "cites": 14,
+  "doi": "https://doi.org/10.18653/v1/2022.naacl-demo.3",
+  "venue": null,
+  "authors": [
+   "Hüseyin Aleçakır",
+   "Necva Bölücü",
+   "Burcu Can"
+  ],
+  "arxiv": null,
+  "acl": null,
+  "pdfs": [
+   "https://aclanthology.org/2022.naacl-demo.3.pdf"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4392487773",
+  "cat": "turkish",
+  "title": "VNLP: Turkish NLP Package",
+  "year": 2024,
+  "cites": 8,
+  "doi": "https://doi.org/10.48550/arxiv.2403.01309",
+  "venue": "arXiv",
+  "authors": [
+   "Meliksah Turker",
+   "Mehmet Erdi Arı",
+   "Aydın Han"
+  ],
+  "arxiv": "http://arxiv.org/abs/2403.01309",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2403.01309"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W2969626576",
+  "cat": "turkish",
+  "title": "Question Similarity Detection in Turkish Using Semantic Textual Similarity Methods",
+  "year": 2019,
+  "cites": 3,
+  "doi": "https://doi.org/10.1109/siu.2019.8806308",
+  "venue": "Signal Processing and Communications Applications Conference (SIU)",
+  "authors": [
+   "Eray Yıldız",
+   "Yasin Fındık"
+  ],
+  "arxiv": null,
+  "acl": null,
+  "pdfs": [],
+  "oa": false
+ },
+ {
+  "id": "W4304195432",
+  "cat": "agents_eval",
+  "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+  "year": 2023,
+  "cites": 15645,
+  "doi": "https://doi.org/10.48550/arxiv.2210.03629",
+  "venue": "International Conference on Learning Representations",
+  "authors": [
+   "Shunyu Yao",
+   "Jeffrey W. Zhao",
+   "Dian Yu",
+   "Nan Du",
+   "Izhak Shafran",
+   "Karthik Narasimhan",
+   "Yuan Cao"
+  ],
+  "arxiv": "http://arxiv.org/abs/2210.03629",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2210.03629"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W7133214447",
+  "cat": "agents_eval",
+  "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+  "year": 2023,
+  "cites": 8767,
+  "doi": "https://doi.org/10.52202/075280-2997",
+  "venue": "neural information processing systems",
+  "authors": [
+   "Timo Schick",
+   "Jane Dwivedi-Yu",
+   "Roberto Dessì",
+   "Roberta Răileanu",
+   "María Lomelí",
+   "Eric Hambro",
+   "Luke Zettlemoyer",
+   "Nicola Cancedda",
+   "Thomas Scialom"
+  ],
+  "arxiv": "http://arxiv.org/abs/2302.04761",
+  "acl": null,
+  "pdfs": [
+   "https://proceedings.neurips.cc/paper_files/paper/2023/file/d842425e4bf79ba039352da0f658a906-Paper-Conference.pdf",
+   "https://arxiv.org/pdf/2302.04761"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W7133224126",
+  "cat": "agents_eval",
+  "title": "Chain-Of-Thought Prompting Elicits Reasoning in Large Language Models",
+  "year": 2022,
+  "cites": 41207,
+  "doi": "https://doi.org/10.52202/068431-1800",
+  "venue": "neural information processing systems",
+  "authors": [
+   "Jason Wei",
+   "Xuezhi Wang",
+   "Dale Schuurmans",
+   "Maarten Bosma",
+   "Brian Ichter",
+   "Fei Xia",
+   "Ed H. Chi",
+   "Quoc Viet Le",
+   "Denny Zhou"
+  ],
+  "arxiv": "http://arxiv.org/abs/2201.11903",
+  "acl": null,
+  "pdfs": [
+   "https://proceedings.neurips.cc/paper_files/paper/2022/file/9d5609613524ecf4f15af0f7b31abca4-Paper-Conference.pdf",
+   "https://arxiv.org/pdf/2201.11903"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4385682136",
+  "cat": "agents_eval",
+  "title": "AgentBench: Evaluating LLMs as Agents",
+  "year": 2024,
+  "cites": 3241,
+  "doi": "https://doi.org/10.48550/arxiv.2308.03688",
+  "venue": "International Conference on Learning Representations",
+  "authors": [
+   "Xiao Liu",
+   "Hao Yu",
+   "Hanchen Zhang",
+   "Yifan Xu",
+   "Xuanyu Lei",
+   "Hanyu Lai",
+   "Gu, Yu",
+   "Hangliang Ding",
+   "Kaiwen Men",
+   "Kejuan Yang",
+   "Shudan Zhang",
+   "Xiang Zheng Deng",
+   "Aohan Zeng",
+   "Zhengxiao Du",
+   "Chenhui Zhang",
+   "Sheng Shen",
+   "Tianjun Zhang",
+   "Yu Su",
+   "Huan Sun",
+   "Minlie Huang",
+   "Yuxiao Dong",
+   "Jie Tang"
+  ],
+  "arxiv": "http://arxiv.org/abs/2308.03688",
+  "acl": null,
+  "pdfs": [
+   "https://proceedings.iclr.cc/paper_files/paper/2024/file/e9df36b21ff4ee211a8b71ee8b7e9f57-Paper-Conference.pdf",
+   "https://arxiv.org/pdf/2308.03688"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W7133239970",
+  "cat": "agents_eval",
+  "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+  "year": 2023,
+  "cites": 16369,
+  "doi": "https://doi.org/10.52202/075280-2020",
+  "venue": "neural information processing systems",
+  "authors": [
+   "Lianmin Zheng",
+   "Wei-Lin Chiang",
+   "Ying Sheng",
+   "Siyuan Zhuang",
+   "Zhanghao Wu",
+   "Yonghao Zhuang",
+   "Zi Lin",
+   "Zhuohan Li",
+   "Dacheng Li",
+   "Eric Xing",
+   "Hao Zhang",
+   "Joseph Gonzalez",
+   "Ion Stoica"
+  ],
+  "arxiv": "http://arxiv.org/abs/2306.05685",
+  "acl": null,
+  "pdfs": [
+   "https://proceedings.neurips.cc/paper_files/paper/2023/file/91f18a1287b398d378ef22505bf41832-Paper-Datasets_and_Benchmarks.pdf",
+   "https://arxiv.org/pdf/2306.05685"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4378189609",
+  "cat": "agents_eval",
+  "title": "Holistic Evaluation of Language Models",
+  "year": 2023,
+  "cites": 3864,
+  "doi": "https://doi.org/10.1111/nyas.15007",
+  "venue": "Annals of the New York Academy of Sciences",
+  "authors": [
+   "Rishi Bommasani",
+   "Percy Liang",
+   "Tong Lee"
+  ],
+  "arxiv": "http://arxiv.org/abs/2211.09110",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2211.09110"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W3174986053",
+  "cat": "agents_eval",
+  "title": "TAT-QA: A Question Answering Benchmark on a Hybrid of Tabular and Textual Content in Finance",
+  "year": 2021,
+  "cites": 791,
+  "doi": "https://doi.org/10.18653/v1/2021.acl-long.254",
+  "venue": null,
+  "authors": [
+   "Fengbin Zhu",
+   "Wenqiang Lei",
+   "Youcheng Huang",
+   "Chao Wang",
+   "Shuo Zhang",
+   "Jiancheng Lv",
+   "Fuli Feng",
+   "Tat‐Seng Chua"
+  ],
+  "arxiv": "http://arxiv.org/abs/2105.07624",
+  "acl": null,
+  "pdfs": [
+   "https://aclanthology.org/2021.acl-long.254.pdf",
+   "https://arxiv.org/pdf/2105.07624"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W3198243861",
+  "cat": "agents_eval",
+  "title": "FinQA: A Dataset of Numerical Reasoning over Financial Data",
+  "year": 2021,
+  "cites": 1220,
+  "doi": "https://doi.org/10.18653/v1/2021.emnlp-main.300",
+  "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "authors": [
+   "Zhiyu Chen",
+   "Wenhu Chen",
+   "Charese Smiley",
+   "Sameena Shah",
+   "Iana Borova",
+   "Dylan Langdon",
+   "Reema Moussa",
+   "Matt Beane",
+   "Ting-Hao Huang",
+   "Bryan Routledge",
+   "William Yang Wang"
+  ],
+  "arxiv": "http://arxiv.org/abs/2109.00122",
+  "acl": null,
+  "pdfs": [
+   "https://aclanthology.org/2021.emnlp-main.300.pdf",
+   "https://arxiv.org/pdf/2109.00122"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4309953112",
+  "cat": "agents_eval",
+  "title": "Program of Thoughts Prompting: Disentangling Computation from Reasoning for Numerical Reasoning Tasks",
+  "year": 2023,
+  "cites": 1747,
+  "doi": "https://doi.org/10.48550/arxiv.2211.12588",
+  "venue": "Transactions on machine learning research",
+  "authors": [
+   "Wenhu Chen",
+   "Xueguang Ma",
+   "Xinyi Wang",
+   "William W. Cohen"
+  ],
+  "arxiv": "http://arxiv.org/abs/2211.12588",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2211.12588"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W3098425262",
+  "cat": "agents_eval",
+  "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+  "year": 2020,
+  "cites": 31182,
+  "doi": "https://doi.org/10.48550/arxiv.2005.11401",
+  "venue": "neural information processing systems",
+  "authors": [
+   "Patrick Lewis",
+   "Ethan Perez",
+   "Aleksandra Piktus",
+   "Fabio Petroni",
+   "Vladimir Karpukhin",
+   "Naman Goyal",
+   "Heinrich Küttler",
+   "Mike Lewis",
+   "Wen-tau Yih",
+   "Tim Rocktäschel",
+   "Sebastian Riedel",
+   "Douwe Kiela"
+  ],
+  "arxiv": "http://arxiv.org/abs/2005.11401",
+  "acl": null,
+  "pdfs": [
+   "https://proceedings.neurips.cc/paper_files/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf",
+   "https://arxiv.org/pdf/2005.11401",
+   "https://discovery.ucl.ac.uk/id/eprint/10100504/1/2005.11401v1.pdf"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4392222465",
+  "cat": "agents_eval",
+  "title": "LLM Inference Unveiled: Survey and Roofline Model Insights",
+  "year": 2024,
+  "cites": 337,
+  "doi": "https://doi.org/10.48550/arxiv.2402.16363",
+  "venue": "arXiv",
+  "authors": [
+   "Zhihang Yuan",
+   "Yuzhang Shang",
+   "Yang Zhou",
+   "Zhen Dong",
+   "Zhe Zhou",
+   "Chenhao Xue",
+   "Bingzhe Wu",
+   "Zhikai Li",
+   "Qingyi Gu",
+   "Yong Jae Lee",
+   "Yan Yan",
+   "Beidi Chen",
+   "Guangyu Sun",
+   "Kurt Keutzer"
+  ],
+  "arxiv": "http://arxiv.org/abs/2402.16363",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2402.16363"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4409131852",
+  "cat": "agents_eval",
+  "title": "LLM Inference Serving: Survey of Recent Advances and Opportunities",
+  "year": 2024,
+  "cites": 173,
+  "doi": "https://doi.org/10.1109/hpec62836.2024.10938426",
+  "venue": "IEEE High Performance Extreme Computing Conference",
+  "authors": [
+   "Baolin Li",
+   "Yankai Jiang",
+   "Vijay N. Gadepally",
+   "Devesh Tiwari"
+  ],
+  "arxiv": "http://arxiv.org/abs/2407.12391",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2407.12391"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4414320956",
+  "cat": "agents_eval",
+  "title": "A Comprehensive Survey of Small Language Models in the Era of Large Language Models: Techniques, Enhancements, Applications, Collaboration with LLMs, and Trustworthiness",
+  "year": 2025,
+  "cites": 446,
+  "doi": "https://doi.org/10.1145/3768165",
+  "venue": "ACM Transactions on Intelligent Systems and Technology",
+  "authors": [
+   "Fali Wang",
+   "Zhiwei Zhang",
+   "Xianren Zhang",
+   "Zongyu Wu",
+   "Tzuhao Mo",
+   "Qiuhao Lu",
+   "Wanjing Wang",
+   "Rui Li",
+   "Junjie Xu",
+   "Xianfeng Tang",
+   "Qi He",
+   "Yao Ma",
+   "Ming S. Huang",
+   "Suhang Wang"
+  ],
+  "arxiv": "http://arxiv.org/abs/2411.03350",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2411.03350"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4403786771",
+  "cat": "agents_eval",
+  "title": "Small Language Models: Survey, Measurements, and Insights",
+  "year": 2024,
+  "cites": 333,
+  "doi": "https://doi.org/10.48550/arxiv.2409.15790",
+  "venue": "arXiv",
+  "authors": [
+   "Zhichun Lu",
+   "Xiang Li",
+   "Dongqi Cai",
+   "Runduan Yi",
+   "Fangming Liu",
+   "Xiwen Zhang",
+   "Nicholas D. Lane",
+   "Mengwei Xu"
+  ],
+  "arxiv": "http://arxiv.org/abs/2409.15790",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2409.15790"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4415796274",
+  "cat": "agents_eval",
+  "title": "MMLU-Pro: A More Robust and Challenging Multi-Task Language Understanding Benchmark",
+  "year": 2024,
+  "cites": 3241,
+  "doi": "https://doi.org/10.52202/079017-3018",
+  "venue": "neural information processing systems",
+  "authors": [
+   "Yubo Wang",
+   "Xueguang Ma",
+   "Ge Zhang",
+   "Yuansheng Ni",
+   "Abhranil Chandra",
+   "Shiguang Guo",
+   "Weiming Ren",
+   "Aaran Arulraj",
+   "Xuan He",
+   "Ziyan Jiang",
+   "Tianle Li",
+   "Max Ku",
+   "Kai Wang",
+   "Alex Zhuang",
+   "Rongqi Fan",
+   "Xiang Yue",
+   "Wenhu Chen"
+  ],
+  "arxiv": "http://arxiv.org/abs/2406.01574",
+  "acl": null,
+  "pdfs": [
+   "https://proceedings.neurips.cc/paper_files/paper/2024/file/ad236edc564f3e3156e1b2feafb99a24-Paper-Datasets_and_Benchmarks_Track.pdf",
+   "https://arxiv.org/pdf/2406.01574"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4412944984",
+  "cat": "agents_eval",
+  "title": "Global MMLU: Understanding and Addressing Cultural and Linguistic Biases in Multilingual Evaluation",
+  "year": 2025,
+  "cites": 460,
+  "doi": "https://doi.org/10.18653/v1/2025.acl-long.919",
+  "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+  "authors": [
+   "Shivalika Singh",
+   "Angelika Romanou",
+   "Clémentine Fourrier",
+   "David Ifeoluwa Adelani",
+   "Jian Gang Ngui",
+   "Daniel Vila-Suero",
+   "Peerat Limkonchotiwat",
+   "Kelly Marchisio",
+   "Wei Qi Leong",
+   "Yosephine Susanto",
+   "Raymond T. Ng",
+   "Shayne Longpre",
+   "Sebastian Ruder",
+   "Wei-Yin Ko",
+   "Antoine Bosselut",
+   "Alice H. Oh",
+   "Andre Martins",
+   "Leshem Choshen",
+   "Daphne Ippolito",
+   "Enzo Ferrante",
+   "Marzieh Fadaee",
+   "Beyza Ermiş",
+   "Sara Hooker"
+  ],
+  "arxiv": "http://arxiv.org/abs/2412.03304",
+  "acl": null,
+  "pdfs": [
+   "https://aclanthology.org/2025.acl-long.919.pdf",
+   "https://arxiv.org/pdf/2412.03304",
+   "https://infoscience.epfl.ch/bitstreams/44c0615f-4439-4e2d-be0d-251e9c4b4a4b/download"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W2982180741",
+  "cat": "agents_eval",
+  "title": "On the Cross-lingual Transferability of Monolingual Representations",
+  "year": 2020,
+  "cites": 1239,
+  "doi": "https://doi.org/10.18653/v1/2020.acl-main.421",
+  "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+  "authors": [
+   "Mikel Artetxe",
+   "Sebastian Ruder",
+   "Dani Yogatama"
+  ],
+  "arxiv": "http://arxiv.org/abs/1910.11856",
+  "acl": null,
+  "pdfs": [
+   "https://www.aclweb.org/anthology/2020.acl-main.421.pdf",
+   "https://arxiv.org/pdf/1910.11856"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W2980404057",
+  "cat": "agents_eval",
+  "title": "MLQA: Evaluating Cross-lingual Extractive Question Answering",
+  "year": 2020,
+  "cites": 766,
+  "doi": "https://doi.org/10.18653/v1/2020.acl-main.653",
+  "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+  "authors": [
+   "Patrick Lewis",
+   "Barlas Oğuz",
+   "Ruty Rinott",
+   "Sebastian Riedel",
+   "Holger Schwenk"
+  ],
+  "arxiv": "http://arxiv.org/abs/1910.07475",
+  "acl": null,
+  "pdfs": [
+   "https://www.aclweb.org/anthology/2020.acl-main.653.pdf",
+   "https://arxiv.org/pdf/1910.07475"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W3035579820",
+  "cat": "agents_eval",
+  "title": "XTREME: A Massively Multilingual Multi-task Benchmark for Evaluating Cross-lingual Generalisation",
+  "year": 2020,
+  "cites": 941,
+  "doi": null,
+  "venue": "International Conference on Machine Learning",
+  "authors": [
+   "Junjie Hu",
+   "Sebastian Ruder",
+   "Aditya Siddhant",
+   "Graham Neubig",
+   "Orhan Fırat",
+   "Melvin Johnson"
+  ],
+  "arxiv": "http://arxiv.org/abs/2003.11080",
+  "acl": null,
+  "pdfs": [],
+  "oa": true
+ },
+ {
+  "id": "W4362515116",
+  "cat": "agents_eval",
+  "title": "A Survey of Large Language Models",
+  "year": 2026,
+  "cites": 9239,
+  "doi": "https://doi.org/10.1007/s11704-026-60308-3",
+  "venue": "Frontiers of Computer Science",
+  "authors": [
+   "Wayne Xin Zhao",
+   "Kun Zhou",
+   "Junyi Li",
+   "Tianyi Tang",
+   "Zican Dong",
+   "Yupeng Hou",
+   "Beichen Zhang",
+   "Yingqian Min",
+   "Junjie Zhang",
+   "Peiyu Liu",
+   "Xiaolei Wang",
+   "Yifan Du",
+   "Chen Yang",
+   "Yushuo Chen",
+   "Zhipeng Chen",
+   "Jinhao Jiang",
+   "Ruiyang Ren",
+   "Yifan Li",
+   "Xinyu Tang",
+   "Zikang Liu",
+   "Yiwen Hu",
+   "Jian‐Yun Nie",
+   "Ji-Rong Wen"
+  ],
+  "arxiv": "https://arxiv.org/abs/2303.18223",
+  "acl": null,
+  "pdfs": [
+   "https://link.springer.com/content/pdf/10.1007/s11704-026-60308-3.pdf",
+   "https://arxiv.org/pdf/2303.18223",
+   "https://hdl.handle.net/2027.42/191367"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W3083410900",
+  "cat": "agents_eval",
+  "title": "Measuring Massive Multitask Language Understanding",
+  "year": 2020,
+  "cites": 6693,
+  "doi": "https://doi.org/10.48550/arxiv.2009.03300",
+  "venue": "arXiv",
+  "authors": [
+   "Dan Hendrycks",
+   "Collin Burns",
+   "Steven Basart",
+   "Andy Zou",
+   "Mantas Mazeika",
+   "Dawn Xiaodong Song",
+   "Jacob Steinhardt"
+  ],
+  "arxiv": "http://arxiv.org/abs/2009.03300",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2009.03300"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4402667037",
+  "cat": "agents_eval",
+  "title": "The Belebele Benchmark: a Parallel Reading Comprehension Dataset in 122 Language Variants",
+  "year": 2024,
+  "cites": 538,
+  "doi": "https://doi.org/10.18653/v1/2024.acl-long.44",
+  "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+  "authors": [
+   "Lucas Bandarkar",
+   "Davis Liang",
+   "Benjamin Müller",
+   "Mikel Artetxe",
+   "Satya Narayan Shukla",
+   "Donald Husa",
+   "Naman Goyal",
+   "Abhinandan Krishnan",
+   "Luke Zettlemoyer",
+   "Madian Khabsa"
+  ],
+  "arxiv": "http://arxiv.org/abs/2308.16884",
+  "acl": null,
+  "pdfs": [
+   "https://aclanthology.org/2024.acl-long.44.pdf",
+   "https://arxiv.org/pdf/2308.16884"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W3045958725",
+  "cat": "agents_eval",
+  "title": "MKQA: A Linguistically Diverse Benchmark for Multilingual Open Domain Question Answering",
+  "year": 2021,
+  "cites": 286,
+  "doi": "https://doi.org/10.1162/tacl_a_00433",
+  "venue": "Transactions of the Association for Computational Linguistics",
+  "authors": [
+   "Shayne Longpre",
+   "Yi Lu",
+   "Joachim Daiber"
+  ],
+  "arxiv": "http://arxiv.org/abs/2007.15207",
+  "acl": null,
+  "pdfs": [
+   "https://direct.mit.edu/tacl/article-pdf/doi/10.1162/tacl_a_00433/1976187/tacl_a_00433.pdf",
+   "https://arxiv.org/pdf/2007.15207"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4401306886",
+  "cat": "agents_eval",
+  "title": "The Llama 3 Herd of Models",
+  "year": 2024,
+  "cites": 32566,
+  "doi": "https://doi.org/10.48550/arxiv.2407.21783",
+  "venue": "HAL",
+  "authors": [
+   "Aaron Grattafiori",
+   "Abhimanyu Dubey",
+   "Abhinav Jauhri",
+   "Abhinav Pandey",
+   "Abhishek Kadian",
+   "Ahmad Al-Dahle",
+   "Aiesha Letman",
+   "Akhil Mathur",
+   "Alan Schelten",
+   "Alexander Vaughan",
+   "Amy Yang",
+   "Angela Fan",
+   "Anirudh Goyal",
+   "Anthony Hartshorn",
+   "Aobo Yang",
+   "Archi Mitra",
+   "Archie Sravankumar",
+   "Artem Korenev",
+   "Arthur Hinsvark",
+   "Arun Rao",
+   "Aston Zhang",
+   "Aurelien Rodriguez",
+   "Austen Gregerson",
+   "Ava Spataru",
+   "Baptiste Rozière",
+   "Bethany Biron",
+   "Binh Tang",
+   "Bobbie Chern",
+   "Charlotte Caucheteux",
+   "Chaya Nayak",
+   "Chloe Bi",
+   "Chris Marra",
+   "Chris McConnell",
+   "Christian Keller",
+   "Christophe Touret",
+   "Chunyang Wu",
+   "Corinne Wong",
+   "Cristian Canton Ferrer",
+   "Cyrus Nikolaidis",
+   "Damien Allonsius",
+   "Daniel Song",
+   "Danielle Pintz",
+   "Danny Livshits",
+   "Danny Wyatt",
+   "David Esiobu",
+   "Dhruv Choudhary",
+   "Dhruv Kumar Mahajan",
+   "Diego García-Olano",
+   "Diego Perino",
+   "Dieuwke Hupkes",
+   "Egor Lakomkin",
+   "Ehab A. AlBadawy",
+   "Elina Lobanova",
+   "Emily Dinan",
+   "Eric Michael Smith",
+   "Filip Radenović",
+   "Francisco Guzmán",
+   "Frank Zhang",
+   "Gabriel Synnaeve",
+   "Gabrielle Lee",
+   "Georgia Lewis Anderson",
+   "Govind Thattai",
+   "Graeme Nail",
+   "Grégoire Mialon",
+   "Guan Pang",
+   "Guillem Cucurell",
+   "Hailey Nguyen",
+   "Hannah Korevaar",
+   "Hu Xu",
+   "Hugo Touvron",
+   "Iliyan Zarov",
+   "Imanol Arrieta-Ibarra",
+   "Isabel M. Kloumann",
+   "Ishan Misra",
+   "Ivan Evtimov",
+   "Jack Zhang",
+   "Jade Copet",
+   "Jaewon Lee",
+   "Jan Laurens Geffert",
+   "Jana Vranes",
+   "Jason Park",
+   "Jay Mahadeokar",
+   "Jeet Shah",
+   "Jelmer van der Linde",
+   "Jennifer Billock",
+   "Jenny Hong",
+   "Jenya Lee",
+   "Jeremy Fu",
+   "Jianfeng Chi",
+   "Jianyu Huang",
+   "Jiawen Liu",
+   "Jie Wang",
+   "Jiecao Yu",
+   "Joanna Bitton",
+   "Joe Spisak",
+   "Jongsoo Park",
+   "Joseph Rocca",
+   "Joshua Johnstun",
+   "Joshua Saxe",
+   "Junteng Jia"
+  ],
+  "arxiv": "https://arxiv.org/abs/2407.21783",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2407.21783"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4405655184",
+  "cat": "agents_eval",
+  "title": "Qwen2.5 Technical Report",
+  "year": 2024,
+  "cites": 12929,
+  "doi": "https://doi.org/10.48550/arxiv.2412.15115",
+  "venue": "arXiv",
+  "authors": [
+   "Qwen",
+   ":",
+   "Yang An",
+   "Baosong Yang",
+   "Beichen Zhang",
+   "Binyuan Hui",
+   "B. Zheng",
+   "Bowen Yu",
+   "Chengyuan Li",
+   "Dayiheng Liu",
+   "Fei Huang",
+   "Haoran Wei",
+   "Huan Lin",
+   "Jian Yang",
+   "Jianhong Tu",
+   "Jianwei Zhang",
+   "Jianxin Yang",
+   "Jiaxi Yang",
+   "Jingren Zhou",
+   "Junyang Lin",
+   "Kai Dang",
+   "Keming Lu",
+   "Keqin Bao",
+   "Kexin Yang",
+   "Le Yu",
+   "Mei Li",
+   "Mingfeng Xue",
+   "Pei Zhang",
+   "Zhu, Qin",
+   "Rui Men",
+   "Runji Lin",
+   "Tianhao Li",
+   "Tianyi Tang",
+   "Tingyu Xia",
+   "Xingzhang Ren",
+   "Xuancheng Ren",
+   "Yang Fan",
+   "Su Yang",
+   "Yichang Zhang",
+   "Yu Wan",
+   "Yuqiong Liu",
+   "Zeyu Cui",
+   "Zhenru Zhang",
+   "Zihan Qiu"
+  ],
+  "arxiv": "http://arxiv.org/abs/2412.15115",
+  "acl": null,
+  "pdfs": [
+   "https://arxiv.org/pdf/2412.15115"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W4389519226",
+  "cat": "cascade",
+  "title": "LLMLingua: Compressing Prompts for Accelerated Inference of Large Language Models",
+  "year": 2023,
+  "cites": 1158,
+  "doi": "https://doi.org/10.18653/v1/2023.emnlp-main.825",
+  "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+  "authors": [
+   "Huiqiang Jiang",
+   "Qianhui Wu",
+   "Chin-Yew Lin",
+   "Yuqing Yang",
+   "Lili Qiu"
+  ],
+  "arxiv": "http://arxiv.org/abs/2310.05736",
+  "acl": null,
+  "pdfs": [
+   "https://aclanthology.org/2023.emnlp-main.825.pdf",
+   "https://arxiv.org/pdf/2310.05736"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W2126105956",
+  "cat": "optimization",
+  "title": "A fast and elitist multiobjective genetic algorithm: NSGA-II",
+  "year": 2002,
+  "cites": 56917,
+  "doi": "https://doi.org/10.1109/4235.996017",
+  "venue": "IEEE Transactions on Evolutionary Computation",
+  "authors": [
+   "Kalyanmoy Deb",
+   "Amrit Pratap",
+   "S. Agarwal",
+   "T. Meyarivan"
+  ],
+  "arxiv": null,
+  "acl": null,
+  "pdfs": [
+   "https://zenodo.org/record/6487417/files/DEB%20NSGA%20ORIGINAL.pdf"
+  ],
+  "oa": true
+ },
+ {
+  "id": "W2949676527",
+  "cat": "optimization",
+  "title": "Optuna: A Next-generation Hyperparameter Optimization Framework",
+  "year": 2019,
+  "cites": 14557,
+  "doi": "https://doi.org/10.1145/3292500.3330701",
+  "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+  "authors": [
+   "Takuya Akiba",
+   "Shotaro Sano",
+   "Toshihiko Yanase",
+   "Takeru Ohta",
+   "Masanori Koyama"
+  ],
+  "arxiv": "http://arxiv.org/abs/1907.10902",
+  "acl": null,
+  "pdfs": [],
+  "oa": false
+ },
+ {
+  "id": "W2004316800",
+  "cat": "turkish",
+  "title": "Two-level Description of Turkish Morphology",
+  "year": 1995,
+  "cites": 467,
+  "doi": "https://doi.org/10.1093/llc/9.2.137",
+  "venue": "Literary and Linguistic Computing",
+  "authors": [
+   "Kemal Oflazer"
+  ],
+  "arxiv": null,
+  "acl": null,
+  "pdfs": [
+   "https://repository.bilkent.edu.tr/bitstreams/650eee79-6ab1-43c5-97ae-3199fb1f159a/download"
+  ],
+  "oa": true
+ }
+]

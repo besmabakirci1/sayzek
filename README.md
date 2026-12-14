@@ -30,6 +30,13 @@ yoluyla doğruluk kaybını en aza indirirken gecikme ve token maliyetini düş�
 - [ ] Maliyet–doğruluk Pareto analizi
 - [ ] Yapılandırma öneri raporu
 
+## Dokümanlar
+
+- [Literatür taraması, terimler sözlüğü ve veri seti planı](docs/literatur/literatur_taramasi.md)
+- [EVREN platformu incelemesi ve özgünlük stratejisi](docs/evren_platformu_ve_ozgunluk.md)
+
+Makale PDF'lerini indirmek için: `python scripts/download_papers.py` (PDF'ler `docs/literatur/makaleler/` altına iner, git'e eklenmez).
+
 ## Dizin yapısı
 
 ```
@@ -45,5 +52,7 @@ data/processed/    # işlenmiş veri (git'e eklenmez)
 experiments/       # eşik taramaları ve deney betikleri
 notebooks/         # keşif ve analiz defterleri
 reports/           # Pareto analizleri, tablolar, rapor
+docs/              # literatür taraması, platform notları
+scripts/           # yardımcı betikler
 tests/
 ```

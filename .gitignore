@@ -32,3 +32,6 @@ mlruns/
 .DS_Store
 .vscode/
 .idea/
+
+# Makale PDF'leri (boyut ve telif nedeniyle repoda tutulmaz; scripts/download_papers.py ile indirilir)
+docs/literatur/makaleler/**/*.pdf
