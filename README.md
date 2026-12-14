@@ -1,4 +1,4 @@
-# Zorluk Tahminli Model Yönlendirme, Basamaklı Çağrı ve Anlamsal Önbellekleme
+# Çok Modelli Ajan Hatlarında Zorluk Temelli Yönlendirme (Routing) ve Anlamsal Önbellekleme ile Gecikme-Maliyet Optimizasyonu
 
 SAYZEK kapsamında yürütülen tez çalışması.
 
