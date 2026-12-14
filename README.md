@@ -45,7 +45,8 @@ SAYZEK tez projesi.
 | └ [`makaleler_tumu/`](literatur/makaleler_tumu/) | 153 makaleden indirilebilen 140 PDF, kategori klasörlerinde |
 | [`veri/`](veri/) | Veri setleri |
 | ├ [`veri_seti_plani.md`](veri/veri_seti_plani.md) | Toplanacak veri setlerinin planı ve takvimi |
-| └ [`evren_veri_setleri.md`](veri/evren_veri_setleri.md) | EVREN platformunda kullanılabilecek Türkçe veri setleri |
+| ├ [`evren_veri_setleri.md`](veri/evren_veri_setleri.md) | EVREN platformunda kullanılabilecek Türkçe veri setleri |
+| └ [`acik_veri_setleri.md`](veri/acik_veri_setleri.md) | **GitHub ve Hugging Face'teki açık veri setleri** (51 veri seti + morfoloji araçları; boyut, lisans, etiket kaynağı) |
 | [`raporlar/`](raporlar/) | Raporlar |
 | ├ [`pilot_01_sonuclar.md`](raporlar/pilot_01_sonuclar.md) | Pilot deneyin sayısal sonuçları |
 | ├ [`pilot_01_notlar.md`](raporlar/pilot_01_notlar.md) | Pilot deneyin yorumu ve sonraki adımlar |

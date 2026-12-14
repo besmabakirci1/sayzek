@@ -2,7 +2,7 @@
 
 **Tez:** Çok Modelli Ajan Hatlarında Zorluk Temelli Yönlendirme (Routing) ve Anlamsal Önbellekleme ile Gecikme-Maliyet Optimizasyonu
 
-> EVREN Keşif Merkezi'nde bulunan uygun veri setleri için bkz. [`evren_veri_setleri.md`](evren_veri_setleri.md) (TR-Mevzuat-SC, TR-CBS-Komut vb.). Plan bu bulgularla birlikte okunmalı.
+> EVREN Keşif Merkezi'nde bulunan uygun veri setleri için bkz. [`evren_veri_setleri.md`](evren_veri_setleri.md) (TR-Mevzuat-SC, TR-CBS-Komut vb.). Plan bu bulgularla birlikte okunmalı. GitHub ve Hugging Face'teki açık veri setleri için: [`acik_veri_setleri.md`](acik_veri_setleri.md).
 
 
 Tez için birbirine bağlı üç veri seti gerekiyor:
