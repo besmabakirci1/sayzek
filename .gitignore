@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Gizli bilgiler
+.env
+*.key
+
+# Veri, modeller, önbellek dosyaları
+data/raw/*
+data/processed/*
+!data/**/.gitkeep
+models/
+checkpoints/
+*.faiss
+*.index
+*.pt
+*.bin
+*.safetensors
+
+# Deney çıktıları
+runs/
+wandb/
+mlruns/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
