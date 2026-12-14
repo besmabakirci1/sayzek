@@ -46,19 +46,23 @@ Bu fark, literatürdeki yönlendirme çalışmalarında kullanılan GPT-4 / Mixt
 
 ### 1.3 Açık konular
 
-- **Kullanım şartları onaylanmadı.** Bu yüzden LLM API'si şu an 403 `terms_not_accepted` dönüyor.
+- **Kullanım şartları** 15 Aralık 2026'da onaylandı.
   - Şartlara göre istemler KVKK kapsamında işleniyor.
   - Kurum düzeyinde "corpus" rızası mekanizması var.
   - Bu yüzden API'ye kişisel ya da gizli veri gönderilmemeli.
-- **Veri setleri görünmüyor.** Platform API'si (`api.ssyz.org.tr/api/v1/datasets?scope=all`) bu anahtarla boş liste döndü. Web arayüzünde görünen veri setlerinin adları alınmalı, ya da anahtarın veri seti okuma yetkisi kontrol edilmeli.
+- **Veri setleri:** Keşif Merkezi kataloğu incelendi; bkz. [`evren_veri_setleri.md`](evren_veri_setleri.md).
 
 ---
 
 ## 2. Özgünlük: literatürde ne var, biz ne katıyoruz?
 
+> **Güncelleme (15 Aralık 2026):** Ayrıntılı literatür boşluğu analizi ([`literatur/literatur_boslugu.md`](literatur/literatur_boslugu.md)) bu bölümdeki önceliklendirmeyi değiştirdi.
+> - **Katkı 1 (önbellek durumunu hesaba katan yönlendirme)** Eylül–Kasım 2026 ön baskılarında büyük ölçüde ele alınmış: ShadowPrefill, "Whose turn is it?", MultiTurnRoute, TurnCost. Artık ana katkı değil; atıf yapılarak destekleyici bileşen olarak kullanılacak.
+> - **Ana katkılar artık şunlar:** Katkı 3 (Türkçe biçimbilim farkındalıklı önbellek), Katkı 6 (doğruluk kaybının ayrıştırılması) ve Katkı 2 (iki katmanlı önbellek ekonomisi).
+
 Literatürde zorluk tahminli yönlendirme (Hybrid LLM, RouteLLM), basamaklı çağrı (FrugalGPT, AutoMix) ve anlamsal önbellek (GPTCache, MeanCache) ayrı ayrı iyi çalışılmış. Bunları sadece Türkçeye taşımak tek başına zayıf bir katkı olur. Özgünlük aşağıdaki eksenlerden gelmeli. Hepsi EVREN'in gerçek özelliklerinden doğuyor; sentetik simülasyonla gösterilemezler.
 
-### Katkı 1: Önbellek durumunu hesaba katan adım düzeyinde yönlendirme (ana katkı adayı)
+### Katkı 1: Önbellek durumunu hesaba katan adım düzeyinde yönlendirme (artık destekleyici; bkz. güncelleme notu)
 
 **Gözlem:** Çok adımlı ajanda her adımda model değiştirmenin gizli bir maliyeti var. Önceki model, konuşmanın ön ekini kendi önbelleğinde tutuyor. Yeni modele geçince bu bağlamın tamamı *tam fiyatla* yeniden işleniyor (prefill).
 

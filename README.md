@@ -33,6 +33,8 @@ yoluyla doğruluk kaybını en aza indirirken gecikme ve token maliyetini düş�
 ## Dokümanlar
 
 - [Literatür taraması, terimler sözlüğü ve veri seti planı](docs/literatur/literatur_taramasi.md)
+- [Literatür boşluğu (research gap) analizi](docs/literatur/literatur_boslugu.md)
+- [Pilot deney 01 sonuçları](reports/pilot_01.md) ve [gözlemler](reports/pilot_01_notlar.md)
 - [EVREN platformu incelemesi ve özgünlük stratejisi](docs/evren_platformu_ve_ozgunluk.md)
 - [EVREN Keşif Merkezi'ndeki uygun veri setleri](docs/evren_veri_setleri.md)
 
