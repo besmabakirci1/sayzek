@@ -6,7 +6,10 @@
 </p>
 
 <p align="center">
-  <img src="gorseller/yonlendirici.svg" alt="Sorular yönlendirici robota gelir: kolaylar civcive (küçük model), zorlar ayıcığa (büyük model) gider, tekrar eden soru önbellek kavanozundan döner" width="760">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="gorseller/piksel_robot_koyu.svg">
+  <img src="gorseller/piksel_robot_acik.svg" alt="Pikseller tek tek yığılarak bir robot oluşturur; ardından sistem bileşenleri sırayla hazır olur" width="100%">
+</picture>
 </p>
 
 <p align="center">
@@ -19,6 +22,13 @@
 ## Amaç
 
 Çok adımlı LLM ajan hatlarında her adımın zorluğunu tahmin edip kolay adımları küçük açık kaynak modele, zor adımları büyük modele yönlendirmek; tekrar eden Türkçe sorguları anlamsal önbellekle karşılamak. Hedef, doğruluğu koruyarak gecikmeyi (ortalama ve P95) ve token maliyetini düşürmek.
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="gorseller/sistem_akisi_koyu.svg">
+  <img src="gorseller/sistem_akisi_acik.svg" alt="Sistem akışı: sorgu önce anlamsal önbelleğe bakar; ıskada zorluk sınıflayıcısı kolay adımı küçük modele, zor adımı büyük modele yollar; küçük model emin değilse büyük modele tırmanılır" width="100%">
+</picture>
+</p>
 
 <p align="center">
 <picture>
