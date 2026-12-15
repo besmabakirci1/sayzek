@@ -5,7 +5,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="gorseller/piksel_ordek_koyu.svg">
-  <img src="gorseller/piksel_ordek_acik.svg" alt="Pikseller tek tek yığılarak suda yüzen sarı bir ördek oluşturur; ardından sistem bileşenleri sırayla hazır olur" width="100%">
+  <img src="gorseller/piksel_ordek_acik.svg" alt="Pikseller tek tek yığılarak suda yüzen SAYZEK ördeğini oluşturur; ardından sistem bileşenleri sırayla hazır olur" width="100%">
 </picture>
 </p>
 
