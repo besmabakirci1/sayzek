@@ -7,5 +7,3 @@
 __pycache__/
 .DS_Store
 
-# Yeniden üretilebilir gömme vektörleri (~180 MB): evaluate.py ile yeniden hesaplanır
-experiments/*/emb/

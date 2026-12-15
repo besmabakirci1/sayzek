@@ -1,6 +1,6 @@
 # Makale Seçimlerinin Değerlendirmesi
 
-**İlk sürüm:** 15 Aralık 2026 · **Güncellemeler:** 16 Aralık 2026 (üç kez)
+**İlk sürüm:** 15 Aralık 2026 · **Güncellemeler:** 16 Aralık 2026 (dört kez)
 **Kapsam:** `literatur/makaleler_tumu/` altındaki 140 benzersiz PDF (çekirdek klasördeki 31 PDF bunların kopyası), `1_cekirdek_makaleler.md`, `2_literatur_boslugu.md` ve `3_tum_makaleler.md`.
 
 **Nasıl yapıldı?**
@@ -19,6 +19,7 @@
 > - **Yeni küçük düzeltmeler (Bölüm 9).** EVREN'deki reranker'ın gerçek kimliği ve Zemberek'in biçimbilimsel belirsizlik sorunu.
 > - **İkinci güncelleme: ilk önbellek deneyinin sonuçları (Bölüm 5.3 ve 5.4).** Ekibin 1351 sorguluk deneyi, gömme benzerliğinin tek başına zor negatifleri ayıramadığını gösterdi. Bölüm 5.1'deki iki ifade bu deneye göre düzeltildi; BİLGE lisansının yükümlülükleri eklendi.
 > - **Üçüncü güncelleme: 5.3'teki yorum veriyle sınandı.** Yüzey değişimi ile benzerlik arasındaki ilişki doğrulandı, ama "Türkçe çekim varyantları ham gömmeyle zaten yakalanıyor" yorumu yalnız `qwen3-embedding-8b` için geçerli çıktı. Bölüm 1, 5 ve 5.1–5.3'teki ilgili ifadeler düzeltildi.
+> - **Dördüncü güncelleme: Bilge-embedding-1B deneye eklendi (Bölüm 5.1 ve 5.3).** Yanlış isabette `qwen3-embedding-8b`'nin ardından ikinci sırada; Mac'te sorunsuz çalıştı.
 
 ---
 
@@ -202,7 +203,7 @@ EVREN'deki `qwen3-embedding-8b`'nin kartında TR-TEB puanı 64,58 olarak verilmi
 
 Önbellek kararı yapısal olarak bir **çift sınıflandırma** (pair classification) problemi: "bu iki sorgu aynı cevabı hak ediyor mu?" Kartta bu görev için ayrı bir puan (73,55) olması, karşılaştırmada hangi alt skora bakılacağını da gösteriyor.
 
-**Öneri:** D2 deneyine Bilge-embedding-1B'yi ek gömme modeli olarak katın. Model BF16'da yaklaşık 2,5 GB ve Mac'te (MPS) çalışması bekleniyor, GPU kredisi gerekmiyor. Ancak bu henüz denenmedi: ilk deneyde Mac'te çalışan BGE-M3 ve e5-large ~0,56B parametreli, Bilge-embedding-1B ise 1,3B, yani iki kattan büyük. Dikkat edilecek iki nokta:
+**Öneri:** D2 deneyine Bilge-embedding-1B'yi ek gömme modeli olarak katın. Model BF16'da yaklaşık 2,5 GB. İlk önbellek deneyinde Mac'te (MPS) sorunsuz çalıştı, sorgu başına 38–59 ms sürdü; GPU kredisi gerekmiyor. Model kendi kodunu (`modeling_llama_bidirect.py`) `trust_remote_code` ile yüklüyor; kod incelendi, standart Llama koduna göre tek fark nedensel maskenin kaldırılması. Dikkat edilecek iki nokta:
 
 1. Yerelde çalışan gömme modelleri ile EVREN API'si aynı koşulda ölçülmüyor. İlk deneyde yerel BGE-M3 ve e5 sorgu başına 13–18 ms, EVREN'deki `qwen3-embedding-8b` ağ dahil 93–114 ms sürdü. Önbellek araması her isteğin önüne eklendiği için bu fark yerel gömme lehine bir argüman, ama tezde model hızı olarak değil, **ağ dahil uçtan uca gecikme** olarak raporlanmalı.
 2. Matryoshka desteklenmediği için EVREN raporundaki "gömme boyutu ayar düğmesi" yalnız `qwen3-embedding-8b` kolunda denenebilir.
@@ -218,8 +219,8 @@ Bu bölüm ekibin Claude Code oturumunda yapılan deneyin raporundan (`experimen
 **Kurulum:**
 - Önbellek: Pilot_01'deki TurkishMMLU sorularından 193'ü.
 - Sorgular: Her soru için LLM ile üretilmiş varyantlar; toplam 1351 sorgu (772 olumlu, 579 olumsuz). Olumlu türler: yeniden ifade, biçimbilimsel varyant, aksansız (ASCII) yazım. Olumsuz türler: olumsuzlama ve cevabı değiştiren küçük değişiklik ("yakın-farklı").
-- Gömme modelleri: `qwen3-embedding-8b` (EVREN API), BGE-M3 ve e5-large (yerel). Bilge-embedding-1B, Hugging Face erişimi açılınca eklenecek.
-- Normalizasyon kolları: ham metin, küçük harf, ASCII, Snowball kök bulma, ilk 5 harf. Toplam 3 model × 5 kol.
+- Gömme modelleri: `qwen3-embedding-8b` (EVREN API), Bilge-embedding-1B (`sts` istemi), BGE-M3 ve e5-large (yerel, Mac/MPS).
+- Normalizasyon kolları: ham metin, küçük harf, ASCII, Snowball kök bulma, ilk 5 harf. Toplam 4 model × 5 kol.
 - Toplam EVREN harcaması 1 CR'ın altında.
 
 **Sonuçlar:**
@@ -227,16 +228,16 @@ Bu bölüm ekibin Claude Code oturumunda yapılan deneyin raporundan (`experimen
 | Ölçüt | Sonuç |
 |---|---|
 | Doğru kaynağı en yakın komşu olarak bulma (top-1) | Tüm kollarda %91–99; en iyisi ham metinde e5 (%98,6) ve BGE-M3 (%98,3) |
-| İsabet oranı en az %50 tutulurken en düşük yanlış isabet payı | `qwen3-embedding-8b`, ham metin: %29,5 (eşik 0,98; bu eşikte isabet oranı %51,8, olumsuz varyantların yanlış kabul oranı %28,8). Diğer 14 kol %39–46 |
+| İsabet oranı en az %50 tutulurken en düşük yanlış isabet payı | `qwen3-embedding-8b`, ham metin: %29,5 (eşik 0,98; bu eşikte isabet oranı %51,8, olumsuz varyantların yanlış kabul oranı %28,8). İkinci sırada Bilge-embedding-1B, ham metin: %37,9 (eşik 0,87; isabet oranı %52,6). Diğer 18 kol %39–46 |
 | %5 yanlış isabet sınırı | Hiçbir gerçek kolda sağlanamadı. ASCII kollarında sağlanmış görünmesi bir yapaylık: ASCII varyantı normalize edilince kaynak sorunun birebir aynısı oluyor |
 | Normalizasyonun etkisi | Küçük harf, kök bulma ve ilk 5 harf, ham metne göre top-1'i 2–7 puan düşürdü; zor negatifleri ayırmaya da yardım etmedi |
-| Sorgu başına gecikme | Yerel BGE-M3/e5 13–18 ms; EVREN `qwen3-embedding-8b` 93–114 ms (ağ dahil) |
+| Sorgu başına gecikme | Yerel BGE-M3/e5 13–18 ms, yerel Bilge-embedding-1B 38–59 ms; EVREN `qwen3-embedding-8b` 93–114 ms (ağ dahil) |
 
 Ekibin ilk analizinde, ham metinde kaynak soruya ortanca benzerlik `qwen3-embedding-8b` için şöyle çıktı: yeniden ifade 0,964; biçimbilimsel varyant 0,990; ASCII 0,993; yakın-farklı 0,967; olumsuzlama 0,969. BGE-M3 ve e5'te de olumsuz varyantlar yeniden ifadelerden daha benzer çıktı.
 
 **Yorum ve dikkat edilmesi gerekenler:**
 
-1. **Benzerliği büyük ölçüde yüzey değişimi belirliyor.** Kaynak soruya göre karakter düzeyinde değişim oranının ortancası varyant türüne göre şöyle: olumsuzlama %9, yakın-farklı %12, biçimbilimsel %25, yeniden ifade %55 (ASCII %3). Benzerlik ile bu değişim oranı arasındaki korelasyon üç modelde tüm sorgularda −0,50 ile −0,68 arasında; olumlu ve olumsuz varyantların kendi içinde ise daha da güçlü (−0,68 ile −0,79). Yani olumsuz varyantlar anlamları değiştiği halde yüzeyde en az değiştikleri için en benzer çıkıyor. Bu, olumsuzluk körlüğü literatürünün (Bölüm 6, satır 12) öngördüğü tablo ve C3'ün ağırlık merkezini **doğrulama katmanına** kaydırıyor.
+1. **Benzerliği büyük ölçüde yüzey değişimi belirliyor.** Kaynak soruya göre karakter düzeyinde değişim oranının ortancası varyant türüne göre şöyle: olumsuzlama %9, yakın-farklı %12, biçimbilimsel %25, yeniden ifade %55 (ASCII %3). Benzerlik ile bu değişim oranı arasındaki korelasyon üç modelde tüm sorgularda −0,50 ile −0,68 arasında; olumlu ve olumsuz varyantların kendi içinde ise genellikle daha da güçlü (−0,59 ile −0,79). Bilge-embedding-1B dahil dört modelde de aynı tablo var. Yani olumsuz varyantlar anlamları değiştiği halde yüzeyde en az değiştikleri için en benzer çıkıyor. Bu, olumsuzluk körlüğü literatürünün (Bölüm 6, satır 12) öngördüğü tablo ve C3'ün ağırlık merkezini **doğrulama katmanına** kaydırıyor.
 
    **Ancak Türkçe çekim varyantlarının ham gömmeyle yakalanıp yakalanmadığı modele bağlı.** Ortancalara bakıldığında `qwen3-embedding-8b`'de biçimbilimsel varyantlar (0,990) olumsuzların (0,967–0,969) üstünde kalıyor. Soru bazında bakıldığında ise tablo modelden modele değişiyor:
 
@@ -245,8 +246,9 @@ Ekibin ilk analizinde, ham metinde kaynak soruya ortanca benzerlik `qwen3-embedd
    | `qwen3-embedding-8b` | Soruların %10'unda | %35 |
    | BGE-M3 | %43 | %63 |
    | e5-large | %47 | %65 |
+   | Bilge-embedding-1B | %33 | %54 |
 
-   BGE-M3 ve e5'te bu ayrım neredeyse yazı-tura. Dolayısıyla biçimbilim sorusu kapanmış değil; gömme modelinin seçimine bağlı. Bilge-embedding-1B karşılaştırmasının asıl değeri de burada: Türkçeye özel bir model çekim varyantlarını `qwen3-embedding-8b` gibi mi, BGE-M3/e5 gibi mi temsil ediyor? Bir uyarı: LLM'nin ürettiği "biçimbilimsel" varyantlar karakterlerin ortanca %25'ini değiştirmiş, yani saf çekim değişikliği değil, kısmen yeniden ifade de içeriyorlar. D2'de kuralla üretilmiş, yalnız eki değişen varyantlar ayrıca denenmeli.
+   BGE-M3 ve e5'te bu ayrım neredeyse yazı-tura. Dolayısıyla biçimbilim sorusu kapanmış değil; gömme modelinin seçimine bağlı. Bilge-embedding-1B bu iki grubun arasında kaldı (%33): Türkçeye özel olması çekim varyantlarını ayırmada BGE-M3 ve e5'ten daha iyi, 6 kat büyük ve çok dilli `qwen3-embedding-8b`'den ise daha kötü sonuç verdi. Bu sonuç TR-TEB'deki sıralamayla (Bilge 68,22 > Qwen 64,58) çelişiyor; önbellek kararı bir çift sınıflandırma problemi olduğundan genel TR-TEB ortalaması model seçimi için yeterli bir gösterge değil. Bir uyarı: LLM'nin ürettiği "biçimbilimsel" varyantlar karakterlerin ortanca %25'ini değiştirmiş, yani saf çekim değişikliği değil, kısmen yeniden ifade de içeriyorlar. D2'de kuralla üretilmiş, yalnız eki değişen varyantlar ayrıca denenmeli.
 2. **Normalizasyonun gömme girdisi olarak zarar vermesi şaşırtıcı değil.** Sinir ağı tabanlı gömme modelleri doğal metinle eğitildi; köke indirgenmiş ya da kesilmiş metin onlar için dağılım dışı. Normalizasyonun doğru yeri büyük olasılıkla gömmeden önce çalışan ucuz bir **tam eşleşme katmanının anahtarı** (normalize edilmiş metin birebir aynıysa model çağırmadan cevap ver) ya da doğrulayıcıya verilen ek bir özellik. Bu iki kullanım ayrı kollar olarak denenmeli.
 3. **Yanlış isabet payı sorgu setindeki olumlu/olumsuz oranına bağlı.** Bu deneyde oran 772/579; gerçek trafikte olumsuz sorguların payı çok farklı olabilir. Yanlış isabet payının yanında, olumsuz sorgular üzerinde **yanlış kabul oranı** ve olumlu sorgular üzerinde **isabet oranı** ayrı ayrı raporlanmalı. Deney raporu bu ikisini zaten veriyor; en iyi kolda (`qwen3-embedding-8b`, ham metin, eşik 0,98) isabet oranı %51,8, yanlış kabul oranı %28,8. Gerçekçi oranlar D3'teki Zipf dağılımlı iş yüküyle elde edilecek.
 4. **Veri sınırlılıkları.** TurkishMMLU soruları uzun olduğu için tek kelimelik bir değişiklik metinde seyreliyor; sonuç kısa sorgularla (D2, TR-CBS-Komut) tekrarlanmalı. Varyantlar LLM ile üretildiği için rastgele bir örneklem elle kontrol edilmeli: olumsuzlama gerçekten cevabı değiştiriyor mu, yeniden ifade gerçekten anlamı koruyor mu? (Düzenleme mesafesi analizi yapıldı, sonuçlar 1. maddede.)

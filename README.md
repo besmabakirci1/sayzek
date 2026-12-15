@@ -39,6 +39,7 @@
 | Literatür boşluğu | ✅ Özgün katkılar belirlendi |
 | Veri seti taraması | ✅ EVREN ve GitHub/Hugging Face'te 51+ veri seti incelendi |
 | Pilot deney | ✅ EVREN üzerinde 5 model × 200 Türkçe soru |
+| Önbellek pilotu | ✅ 4 gömme modeli (Bilge-embedding-1B dahil) × 5 normalizasyon, 1351 Türkçe sorgu ([sonuçlar](experiments/cache_01/sonuclar.md)) |
 | Veri seti toplama | ⏳ Sırada |
 
 ## Nereden başlamalı?
@@ -47,6 +48,7 @@
 2. [Literatür boşluğu](literatur/2_literatur_boslugu.md): literatürde ne eksik, tezin özgün katkıları
 3. [Tüm makalelerin karşılaştırma tablosu](literatur/4_karsilastirma_tablosu.md)
 4. [Pilot deney gözlemleri](raporlar/pilot_01_notlar.md)
+5. [Makale seçimlerinin değerlendirmesi](literatur/5_secim_degerlendirmesi.md)
 
 ## Klasörler
 
@@ -77,3 +79,7 @@
 | [`pilot_01_sonuclar.md`](raporlar/pilot_01_sonuclar.md) | Pilot deneyin sayısal sonuçları |
 | [`pilot_01_notlar.md`](raporlar/pilot_01_notlar.md) | Pilot deneyin yorumu ve sonraki adımlar |
 | [`evren_platformu_ve_ozgunluk.md`](raporlar/evren_platformu_ve_ozgunluk.md) | EVREN platformu incelemesi ve özgünlük tartışması |
+
+---
+
+Önbellek deneylerinde [Bilge-embedding-1B](https://huggingface.co/BILGEM-AI/Bilge-embedding-1B) kullanıldı. Built with Bilge — [lisans](https://bilge.gov.tr/license).
