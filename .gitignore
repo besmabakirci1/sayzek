@@ -1,12 +1,11 @@
-# Repoda görünenler: README, literatur/, veri/, raporlar/.
-# Kod, betikler ve deney dosyaları yerelde durur (bkz. yereldeki CALISMA_NOTLARI.md).
-/*
-!/.gitignore
-!/README.md
-!/literatur/
-!/veri/
-!/raporlar/
-!/gorseller/
-/literatur/papers.json
-/literatur/makaleler_tumu/indirme_raporu.tsv
+# Gizli anahtarlar: asla repoya girmez
+.env
+.env.*
+
+# Yerel ortam ve geçici dosyalar
+.venv/
+__pycache__/
 .DS_Store
+
+# Yeniden üretilebilir gömme vektörleri (~180 MB): evaluate.py ile yeniden hesaplanır
+experiments/*/emb/
