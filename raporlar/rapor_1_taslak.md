@@ -13,13 +13,15 @@
 
 ## 1. Özet
 
-Bu dönemde tezin literatür temeli kuruldu, ulusal EVREN altyapısı incelendi ve iki pilot deney yapıldı. Literatür taramasında 153 çalışma incelendi, 37'si tam metin okundu ve 2025–2026 ön baskıları özgünlük iddialarına karşı tek tek kontrol edildi. Tarama, yönlendirme ve önbellekleme alanlarında İngilizce için yoğun çalışma olduğunu, **Türkçe ya da başka bir eklemeli dil için ise bu eksenlerin hiçbirinde akademik çalışma bulunmadığını** gösterdi.
+Bu dönemde tezin literatür temeli kuruldu, ulusal EVREN altyapısı incelendi, üç pilot deney yapıldı ve bulgulara dayanan uçtan uca bir prototipin ilk sürümü kuruldu. Literatür taramasında 153 çalışma incelendi, 37'si tam metin okundu ve 2025–2026 ön baskıları özgünlük iddialarına karşı tek tek kontrol edildi. Tarama, yönlendirme ve önbellekleme alanlarında İngilizce için yoğun çalışma olduğunu, **Türkçe ya da başka bir eklemeli dil için ise bu eksenlerin hiçbirinde akademik çalışma bulunmadığını** gösterdi.
 
 Pilot deneylerden üç ana bulgu çıktı:
 
 1. **Yönlendirme:** EVREN'deki beş model 200 Türkçe soruda karşılaştırıldı. Her soruyu onu doğru cevaplayan en ucuz modele gönderen kahin (oracle) yönlendirici, en pahalı modelin maliyetinin %11'iyle %94 doğruluğa ulaşıyor; en pahalı model tek başına %78'de kalıyor. İyi bir yönlendiricinin kazanabileceği alan büyük.
 2. **Önbellek (cache_01):** Dört gömme modeli ve beş Türkçe normalizasyon yöntemi 1351 sorguda denendi. Hiçbir yapılandırma, yanlış isabet payını %5'in altına indirirken anlamlı bir isabet oranı sağlayamadı. Olumsuzlama ve tek kelime değişimi içeren sorular kaynak soruya 0,97'ye varan benzerlikte çıkıyor. Kök bulma gibi Türkçe normalizasyonlar sonucu kötüleştirdi.
 3. **Doğrulama (cache_02):** Önbellek isabetini ikinci bir modelle doğrulamak sorunu büyük ölçüde çözüyor. EVREN'deki `clef` karar modeli ile, dürüst kalibrasyonda yanlış isabet payı %4,1'de tutulurken isabet oranı **%96,8**'e çıktı (yalnız gömme eşiğiyle bu hedefte isabet oranı %0). Ancak doğrulama çağrı başına ~1,2 sn ekliyor; bu, tezin bundan sonraki ana katkısını belirliyor: **Türkçeye özel, hızlı, damıtılmış bir doğrulayıcı**.
+
+Bu bulgular üzerine dönemin sonunda üç altyapı bileşeni kuruldu (Bölüm 3.7): EVREN'in önüne konan, OpenAI uyumlu bir Türkçe doğrulamalı önbellek vekili; 4737 çiftlik Türkçe önbellek kıyas setinin ilk sürümü (TR-CacheBench v0); ve damıtılmış doğrulayıcının eğitim hattı. Bunlar henüz sonuç değil, bir sonraki dönemin deneylerinin zeminidir.
 
 Bu bulgularla tezin çerçevesi "aynı doğruluğu daha ucuza" hedefinden **"Türkçe LLM hatlarını güvenilir ve verimli kılmak"** hedefine genişletildi (Bölüm 4).
 
@@ -76,11 +78,11 @@ Bulgular:
 
 193 TurkishMMLU sorusu önbelleğe alındı. Her soru için LLM ile isabet etmesi gereken (yeniden ifade, biçimbilimsel varyant, aksansız yazım) ve etmemesi gereken (tek varlık/sayı değişimi, olumsuzlama) toplam 1351 sorgu üretildi. Dört gömme modeli (`qwen3-embedding-8b`, Bilge-embedding-1B, BGE-M3, multilingual-e5-large) beş normalizasyonla (ham, küçük harf, ASCII, kök bulma, ilk 5 harf) denendi.
 
-- En iyi yapılandırmada (`qwen3-embedding-8b`, ham metin), isabet oranı en az %50 tutulduğunda dönen cevapların **en az %36,6'sı yanlış**. Yanlış isabet payını %5'e indiren bir eşik yok.
-- **Veri düzeltmesi:** TurkishMMLU metinlerinin NFD Unicode biçiminde olduğu, LLM'in ürettiği varyantların ise NFC olduğu fark edildi. Bütün metinler NFC'ye çevrilip deney yeniden çalıştırıldı; ana bulgu değişmedi (ilk ölçümde aynı değer %29,5 idi).
+- En iyi yapılandırmada (Bilge-embedding-1B, ham metin), isabet oranı en az %50 tutulduğunda dönen cevapların **en az %36,0'ı yanlış**; `qwen3-embedding-8b` %36,6 ile çok yakın. Yanlış isabet payını %5'e indiren bir eşik yok.
+- **Veri düzeltmesi:** TurkishMMLU metinlerinin NFD Unicode biçiminde olduğu, LLM'in ürettiği varyantların ise NFC olduğu fark edildi. Bütün metinler NFC'ye çevrilip dört modelle deney yeniden çalıştırıldı; ana bulgu değişmedi. Düzeltme öncesinde `qwen3-embedding-8b` %29,5 ile öndeydi; bu üstünlük büyük olasılıkla kodlama uyuşmazlığından kaynaklanıyordu.
 - Yanlış isabetlerin tamamı olumsuz varyantlardan geliyor: olumsuzlanmış ya da tek kelimesi değişmiş soru, kaynağa yeniden ifadeden daha benzer çıkabiliyor.
 - Kök bulma ve diğer normalizasyonlar gömme girdisi olarak sonucu kötüleştirdi. Konu metnindeki "kök çözümlemesiyle normalleştirme" önerisi bu biçimiyle işe yaramıyor; biçimbilimsel bilgi doğrulayıcıya özellik olarak verilecek.
-- Bilge-embedding-1B, yerel donanımda çalışan modeller arasında en iyisi (yanlış isabet payı %37,9).
+- Yerel donanımda çalışan Bilge-embedding-1B, EVREN'deki 8B'lik `qwen3-embedding-8b` kadar iyi (sorgu başına ~45 ms, Mac). Bu yüzden prototipte gömme modeli olarak Bilge kullanılıyor.
 
 ### 3.6 Pilot deney 3 (cache_02): önbellek isabetinin doğrulanması
 
@@ -89,10 +91,12 @@ cache_01'deki her sorgu için en yakın önbellek sorusu, EVREN'deki hazır doğ
 | Yöntem | AUC | Yanlış isabet ≤ %5 hedefinde isabet oranı | Ek gecikme (medyan) |
 |---|---|---|---|
 | Yalnız gömme eşiği | 0,67 | %0 | – |
-| Sözcüksel kural (maliyetsiz) | 0,68 | %1 | ~0 |
+| Sözcüksel kural (maliyetsiz) | 0,67–0,71 | %0,6 | ~0 |
 | `qwen3-reranker-8b` (talimatlı) | 0,93 | %72 | 0,26 sn |
-| **`clef` karar modeli** | **0,99** | **%97** | 1,2 sn |
-| [`laya`, `glm-5.3` ve `deepseek` hakemleri: sonuçlar eklenecek] | | | |
+| **`clef` karar modeli** | **0,99** | **%97** (fiilî yanlış isabet payı %4,1) | 1,2 sn |
+| `laya` karar modeli (mmBERT tabanlı) | 0,72 | %6 | 0,26 sn |
+| `glm-5.3` hakemi (LLM) | 0,63 | %21 | 3,3 sn |
+| `deepseek-v4.1-flash` hakemi (LLM) | 0,95 | %91 | 4,4 sn |
 
 Gecikme ve maliyet simülasyonu (pilot 1'deki gerçek `glm-5.3` gecikme ve maliyetiyle):
 
@@ -105,9 +109,34 @@ Gecikme ve maliyet simülasyonu (pilot 1'deki gerçek `glm-5.3` gecikme ve maliy
 
 Yorum:
 - Doğrulama, Türkçe önbelleğin yanlış isabet sorununu çözüyor; hazır bir karar modeli bile yeterli doğrulukta.
+- Her doğrulayıcı işe yaramıyor: `laya` küçük (mmBERT tabanlı) bir karar modeli ve Türkçe zor negatiflerde başarısız (AUC 0,72). Yani küçük bir modelin bu işi kendiliğinden öğrenmesi beklenemez; Türkçe veriyle hedefli damıtma gerekir. LLM hakemleri ise hem yavaş hem tutarsız: `glm-5.3` ile `deepseek-v4.1-flash` kararlarının yalnızca %62'si uyuşuyor.
 - Ancak doğrulama gecikmesi, kısa cevaplarda önbelleğin hız kazancını siliyor. Doğrulayıcıyı LLM ile paralel çalıştırmak gecikmeyi düşürüyor ama maliyeti artırıyor.
 - En iyi senaryo, `clef`'in kararlarıyla eğitilmiş küçük bir Türkçe doğrulayıcı. Bu senaryo bir sonraki dönemin ana işi.
+- **Sınırlılık:** cache_02, NFC düzeltmesinden önce çalıştırıldı: aday seçimi ve doğrulayıcılara giden metinler düzeltilmemiş haliyle. Önbellek soruları NFD, varyantların çoğu NFC olduğundan bu fark yüzeysel benzerliği düşürüp doğrulayıcıların işini kolaylaştırmış olabilir. Deney NFC'li metinlerle tekrarlanacak (~0,5 CR, LLM hakemleri hariç).
 - **Sınırlılık:** Varyantlar LLM ile üretildi ve farklar belirgin. Gerçek trafikte farklar daha ince olacağından insan kontrollü, daha zor bir kıyas seti (TR-CacheBench) hazırlanacak.
+
+### 3.7 Uçtan uca prototip ve TR-CacheBench v0
+
+Pilot bulgularını bir sonraki dönemde ölçülebilir kılmak için üç bileşen kuruldu. Bu bölümdeki bileşenler çalışır durumda ama henüz değerlendirme sonucu üretmedi; sayısal iddia içermiyor.
+
+**Doğrulamalı önbellek vekili (`src/sayzek/`).** EVREN ağ geçidinin önüne konan, OpenAI uyumlu bir ara katman. İstemci değişiklik yapmadan kullanabiliyor. Bir isteğin izlediği yol:
+
+1. Sorgu yerelde Bilge-embedding-1B ile gömülür ve kurum (kiracı) bölümündeki en yakın önbellek girdisi bulunur.
+2. Maliyetsiz bir sözcüksel kural sayı ve olumsuzluk gibi açık farklara itiraz eder.
+3. Küçük yerel doğrulayıcı "aynı cevap" olasılığını verir; emin olduğu durumda önbellekten dönülür, emin olmadığı gri bölgede `clef`'e sorulur.
+4. `clef` seri ya da LLM çağrısıyla **paralel (spekülatif)** çalışabilir; `clef` "aynı" derse LLM çağrısı iptal edilir.
+5. Iskalanan sorgular yönlendiriciyle bir EVREN modeline gider; cevap önbelleğe yazılır.
+
+Eşikler bölünmüş uyumlu (conformal) kalibrasyonla, yanlış isabet payının üst güven sınırı hedefin altında kalacak şekilde seçiliyor. Her karar katman, benzerlik, puan, gecikme ve kredi ile kaydediliyor; bu kayıtlar Pareto analizinin girdisi olacak. Ölçütler deneylerle aynı kodu kullanıyor ve 44 otomatik testle denetleniyor.
+
+**TR-CacheBench v0 (`data/tr_cachebench/`).** Türkçe önbellek eşdeğerliği kıyas setinin ilk sürümü:
+
+- 4737 çift (2504 "aynı cevap", 2233 "farklı cevap"), 1702 kaynak grup. Eğitim/geliştirme/test bölmesi gruba göre yapıldı (3289 / 729 / 719); aynı sorunun türevleri iki bölmeye düşmüyor.
+- Kaynaklar: TR-CBS-Komut (3144 çift; etiket kesin, altın komut eşleşmesinden) ve TR-Mevzuat-SC (1593 çift; etiket LLM üreticinin niyetinden).
+- Zor negatif kategorileri: komşu soru, parametre değişimi, sayı ve varlık değişimi, olumsuzlama, kip; olumlu kategoriler: yeniden ifade, biçimbilimsel varyant, aksansız yazım.
+- cache_01'deki TurkishMMLU soruları test için kilitli; eğitim verisine girmedikleri programla denetleniyor.
+
+**Damıtılmış doğrulayıcı hattı (`experiments/verifier_01/`).** `clef`'in kararlarını ve kesin etiketleri küçük bir çapraz kodlayıcıya aktaracak eğitim hattı. İki taban model karşılaştırılacak: mmBERT-base (307M) ve Bilge-embedding-1B (LoRA ile). Modele 14 Türkçe biçimbilim özelliği (olumsuzluk eki, kip, kişi eki, sayı farkı vb.) ayrıca veriliyor; katkıları ablasyonla ölçülecek. Hat küçük bir deneme verisiyle uçtan uca çalıştırıldı. Bilge lisansının türev model adlandırma ve "Built with Bilge" atıf koşulları hatta ve belgelerde karşılandı.
 
 ---
 
@@ -134,11 +163,13 @@ Konu metnindeki dört çıktı korunuyor: yönlendirici modül (K3), anlamsal ö
 |---|---|
 | Bazı özgünlük iddialarının 2025–2026 ön baskılarıyla örtüşmesi | Tez Türkçe, garanti ve birleşik hat boyutlarına odaklanacak şekilde yeniden konumlandırıldı. |
 | Gömme modelinin Türkçe zor negatifleri ayıramaması | Doğrulama katmanı eklendi; ilk sonuçlar olumlu. |
-| Doğrulama gecikmesi | Damıtılmış küçük doğrulayıcı ve paralel çalıştırma ile çözülecek. |
+| Doğrulama gecikmesi | Damıtılmış küçük doğrulayıcı ve paralel çalıştırma ile çözülecek; ikisinin de altyapısı kuruldu (Bölüm 3.7). |
+| Küçük modele damıtmanın yetmemesi | `laya` sonucu (AUC 0,72) küçük bir modelin bu işi kendiliğinden öğrenmediğini gösteriyor. Önlem: Türkçe zor negatiflerle hedefli eğitim, biçimbilim özellikleri ve gri bölgede `clef`'e devreden kademeli hat. |
+| Etiket gürültüsü | cache_02'de üç doğrulayıcının da etiketle çeliştiği 9 çift insan denetimine ayrıldı; TR-CacheBench'te kesin etiketli kaynak (TR-CBS-Komut) ağırlıkta tutuldu. |
 | LLM ile üretilen varyantların gerçek trafiği temsil etmemesi | İnsan kontrollü TR-CacheBench hazırlanacak; etiketleyiciler arası uyum raporlanacak. |
 | Bilge modellerinin EVREN'de olmaması | Bilge-embedding-1B yerelde çalıştırılıyor. |
 | GPU erişimi (ince ayar için) | EVREN H200 üzerinde özel iş çalıştırma izni netleştirilecek; alternatif olarak üniversite GPU'su. |
-| Kredi | Şu ana kadar ≈1–2 CR harcandı; başlangıç kredisi bir sonraki dönem için yeterli. |
+| Kredi | Şu ana kadar ≈3,2 CR harcandı (en büyük kalem `glm-5.3` hakemi, 1,7 CR). `clef` öğretmen etiketleri ~1 CR tutacak; başlangıç kredisi bir sonraki dönem için yeterli. |
 
 ---
 
@@ -146,8 +177,8 @@ Konu metnindeki dört çıktı korunuyor: yönlendirici modül (K3), anlamsal ö
 
 | Dönem | İş | Beklenen çıktı |
 |---|---|---|
-| Aralık sonu | cache_02'nin tamamlanması; etiket gürültüsünün insan kontrolüyle ölçülmesi; TR-CacheBench kategorileri ve etiketleme rehberi | Doğrulama gerekliliğinin raporu |
-| Ocak | TR-CacheBench v1 (kural + LLM üretimi + insan kontrolü); `clef` ve LLM hakemlerinin etiketleriyle küçük Türkçe doğrulayıcının ilk eğitimi; EVREN modellerinin Türkçe token verimliliği analizi | K1 taslağı, K2 ilk sonuç |
+| Aralık sonu | TR-CacheBench v0'a TurkishMMLU varyantlarının eklenmesi; tüm çiftler için `clef` öğretmen etiketleri; cache_02 etiket denetiminin tamamlanması; cache_02'nin NFC'li adaylarla tekrarı | Eğitime hazır TR-CacheBench |
+| Ocak | Damıtılmış doğrulayıcının ilk eğitimi (mmBERT ve Bilge tabanlı, biçimbilim özellikli/özelliksiz); vekilin TR-CacheBench üzerinde uçtan uca gecikme–maliyet–hata ölçümü; TR-CacheBench v1 (insan kontrolü, etiketleyiciler arası uyum); EVREN modellerinin Türkçe token verimliliği analizi | K1 taslağı, K2 ilk sonuç |
 | Şubat | TR-RouterBench veri toplama (model × düşünme bütçesi × tekrarlı örnekleme); yönlendirici karşılaştırmaları | K3 ilk sonuç |
 
 ---
