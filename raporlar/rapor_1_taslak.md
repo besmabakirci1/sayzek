@@ -175,11 +175,38 @@ Konu metnindeki dört çıktı korunuyor: yönlendirici modül (K3), anlamsal ö
 
 ## 6. Sonraki dönem planı (2. rapor: 26 Şubat 2027)
 
-| Dönem | İş | Beklenen çıktı |
+Sonraki dönemin amacı, damıtılmış Türkçe doğrulayıcının ilk gerçek sonucunu almak ve prototipi uçtan uca ölçmek. Adımlar birbirine bağlı: önce veri tamamlanıyor, sonra model eğitiliyor, en son tüm hat ölçülüyor.
+
+1. **TR-CacheBench'i tamamlamak.**
+   - *Ne:* Veri setine TurkishMMLU kaynaklı soru çiftleri eklenecek. Her soru için LLM ile "aynı cevabı gerektiren" ve "farklı cevap gerektiren" varyantlar üretiliyor; 300 sorudan 161'i hazır.
+   - *Neden:* Set şu an yalnızca komut (TR-CBS-Komut) ve mevzuat (TR-Mevzuat-SC) sorularından oluşuyor. Sınav tipi sorular çeşitliliği artırıyor ve pilot sonuçlarıyla karşılaştırmayı mümkün kılıyor.
+   - *Kural:* Pilotta kullanılan sorular yalnızca testte kalıyor; eğitime girmedikleri programla denetleniyor.
+2. **Öğretmen etiketlerini almak.**
+   - *Ne:* Setteki yaklaşık 4700 çiftin her biri için `clef` modelinden "bu iki soru aynı cevabı gerektirir" olasılığı alınacak.
+   - *Neden:* Küçük model iki kaynaktan öğrenecek: çiftin kesin etiketi ve büyük modelin ne kadar emin olduğu. Büyük modelin bilgisini küçük modele bu şekilde aktarmaya damıtma (distillation) deniyor.
+   - *Maliyet:* Yaklaşık 1 CR.
+3. **Pilot 3'ü düzeltilmiş metinlerle tekrarlamak ve etiketleri denetlemek.**
+   - *Ne:* Kaynak metinlerdeki Türkçe karakterler farklı bir Unicode biçimiyle (NFD) saklanıyordu. Gömme deneyi (cache_01) düzeltilmiş metinle tekrarlandı; doğrulayıcı karşılaştırması (cache_02) da tekrarlanacak (~0,5 CR). Ayrıca üç doğrulayıcının da etiketle çeliştiği 9 çift elle incelenecek.
+   - *Neden:* Sonuçların kodlama hatasından etkilenmediğini göstermek ve veri setindeki etiket hatası oranını raporlamak.
+4. **Damıtılmış doğrulayıcıyı eğitmek (tezin ana katkısı, K2).**
+   - *Ne:* Önbellekteki soru ile yeni soruyu birlikte okuyup "aynı cevap" olasılığı veren küçük bir model (çapraz kodlayıcı) eğitilecek.
+   - *Karşılaştırma:* İki taban model denenecek: mmBERT-base (307M parametre) ve Bilge-embedding-1B (LoRA ile). Her biri Türkçe biçimbilim özellikleriyle (olumsuzluk eki, kip, kişi eki, sayı farkı vb.) ve bu özellikler olmadan eğitilecek; özelliklerin katkısı böylece ayrı ölçülecek.
+   - *Başarı ölçütü:* `clef`'e (AUC 0,99) olabildiğince yakın ayırma gücü; çift başına 10–50 ms.
+5. **Prototipi uçtan uca ölçmek.**
+   - *Ne:* Vekil, TR-CacheBench test bölmesindeki sorgularla gerçekten çalıştırılacak. Her istek için gecikme, harcanan kredi ve yanlış isabet kaydedilecek.
+   - *Çıktı:* Farklı eşik ayarlarında maliyet ile doğruluk arasındaki ödünleşimi gösteren eğri (Pareto analizi). Bu, konu metnindeki beklenen çıktılardan biri.
+6. **İnsan kontrollü TR-CacheBench v1 (K1).**
+   - *Ne:* Çiftlerden bir örneklem iki kişi tarafından bağımsız olarak etiketlenecek; etiketleyiciler arası uyum (Cohen kappa) raporlanacak.
+   - *Neden:* LLM ile üretilen etiketlerin güvenilirliğini göstermek; veri setinin açık kaynak olarak yayımlanabilmesi için gerekli.
+7. **Yönlendirici (K3).**
+   - *Ne:* Türkçe sorular EVREN modellerine farklı düşünme ayarlarıyla birkaç kez sorulacak. Her soru için hangi modelin hangi maliyetle doğru cevap verdiği kaydedilecek (TR-RouterBench). Ardından bir yönlendirici, yeni bir soru için bunu önceden tahmin etmeyi öğrenecek.
+   - *Neden:* Pilot 1'de ideal yönlendirici, en pahalı modelin maliyetinin %11'iyle daha yüksek doğruluğa ulaştı. Amaç, bu kazancın ne kadarının gerçekte alınabildiğini ölçmek.
+
+| Dönem | Adımlar | Beklenen çıktı |
 |---|---|---|
-| Aralık sonu | TR-CacheBench v0'a TurkishMMLU varyantlarının eklenmesi; tüm çiftler için `clef` öğretmen etiketleri; cache_02 etiket denetiminin tamamlanması; cache_02'nin NFC'li adaylarla tekrarı | Eğitime hazır TR-CacheBench |
-| Ocak | Damıtılmış doğrulayıcının ilk eğitimi (mmBERT ve Bilge tabanlı, biçimbilim özellikli/özelliksiz); vekilin TR-CacheBench üzerinde uçtan uca gecikme–maliyet–hata ölçümü; TR-CacheBench v1 (insan kontrolü, etiketleyiciler arası uyum); EVREN modellerinin Türkçe token verimliliği analizi | K1 taslağı, K2 ilk sonuç |
-| Şubat | TR-RouterBench veri toplama (model × düşünme bütçesi × tekrarlı örnekleme); yönlendirici karşılaştırmaları | K3 ilk sonuç |
+| Aralık sonu | 1, 2, 3 | Eğitime hazır TR-CacheBench; etiket hatası tahmini |
+| Ocak | 4, 5, 6 | İlk doğrulayıcı sonucu (K2); ilk Pareto eğrisi; TR-CacheBench v1 taslağı (K1) |
+| Şubat | 7 | İlk yönlendirici sonucu (K3) |
 
 ---
 
