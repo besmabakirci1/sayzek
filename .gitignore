@@ -7,3 +7,13 @@
 __pycache__/
 .DS_Store
 
+
+# Okuyucular (danışman, ekip) için gerekmeyen çalışma dosyaları: yerelde kalır
+CALISMA_NOTLARI.md
+scripts/
+src/
+configs/
+notebooks/
+tests/
+data/processed/
+experiments/.gitkeep

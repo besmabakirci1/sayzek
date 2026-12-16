@@ -83,6 +83,8 @@
 | [`pilot_01_notlar.md`](raporlar/pilot_01_notlar.md) | Pilot deneyin yorumu ve sonraki adımlar |
 | [`evren_platformu_ve_ozgunluk.md`](raporlar/evren_platformu_ve_ozgunluk.md) | EVREN platformu incelemesi ve özgünlük tartışması |
 
+**Deneyleri çalıştırmak için:** Python 3.14 ve `pip install torch sentence-transformers snowballstemmer numpy huggingface_hub`. EVREN anahtarları ve `HF_TOKEN` repoda olmayan `.env` dosyasında tutulur; Bilge-embedding-1B için Hugging Face'te lisans onayı gerekir.
+
 ---
 
 Önbellek deneylerinde [Bilge-embedding-1B](https://huggingface.co/BILGEM-AI/Bilge-embedding-1B) kullanıldı. Built with Bilge — [lisans](https://bilge.gov.tr/license).
