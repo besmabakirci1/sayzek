@@ -49,6 +49,7 @@
 3. [Tüm makalelerin karşılaştırma tablosu](literatur/4_karsilastirma_tablosu.md)
 4. [Pilot deney gözlemleri](raporlar/pilot_01_notlar.md)
 5. [Makale seçimlerinin değerlendirmesi](literatur/5_secim_degerlendirmesi.md)
+6. [Fikri genişletme: literatür haritası ve önerilen katkılar](literatur/6_fikri_genisletme.md)
 
 ## Klasörler
 
@@ -60,6 +61,8 @@
 | [`2_literatur_boslugu.md`](literatur/2_literatur_boslugu.md) | Literatür boşluğu analizi |
 | [`3_tum_makaleler.md`](literatur/3_tum_makaleler.md) | 153 makalenin tamamı, 8 kategoride |
 | [`4_karsilastirma_tablosu.md`](literatur/4_karsilastirma_tablosu.md) | 153 makalenin 8 ölçütte karşılaştırması |
+| [`5_secim_degerlendirmesi.md`](literatur/5_secim_degerlendirmesi.md) | Makale seçimlerinin değerlendirmesi |
+| [`6_fikri_genisletme.md`](literatur/6_fikri_genisletme.md) | 2025–2026 literatür haritası, önerilen katkılar (K1–K6) ve takvim |
 | [`terimler_sozlugu.md`](literatur/terimler_sozlugu.md) | Türkçe → İngilizce literatür terimleri |
 | [`makaleler_cekirdek/`](literatur/makaleler_cekirdek/) | Önemli makalelerin PDF'leri (31); adlar özetlerdeki numaralarla aynı (A1, B10 …) |
 | [`makaleler_tumu/`](literatur/makaleler_tumu/) | İndirilebilen 140 PDF, kategori klasörlerinde |
