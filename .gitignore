@@ -11,9 +11,12 @@ __pycache__/
 # Okuyucular (danışman, ekip) için gerekmeyen çalışma dosyaları: yerelde kalır
 CALISMA_NOTLARI.md
 scripts/
-src/
 configs/
 notebooks/
-tests/
 data/processed/
 experiments/.gitkeep
+calisma/
+var/
+experiments/verifier_01/out/
+experiments/verifier_01/smoke/out/
+src/routing/

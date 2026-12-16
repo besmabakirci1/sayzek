@@ -18,6 +18,7 @@ import json
 import os
 import re
 import time
+import unicodedata
 import urllib.request
 from pathlib import Path
 
@@ -146,27 +147,36 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--models", nargs="+", default=list(MODELS))
     ap.add_argument("--norms", nargs="+", default=NORMS)
+    ap.add_argument("--nfc", action="store_true",
+                    help="Tüm metinleri NFC'ye çevir (TurkishMMLU kaynakları NFD). ascii varyantları NFC kaynaktan "
+                         "yeniden üretilir. Çıktılar *_nfc dosyalarına yazılır.")
     a = ap.parse_args()
+    nfc = (lambda t: unicodedata.normalize("NFC", t)) if a.nfc else (lambda t: t)
+    sfx = "_nfc" if a.nfc else ""
+    ascii_full = str.maketrans("çğıöşüÇĞİÖŞÜâîûÂÎÛ", "cgiosuCGIOSUaiuAIU")
     load_env()
     recs = [json.loads(l) for l in (HERE / "pairs.jsonl").read_text().splitlines() if l.strip()]
-    cache_texts = [r["question"] for r in recs]
+    cache_texts = [nfc(r["question"]) for r in recs]
     q_texts, src, pos, vtype = [], [], [], []
     for i, r in enumerate(recs):
         for v in r["variants"]:
-            q_texts.append(v["text"]); src.append(i); pos.append(v["positive"]); vtype.append(v["type"])
+            t = nfc(v["text"])
+            if a.nfc and v["type"] == "ascii":  # NFD kaynaktan üretilen ascii varyantı birleştirici işaret taşıyordu
+                t = tr_lower(cache_texts[i]).translate(ascii_full)
+            q_texts.append(t); src.append(i); pos.append(v["positive"]); vtype.append(v["type"])
     src, pos, vtype = np.array(src), np.array(pos), np.array(vtype)
     print(f"önbellek {len(cache_texts)} soru, {len(q_texts)} sorgu ({pos.sum()} olumlu, {(~pos).sum()} olumsuz)")
 
     results = {}
-    old = HERE / "results.json"
+    old = HERE / f"results{sfx}.json"
     if old.exists():
         results = json.loads(old.read_text())
     for name in a.models:
         for norm in a.norms:
             key = f"{name}|{norm}"
             try:
-                C, _ = get_embeddings(name, norm, cache_texts)
-                Q, sec = get_embeddings(name, norm, q_texts, tag="__q")
+                C, _ = get_embeddings(name, norm, cache_texts, tag=sfx and "__nfc")
+                Q, sec = get_embeddings(name, norm, q_texts, tag=(sfx and "__nfc") + "__q")
             except Exception as e:  # noqa: BLE001
                 print(f"ATLANDI {key}: {e}")
                 continue
@@ -198,10 +208,10 @@ def main():
                   f"YIP≤5%: τ={r5.get('tau')} IO={r5.get('isabet_orani', 0):.3f} "
                   f"{results[key]['ms_per_query']:.1f} ms/sorgu")
             old.write_text(json.dumps(results, ensure_ascii=False, indent=1))
-    write_md(results, len(cache_texts), len(q_texts), int(pos.sum()), int((~pos).sum()))
+    write_md(results, len(cache_texts), len(q_texts), int(pos.sum()), int((~pos).sum()), sfx)
 
 
-def write_md(results, nc, nq, npos, nneg):
+def write_md(results, nc, nq, npos, nneg, sfx=""):
     L = ["# Önbellek pilotu 01: Türkçe anlamsal önbellek, gömme modeli × normalizasyon", "",
          f"- Önbellek: {nc} TurkishMMLU sorusu; sorgu: {nq} varyant ({npos} olumlu, {nneg} olumsuz)",
          "- IO: isabet oranı (olumlu sorgunun doğru kaynağa isabeti); YIP: yanlış isabet payı (isabetlerin yanlış olanı); "
@@ -224,9 +234,14 @@ def write_md(results, nc, nq, npos, nneg):
           "|---|---|---|---|---|---|---|"]
     for k, r in sorted(results.items()):
         L.append(f"| `{r['model']}` | {r['norm']} | " + " | ".join(f"{r['medyan_benzerlik'].get(t, 0):.3f}" for t in mt) + " |")
-    from surface import section
-    L += section()
-    (HERE / "sonuclar.md").write_text("\n".join(L) + "\n")
+    if not sfx:
+        from surface import section
+        L += section()
+    else:
+        L[0] += " (NFC düzeltilmiş)"
+        L.insert(1, "\n> TurkishMMLU kaynak metinleri NFD Unicode biçimindeydi; varyantların çoğu NFC. Bu dosyada tüm "
+                    "metinler NFC'ye çevrildi ve ascii varyantları yeniden üretildi. Düzeltilmemiş sonuçlar: sonuclar.md.")
+    (HERE / f"sonuclar{sfx}.md").write_text("\n".join(L) + "\n")
 
 
 if __name__ == "__main__":
