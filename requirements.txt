@@ -1,0 +1,15 @@
+# Çekirdek (vekil sunucu)
+numpy>=2.0
+httpx>=0.27
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.6
+pydantic-settings>=2.2
+# Yerel modeller: Bilge-embedding-1B ve yerel çapraz kodlayıcı doğrulayıcı
+torch>=2.2
+sentence-transformers>=3.0
+transformers>=4.40
+# Testler
+pytest>=8
+pytest-asyncio>=0.23
+respx>=0.21
